@@ -88,6 +88,8 @@ def sozlar(s):
     return [re.sub(r"'s$", "", x).strip("'-") for x in re.findall(r"[a-z][a-z'\-]*", s.lower())]
 
 tests = json.load(io.open(os.path.join(R, "data", "testlar.json"), encoding="utf-8"))
+if os.path.exists(os.path.join(R, "data", "dwu.json")):
+    tests = json.load(io.open(os.path.join(R, "data", "dwu.json"), encoding="utf-8")) + tests
 forms, tk, yoq = {}, {}, collections.Counter()
 for t in tests:
     javob = set()
@@ -95,8 +97,9 @@ for t in tests:
         for x in sozlar(q.get("a")):
             javob.add(x); javob.add(asos(x) or x)
     ball = collections.Counter()
-    for q in t["q"]:
-        for field, vazn in (("k", 3), ("s", 1), ("a", 0), ("e", 0), ("h", 0), ("kl", 0)):
+    qlist = t["q"] + ([{"s": t["px"] + " " + " ".join(v for q in t["q"] for v in q.get("o", {}).values())}] if t.get("px") else [])
+    for q in qlist:
+        for field, vazn in (("k", 3), ("s", 1), ("qt", 2), ("a", 0), ("e", 0), ("h", 0), ("kl", 0)):
             for x in sozlar(q.get(field)):
                 if len(x) < 3:
                     continue

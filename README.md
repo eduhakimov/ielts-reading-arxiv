@@ -22,3 +22,6 @@ Qayta yig'ish: `python -I tools/ajrat.py`, `python -I tools/lugat.py`, `python -
 Tarjimalar: Lingvix lug'ati va `data/qoshimcha.tsv`; sinonimlar: Open English WordNet (CC BY 4.0).
 
 matnlar/ papkasida har bir test PDF'ining matn nusxasi bor (tools/ajrat.py yaratadi); mashqxona test yakunida shu matnni ko'rsatadi.
+
+Kitoblar: 1) Daily Warm-Up (tools/kitob_dwu.py, Nonfiction va Fiction qismlari), 2) IELTS Thematic (tools/ajrat.py, savol turi bo'yicha qismlar).
+Qayta yig'ish tartibi: kitob_dwu.py, ajrat.py, lugat.py, qurish.py.

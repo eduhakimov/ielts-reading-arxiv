@@ -60,8 +60,8 @@ mark.h1,mark.h2,mark.h3{cursor:pointer}mark.n{border-bottom:2px dashed var(--acc
 .reader .hd{font-family:"Segoe UI",system-ui,sans-serif;font-weight:800;color:var(--acc);font-size:.95em}.reader .lb{font-family:"Segoe UI",system-ui,sans-serif;font-weight:700;font-size:.72em;text-transform:uppercase;letter-spacing:.06em;color:var(--dim)}
 .reader .w{border-bottom:0}.reader .w:hover{background:color-mix(in srgb,var(--acc) 14%,transparent);border-radius:4px}
 .mkrow{display:flex;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}.mkrow>span{flex:1}.mkrow em{display:block;color:var(--acc);font-style:normal}
-.split{display:grid;gap:16px}.split.v-q .pa{display:none}.split:not(.v-q) .pq{display:none}
-@media(min-width:1040px){.split.two{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}.split.two .pa,.split.two .pq{display:block}.split.two .pa{position:sticky;top:76px;max-height:calc(100vh - 96px);overflow:auto;border-radius:22px}.split.two .pa>.box{margin:0}.split.two .segq{display:none}}
+.split{display:grid;gap:16px}.split.v-q .pa{display:none}.split:not(.v-q) .pq{display:none}.split.stack .pa,.split.stack .pq{display:block}
+@media(min-width:920px){.split.two{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}.split.two .pa,.split.two .pq{display:block}.split.two .pa{position:sticky;top:76px;max-height:calc(100vh - 96px);overflow:auto;border-radius:22px}.split.two .pa>.box{margin:0}.split.two .segq{display:none}}
 .seg{display:inline-flex;gap:2px;padding:4px;background:var(--card2);border-radius:999px;margin:10px 0 0}.seg button{border:0;background:transparent;padding:7px 16px}.seg button.on{background:var(--card);color:var(--acc);box-shadow:var(--sh)}
 .pop,.tool{position:fixed;left:50%;transform:translateX(-50%);bottom:86px;background:color-mix(in srgb,var(--card) 93%,transparent);backdrop-filter:blur(14px);border:1.5px solid var(--acc);box-shadow:0 20px 60px rgba(0,0,0,.4);animation:in .2s ease both}
 .pop{width:min(520px,calc(100% - 20px));max-height:60vh;overflow:auto;border-radius:24px;padding:16px 18px;z-index:9}
@@ -91,6 +91,15 @@ input[type=color]{width:46px;height:38px;padding:2px;border-radius:12px;border:1
 .conf{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:30}.conf i{position:absolute;top:-20px;width:10px;height:16px;border-radius:3px;animation:fall linear forwards}
 @media(max-width:560px){h1{font-size:24px}.hero{padding:18px;border-radius:22px}.list{grid-template-columns:1fr}.top{border-radius:20px}#tabs button{padding:10px 12px;font-size:13.5px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.opts{display:grid;gap:8px;margin:8px 0}.opts button{display:flex;gap:12px;align-items:center;text-align:left;border-radius:16px;width:100%;font-weight:500;font-size:16px;padding:10px 14px}
+.opts button b{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--card2);flex:none;font-size:14px}
+.opts button.on b{background:var(--g);color:var(--on)}.opts button.ok{border-color:var(--ok);background:var(--okbg);color:inherit}.opts button.no{border-color:var(--no);background:var(--nobg);color:inherit}
+.qt{font-size:17px;font-weight:650;margin:0 0 8px}
+.book{display:flex;gap:16px;align-items:center;text-align:left;width:100%;border-radius:24px;padding:18px 18px 22px;margin:12px 0;box-shadow:var(--sh);position:relative;overflow:hidden}.book:hover{transform:translateY(-3px)}
+.book>b{width:62px;height:82px;border-radius:8px 14px 14px 8px;background:var(--g);color:var(--on);display:grid;place-items:center;font-size:26px;flex:none;box-shadow:inset 6px 0 0 rgba(0,0,0,.14)}
+.book span{flex:1}.book strong{display:block;font-size:20px;letter-spacing:-.01em}.book small{display:block;color:var(--dim);font-weight:500}.book em{font-style:normal;color:var(--acc);font-size:22px}
+.book u{position:absolute;left:0;bottom:0;height:5px;background:var(--g);border-radius:0 5px 5px 0}
+h3.sub{margin:18px 0 0;color:var(--dim);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
 </style></head><body><main id="app"></main><nav id="tabs"></nav><div id="pop" class="pop" hidden></div><div id="tool" class="tool" hidden></div><div id="toast" hidden></div>
 <script id="data" type="application/json">__DATA__</script>
 <script id="dict" type="application/json">__LUGAT__</script>
@@ -158,8 +167,16 @@ function correct(given, answer) {
 }
 
 /* ---------- savol turlari va guruhlar ---------- */
-const TYPES = { word: "So'z yozish", tfng: 'True / False / Not Given', ynng: 'Yes / No / Not Given', head: 'Sarlavha moslashtirish', letter: 'Harfli variant', mix: 'Aralash', none: 'Faqat matn' };
+const TYPES = { word: "So'z yozish", tfng: 'True / False / Not Given', ynng: 'Yes / No / Not Given', head: 'Sarlavha moslashtirish', letter: 'Harfli variant', mix: 'Aralash', none: 'Faqat matn', mcq: 'Variant tanlash' };
+const STOPW = new Set('the and for with from that this was were are has have had not but its their they them which who what when where into than then also does did you your can will'.split(' '));
+const stems = s => norm(s).split(/[^a-z']+/).filter(x => x.length > 2 && !STOPW.has(x)).map(x => x.replace(/(ing|ed|es|s)$/, ''));
+function evidence(text, query) {
+  const qs = new Set(stems(query)); let best = '', sc = 0;
+  for (const snt of text.replace(/\s+/g, ' ').match(/[^.!?]+[.!?]+["”’']?/g) || []) { const n = new Set(stems(snt).filter(x => qs.has(x))).size; if (n > sc) { sc = n; best = snt.trim(); } }
+  return sc ? best : '';
+}
 function typeOf(t, q) {
+  if (q.o) return 'mcq';
   const a = norm(q.a);
   if (isJudge(a)) return /^(yes|no)\b/.test(a) || (a === 'not given' && t.q.some(x => /^(yes|no)$/.test(norm(x.a)))) ? 'ynng' : 'tfng';
   if (/^(ii|iii|iv|vi|vii|viii|ix|xi|xii)\b/.test(a) || (/^(i|v|x)\b/.test(a) && t.q.some(x => /^(ii|iii|iv|vi|vii|viii)\b/.test(norm(x.a))))) return 'head';
@@ -170,6 +187,8 @@ D.forEach(t => {
   const c = {}; t.q.forEach(q => { q.ty = typeOf(t, q); c[q.ty] = (c[q.ty] || 0) + 1; });
   const top = Object.entries(c).sort((a, b) => b[1] - a[1])[0];
   t.g = !top ? 'none' : top[1] / t.q.length >= .6 ? top[0] : 'mix';
+  if (t.b !== 'dwu') { t.b = 'ielts'; t.p = t.g; }
+  if (t.px) t.q.forEach(q => { if (q.o && !q.s) q.s = evidence(t.px, q.qt + ' ' + (q.o[norm(q.a)] || '')); });
 });
 
 /* ---------- lug'at ---------- */
@@ -285,6 +304,12 @@ function dist(a, b) {
 function reasons(t, q, i, given) {
   const type = q.ty, g = expand(given, q.a), ans = [...variants(q.a)], a = ans.slice().sort((x, y) => x.length - y.length)[0] || '';
   if (!g) return { why: 'Javob yozilmagan.', trap: null, look: "IELTS'da noto'g'ri javob uchun ball ayirilmaydi: hech qachon bo'sh qoldirmang." };
+  if (type === 'mcq') {
+    const qt = norm(q.qt), right = norm(q.a), trapS = t.px && q.o[g] ? evidence(t.px, q.o[g]) : '';
+    return { why: "To'g'ri variant: " + right.toUpperCase() + ') ' + (q.o[right] || ''),
+      trap: trapS && trapS !== q.s ? 'Siz tanlagan variantdagi so\'zlar matnning boshqa joyida uchraydi: "' + trapS + '" Lekin savol buni so\'ramayapti.' : "Siz tanlagan variant matnda tasdiqlanmaydi.",
+      look: /\bmeans?\b|\bword\b/.test(qt) ? "So'z ma'nosi savoli: variantlarni gapdagi so'z o'rniga qo'yib o'qing, ma'no buzilmagani to'g'ri." : /\bnot\b|false|except/.test(qt) ? "NOT / false savoli: matnda tasdiqlangan uchta variantni topib o'chiring, qolgani javob." : /^why|because/.test(qt) ? "Sabab savoli: because, so, since atrofidagi gapni o'qing." : /title|mainly|mostly about|learn/.test(qt) ? "Asosiy g'oya savoli: butun matnni bir gap bilan ayting, bitta tafsilotga aldanmang." : "Savoldagi kalit so'zni matndan toping va o'sha gapni oxirigacha o'qing." };
+  }
   const other = t.q.findIndex((x, j) => j !== i && x.a && correct(g, x.a));
   const twin = other >= 0 ? 'Siz yozgan javob ' + t.q[other].n + '-savol' + (t.q[other].h ? ' (' + t.q[other].h + ')' : '') + "ning to'g'ri javobi." : null;
   if (type === 'tfng' || type === 'ynng') {
@@ -312,7 +337,7 @@ function reasons(t, q, i, given) {
   return { why: "Yozgan so'zingiz dalil gapida yo'q.", trap: "Ehtimol, matnning boshqa joyini o'qigansiz.", look: "Skanerlash: avval o'zgarmaydigan so'zlarni (ism, sana, atama) toping." + (q.kl ? ' Dalil joyi: ' + q.kl + '.' : '') };
 }
 const keyList = q => String(q.k || '').split(/\s*[,;\/]\s*/).filter(x => x.length > 2);
-const ansList = q => [...variants(q.a)].filter(x => x.length > 2 && !isJudge(x));
+const ansList = q => q.o ? [String(q.o[norm(q.a)] || '').replace(/\.$/, '')] : [...variants(q.a)].filter(x => x.length > 2 && !isJudge(x));
 function analysis(t, q, i, given, wrong, help) {
   const box = el('div');
   const block = (name, node, cls) => box.append(el('div', { class: 'hint' + (cls ? ' ' + cls : '') }, el('small', null, name), node));
@@ -324,7 +349,7 @@ function analysis(t, q, i, given, wrong, help) {
     const ww = wrongWords(q, given);
     if (ww.length) block("Shu savoldagi so'zlar tarjimasi", el('div', null, ww.map(x => wordRow(x.w, FULL, false, x.role))));
   } else block("To'g'ri javob", rich(q.a || '', help));
-  if (q.s) block("Dalil gap (sariq: kalit so'z, yashil: javob, qizil: sizni chalg'itgan so'z)", rich(q.s, help, [[ansList(q), 'a'], [wrong && given && !isJudge(q.a) ? [norm(given)] : [], 'x'], [keyList(q), '']]));
+  if (q.s) block(q.o ? "Matndan avtomatik topilgan eng yaqin gap (yashil: to'g'ri variant)" : "Dalil gap (sariq: kalit so'z, yashil: javob, qizil: sizni chalg'itgan so'z)", rich(q.s, help, [[ansList(q), 'a'], [wrong && given && !isJudge(q.a) ? [norm(given)] : [], 'x'], [keyList(q), '']]));
   if (q.k) block("Savoldan matnga olib boradigan kalit so'zlar", rich(q.k, help));
   if (q.kl) block('Matndagi joyi', rich(q.kl, help));
   if (q.e) block('Izoh', rich(q.e, help));
@@ -334,6 +359,7 @@ const SKIP = new Set('the and for with from that this was were are has have had 
 function wrongWords(q, given) {
   const out = [], add = (x, role) => { if (x.length < 3 || SKIP.has(x)) return; const r = find(x); if (r && r.uz && !out.some(o => o.w === r.w)) out.push({ w: r.w, role }); };
   const split = s => norm(s).split(/[^a-z'\-]+/);
+  if (q.o) { split(q.o[norm(q.a)]).forEach(x => add(x, "to'g'ri variant")); split(q.o[norm(given)]).forEach(x => add(x, 'siz tanlagan')); split(q.qt).forEach(x => x.length > 3 && add(x, 'savol')); }
   if (q.ty === 'word') { split(q.a).forEach(x => add(x, "to'g'ri javob")); split(given).forEach(x => add(x, 'siz yozgan')); }
   keyList(q).forEach(k => split(k).forEach(x => x.length > 3 && add(x, "kalit so'z")));
   return out;
@@ -344,7 +370,7 @@ let timer = null, filter = '', fmode = 'all', ftype = 'all', more = {}, wmode = 
 const att = id => S.t[id];
 function score(t, s) { const r = Object.values(s.res || {}); return { done: r.length, ok: r.filter(Boolean).length }; }
 const wrongList = () => D.flatMap(t => { const s = att(t.id); return s && s.run === 'done' ? t.q.map((q, i) => s.res[i] === false ? { t, q, i, s } : null).filter(Boolean) : []; });
-function errWords() { const out = []; wrongList().forEach(({ t, q, i, s }) => wrongWords(q, s.ans[i]).forEach(x => { if (!out.some(o => o.w === x.w)) out.push(Object.assign({ id: t.id }, x)); })); return out; }
+function errWords() { const out = []; wrongList().forEach(({ t, q, i, s }) => wrongWords(q, s.ans[i]).forEach(x => { if (!out.some(o => o.w === x.w)) out.push(Object.assign({ id: t.no || t.id }, x)); })); return out; }
 const day = d => d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
 const touch = () => { S.days[day(new Date())] = 1; };
 function streak() { let n = 0; const d = new Date(); if (!S.days[day(d)]) d.setDate(d.getDate() - 1); while (S.days[day(d)]) { n++; d.setDate(d.getDate() - 1); } return n; }
@@ -358,58 +384,80 @@ function confetti() {
 }
 function drawTabs(h, hide) {
   tabs.hidden = hide; tabs.textContent = '';
-  [['', 'Testlar'], ['xato', 'Xatolar'], ['sozlar', "So'zlar"], ['soz', 'Sozlamalar']].forEach(([k, n]) => tabs.append(btn(n, () => go(k), h === k || (!k && /^t\d/.test(h)) ? 'on' : '')));
+  [['', 'Kitoblar'], ['xato', 'Xatolar'], ['sozlar', "So'zlar"], ['soz', 'Sozlamalar']].forEach(([k, n]) => tabs.append(btn(n, () => go(k), h === k || (!k && /^(t|b-)/.test(h)) ? 'on' : '')));
 }
-function head(title, ...extra) { app.append(el('div', { class: 'row' }, btn('← Testlar', () => go('')), ...extra), title ? el('h2', null, title) : null); }
+function head(title, ...extra) { app.append(el('div', { class: 'row' }, btn('← Orqaga', () => go(back)), ...extra), title ? el('h2', null, title) : null); }
 const fmt = sec => Math.floor(sec / 60) + ':' + String(sec % 60).padStart(2, '0');
 const answered = s => Object.values(s.ans).filter(v => v && v.trim()).length;
 
-/* ---------- bosh sahifa ---------- */
+/* ---------- bosh sahifa: kitoblar javoni va kitob ichi ---------- */
+const BOOKS = [
+  { id: 'dwu', name: 'Daily Warm-Up', sub: "Qisqa matn va 4 ta variantli savollar", parts: [['nf', 'Nonfiction'], ['fi', 'Fiction']] },
+  { id: 'ielts', name: 'IELTS Thematic', sub: 'Mavzuli testlar: javob, dalil gap va izohlar', parts: ['word', 'tfng', 'ynng', 'head', 'letter', 'mix', 'none'].map(k => [k, TYPES[k]]) }
+].filter(b => D.some(t => t.b === b.id));
+let curBook = '', back = '';
+const label = t => (t.no || t.id) + '. ' + t.t;
+function item(t) {
+  const s = att(t.id), n = t.q.length || 1, live = s && s.run === 'on', p = !s ? 0 : (live ? answered(s) : score(t, s).ok) / n * 100;
+  return el('button', { class: 'item' + (s ? live ? ' live' : ' fin' : ''), onclick: () => go('t' + t.id) }, el('b', null, String(t.no || t.id)), el('span', null, t.t),
+    el('i', null, !t.q.length ? 'faqat matn' : !s ? t.q.length + ' savol' : live ? 'davom etmoqda · ' + answered(s) + ' / ' + t.q.length : score(t, s).ok + ' / ' + t.q.length + " to'g'ri"), el('u', { style: 'width:' + p + '%' }));
+}
+const rnd = rows => { const r = rows.filter(t => t.q.length), f = r.filter(t => !att(t.id)), p = f.length ? f : r; if (p.length) go('t' + p[Math.floor(Math.random() * p.length)].id); };
 function home() {
   const all = D.filter(t => t.q.length);
   let done = 0, ok = 0, fin = 0, cont = null;
   all.forEach(t => { const s = att(t.id); if (s) { const c = score(t, s); done += c.done; ok += c.ok; if (s.run === 'done') fin++; else if (!cont || s.start > att(cont.id).start) cont = t; } });
+  const tile = (v, n) => el('div', { class: 'tile' }, el('b', null, v), el('small', null, n));
+  const x = xp(), lv = Math.floor(x / 150), hr = new Date().getHours();
+  app.append(...[
+    el('div', { class: 'hero' },
+      el('div', null, el('small', null, hr < 5 ? 'Xayrli tun' : hr < 12 ? 'Xayrli tong' : hr < 18 ? 'Xayrli kun' : 'Xayrli kech'), el('h1', null, 'Reading mashqxonasi'),
+        el('p', null, LEVELS[Math.min(lv, LEVELS.length - 1)] + ' · ' + (lv + 1) + '-daraja · ' + x + ' XP'), el('div', { class: 'xp', title: 'Keyingi darajagacha ' + (150 - x % 150) + ' XP' }, el('i', { style: 'width:' + (x % 150) / 1.5 + '%' }))),
+      el('div', { class: 'streak' }, el('b', null, String(streak())), el('small', null, 'kun ketma-ket'))),
+    cont ? el('button', { class: 'cont', onclick: () => go('t' + cont.id) }, el('span', null, el('small', null, 'Davom ettirish'), label(cont)), el('em', null, '→')) : null,
+    el('div', { class: 'tiles' }, tile(fin + ' / ' + all.length, 'yakunlangan test'), tile(done ? Math.round(ok / done * 100) + '%' : '-', 'aniqlik (' + ok + ' / ' + done + ')'), tile(String(wrongList().length), 'xato savol'), tile(String(Object.keys(S.words).length), "saqlangan so'z")),
+    el('h2', { class: 'sec' }, 'Kitoblar', el('small', null, BOOKS.length + ' ta')),
+    BOOKS.map((b, i) => {
+      const ts = all.filter(t => t.b === b.id), f = ts.filter(t => att(t.id) && att(t.id).run === 'done').length;
+      return el('button', { class: 'book', onclick: () => go('b-' + b.id) }, el('b', null, String(i + 1)),
+        el('span', null, el('strong', null, b.name), el('small', null, b.sub), el('small', null, ts.length + ' ta test · ' + b.parts.filter(([k]) => ts.some(t => t.p === k)).length + ' qism · ' + f + ' tasi yakunlangan')),
+        el('em', null, '→'), el('u', { style: 'width:' + f / (ts.length || 1) * 100 + '%' }));
+    }),
+    el('div', { class: 'row', style: 'margin-top:8px' }, btn('Tasodifiy test', () => rnd(all), 'main'), btn('Rang va mavzu', () => go('soz')))].flat().filter(Boolean));
+}
+function book(bk) {
+  if (curBook !== bk.id) { curBook = bk.id; ftype = 'all'; fmode = 'all'; filter = ''; more = {}; }
+  const mine = D.filter(t => t.b === bk.id), parts = bk.parts.filter(([k]) => mine.some(t => t.p === k));
   const list = el('div'), chips = el('div', { class: 'chips' }), tchips = el('div', { class: 'chips' });
-  const item = t => {
-    const s = att(t.id), n = t.q.length || 1, live = s && s.run === 'on', p = !s ? 0 : (live ? answered(s) : score(t, s).ok) / n * 100;
-    return el('button', { class: 'item' + (s ? live ? ' live' : ' fin' : ''), onclick: () => go('t' + t.id) }, el('b', null, String(t.id)), el('span', null, t.t),
-      el('i', null, !t.q.length ? 'faqat matn' : !s ? t.q.length + ' savol' : live ? 'davom etmoqda · ' + answered(s) + ' / ' + t.q.length : score(t, s).ok + ' / ' + t.q.length + " to'g'ri"), el('u', { style: 'width:' + p + '%' }));
-  };
-  const pool = () => D.filter(t => (t.id + ' ' + t.t).toLowerCase().includes(filter.toLowerCase())).filter(t => {
+  const pool = () => mine.filter(t => ((t.no || t.id) + ' ' + t.t + ' ' + (t.sec || '')).toLowerCase().includes(filter.toLowerCase())).filter(t => {
     const s = att(t.id), c = s && score(t, s);
-    return (ftype === 'all' || t.g === ftype) && (fmode === 'all' || (fmode === 'new' && !s) || (fmode === 'on' && s && s.run === 'on') || (fmode === 'done' && s && s.run === 'done') || (fmode === 'wrong' && c && c.ok < c.done));
+    return (ftype === 'all' || t.p === ftype) && (fmode === 'all' || (fmode === 'new' && !s) || (fmode === 'on' && s && s.run === 'on') || (fmode === 'done' && s && s.run === 'done') || (fmode === 'wrong' && c && c.ok < c.done));
   });
   function fill() {
     list.textContent = '';
     const rows = pool();
     if (!rows.length) { list.append(el('p', { class: 't', style: 'margin-top:16px' }, 'Mos test topilmadi.')); return; }
-    if (ftype !== 'all' || filter) { list.append(el('div', { class: 'list' }, rows.map(item))); return; }
-    Object.keys(TYPES).forEach(g => {
-      const r = rows.filter(t => t.g === g); if (!r.length) return;
-      const open = more[g], shown = open ? r : r.slice(0, 6);
-      list.append(el('h2', { class: 'sec' }, TYPES[g], el('small', null, r.length + ' ta test')), el('div', { class: 'list' }, shown.map(item)),
-        r.length > 6 ? el('div', { class: 'row', style: 'margin-top:10px' }, btn(open ? 'Yig\'ish' : 'Yana ' + (r.length - 6) + ' ta', () => { more[g] = !open; fill(); }), btn('Faqat shu tur', () => { ftype = g; drawChips(); fill(); })) : null);
+    parts.forEach(([g, name], pi) => {
+      const r = rows.filter(t => t.p === g); if (!r.length) return;
+      const all = more[g] || ftype === g || !!filter || fmode !== 'all';
+      list.append(el('h2', { class: 'sec' }, (pi + 1) + '-qism: ' + name, el('small', null, r.length + ' ta test')));
+      if (all && r[0].sec) [...new Set(r.map(t => t.sec))].forEach(sec => list.append(el('h3', { class: 'sub' }, sec), el('div', { class: 'list' }, r.filter(t => t.sec === sec).map(item))));
+      else list.append(el('div', { class: 'list' }, (all ? r : r.slice(0, 6)).map(item)));
+      if (r.length > 6 && ftype !== g && !filter && fmode === 'all') list.append(el('div', { class: 'row', style: 'margin-top:10px' }, btn(more[g] ? "Yig'ish" : 'Yana ' + (r.length - 6) + ' ta', () => { more[g] = !more[g]; fill(); }), btn('Faqat shu qism', () => { ftype = g; drawChips(); fill(); })));
     });
   }
   function drawChips() {
     chips.textContent = ''; tchips.textContent = '';
     chips.append(el('span', null, 'Holat:'));
     [['all', 'Hammasi'], ['new', 'Yangi'], ['on', 'Davom etayotgan'], ['done', 'Yakunlangan'], ['wrong', 'Xatosi bor']].forEach(([v, n]) => chips.append(btn(n, () => { fmode = v; drawChips(); fill(); }, fmode === v ? 'on' : '')));
-    tchips.append(el('span', null, 'Tur:'), btn('Barchasi', () => { ftype = 'all'; drawChips(); fill(); }, ftype === 'all' ? 'on' : ''));
-    Object.keys(TYPES).forEach(g => { const n = D.filter(t => t.g === g).length; if (n) tchips.append(btn(TYPES[g] + ' · ' + n, () => { ftype = g; drawChips(); fill(); }, ftype === g ? 'on' : '')); });
+    tchips.append(el('span', null, 'Qism:'), btn('Barchasi', () => { ftype = 'all'; drawChips(); fill(); }, ftype === 'all' ? 'on' : ''));
+    parts.forEach(([g, name], pi) => tchips.append(btn((pi + 1) + '. ' + name + ' · ' + mine.filter(t => t.p === g).length, () => { ftype = g; drawChips(); fill(); }, ftype === g ? 'on' : '')));
   }
-  const q = el('input', { type: 'search', placeholder: "Raqam yoki mavzu bo'yicha qidirish", value: filter, oninput: e => { filter = e.target.value; fill(); } });
-  const tile = (v, n) => el('div', { class: 'tile' }, el('b', null, v), el('small', null, n));
-  const x = xp(), lv = Math.floor(x / 150), hr = new Date().getHours();
-  app.append(
-    el('div', { class: 'hero' },
-      el('div', null, el('small', null, hr < 5 ? 'Xayrli tun' : hr < 12 ? 'Xayrli tong' : hr < 18 ? 'Xayrli kun' : 'Xayrli kech'), el('h1', null, 'Reading mashqxonasi'),
-        el('p', null, LEVELS[Math.min(lv, LEVELS.length - 1)] + ' · ' + (lv + 1) + '-daraja · ' + x + ' XP'), el('div', { class: 'xp', title: 'Keyingi darajagacha ' + (150 - x % 150) + ' XP' }, el('i', { style: 'width:' + (x % 150) / 1.5 + '%' }))),
-      el('div', { class: 'streak' }, el('b', null, String(streak())), el('small', null, 'kun ketma-ket'))),
-    cont ? el('button', { class: 'cont', onclick: () => go('t' + cont.id) }, el('span', null, el('small', null, 'Davom ettirish'), cont.id + '. ' + cont.t), el('em', null, '→')) : null,
-    el('div', { class: 'tiles' }, tile(fin + ' / ' + all.length, 'yakunlangan test'), tile(done ? Math.round(ok / done * 100) + '%' : '-', 'aniqlik (' + ok + ' / ' + done + ')'), tile(String(wrongList().length), 'xato savol'), tile(String(Object.keys(S.words).length), "saqlangan so'z")),
-    el('div', { class: 'row' }, btn('Tasodifiy test', () => { const r = pool().filter(t => t.q.length), f = r.filter(t => !att(t.id)), p = f.length ? f : r; if (p.length) go('t' + p[Math.floor(Math.random() * p.length)].id); }, 'main'), btn('Rang va mavzu', () => go('soz'))),
-    el('div', { class: 'row grow', style: 'margin-top:14px' }, q), tchips, chips, list);
+  const fin = mine.filter(t => att(t.id) && att(t.id).run === 'done').length;
+  head(bk.name);
+  app.append(el('p', { class: 't' }, bk.sub + '. ' + mine.length + ' ta test, ' + parts.length + ' qism, ' + fin + ' tasi yakunlangan.'),
+    el('div', { class: 'row grow' }, el('input', { type: 'search', placeholder: "Raqam, mavzu yoki bo'lim bo'yicha qidirish", value: filter, oninput: e => { filter = e.target.value; fill(); } }), btn('Tasodifiy test', () => rnd(pool()), 'main')),
+    tchips, chips, list);
   drawChips(); fill();
 }
 
@@ -428,7 +476,7 @@ function passageBox(t, after) {
 }
 function intro(t) {
   const o = Object.assign({ mode: 'practice', tr: true, syn: true, time: 0 }, S.opt), k = D.indexOf(t);
-  head(t.id + '. ' + t.t, k > 0 ? btn('Oldingi', () => go('t' + D[k - 1].id)) : null, k < D.length - 1 ? btn('Keyingi', () => go('t' + D[k + 1].id)) : null);
+  head(label(t), k > 0 && D[k - 1].b === t.b ? btn('Oldingi', () => go('t' + D[k - 1].id)) : null, k < D.length - 1 && D[k + 1].b === t.b ? btn('Keyingi', () => go('t' + D[k + 1].id)) : null);
   if (!t.q.length) { app.append(el('p', { class: 't' }, 'Bu testdan savollar avtomatik ajratilmadi. Quyida uning to\'liq matni.'), el('div', { class: 'box' }, reader('x' + t.id, t.x || '', FULL))); return; }
   const types = [...new Set(t.q.map(q => TYPES[q.ty]))];
   app.append(el('p', { class: 't' }, t.q.length + ' savol (' + t.q[0].n + ' dan boshlanadi). Turlari: ' + types.join(', ') + '.'));
@@ -455,7 +503,7 @@ function intro(t) {
     el('details', { class: 'box' }, el('summary', null, "4. Kalit so'zlar bilan tanishish (ixtiyoriy, " + tk.length + ' ta)'),
       el('p', { class: 't' }, "Javob bo'ladigan so'zlar bu ro'yxatga kiritilmagan."),
       el('div', { class: 'row' }, btn("Tarjimani yashirish / ko'rsatish", () => { hide.v = !hide.v; drawWords(); }, 'sm'), btn('Hammasini saqlash', () => { tk.forEach(w => { S.words[w] = S.words[w] || { box: 0 }; }); save(); drawWords(); }, 'sm')), words),
-    el('details', { class: 'box' }, el('summary', null, '5. Passage matni (ixtiyoriy' + (S.px[t.id] ? ', saqlangan' : '') + ')'), passageBox(t)),
+    t.px ? '' : el('details', { class: 'box' }, el('summary', null, '5. Passage matni (ixtiyoriy' + (S.px[t.id] ? ', saqlangan' : '') + ')'), passageBox(t)),
     el('div', { class: 'row' }, btn('Testni boshlash', () => {
       if (o.mode === 'exam' && !o.time) o.time = 20;
       S.opt = { mode: o.mode, tr: o.tr, syn: o.syn, time: o.time, cus: o.cus };
@@ -504,12 +552,13 @@ function run(t, s) {
     function paint() {
       const sh = shown(), wrong = sh && !s.res[i], open = isOpen();
       box.className = 'q' + (sh ? (s.res[i] ? ' ok' : ' no') : '') + (s.flag[i] ? ' flag' : '');
-      inp.disabled = fin; bCheck.hidden = exam || fin;
+      inp.disabled = fin; bCheck.hidden = exam || fin || !!q.o;
+      if (opts) [...opts.children].forEach(b => { const k = b.dataset.k, me = norm(s.ans[i]) === k; b.className = (me ? 'on' : '') + (sh && k === norm(q.a) && (s.res[i] || fin || open) ? ' ok' : '') + (sh && me && !s.res[i] ? ' no' : ''); });
       const avail = STEPS.filter(([k]) => q[k]), n = Math.min(s.help[i] || 0, avail.length);
       bHelp.hidden = exam || fin || (sh && s.res[i]) || n >= avail.length || open;
       if (n < avail.length) bHelp.textContent = 'Yordam: ' + avail[n][1].toLowerCase();
       bAn.hidden = !sh; bAn.textContent = open ? 'Tahlilni yopish' : wrong ? 'Nega xato? (javob ochiladi)' : 'Tahlil';
-      bSelf.hidden = !(wrong && s.ans[i]);
+      bSelf.hidden = !(wrong && s.ans[i] && !q.o);
       bFlag.textContent = s.flag[i] ? 'Belgilangan' : 'Belgilash'; bFlag.className = s.flag[i] ? 'on' : '';
       out.textContent = '';
       if (open) out.append(analysis(t, q, i, s.ans[i], wrong, help));
@@ -518,31 +567,33 @@ function run(t, s) {
     }
     inp.oninput = () => { s.ans[i] = inp.value; delete s.res[i]; delete s.open[i]; save(); paint(); };
     inp.onkeydown = e => { if (e.key === 'Enter') { check(); const nx = cards[i + 1]; if (nx) nx.inp.focus(); } };
+    const opts = q.o ? el('div', { class: 'opts' }, Object.keys(q.o).sort().map(k => el('button', { type: 'button', 'data-k': k, onclick: () => { if (fin) return; inp.value = k; inp.oninput(); check(); } }, el('b', null, k.toUpperCase()), el('span', null, q.o[k])))) : null;
+    if (opts) inp.hidden = true;
     const quick = q.ty === 'tfng' ? ['TRUE', 'FALSE', 'NOT GIVEN'] : q.ty === 'ynng' ? ['YES', 'NO', 'NOT GIVEN'] : null;
     box.append(el('h3', null, 'Savol ' + q.n + ' · ' + TYPES[q.ty], q.h ? [' · ', q.h] : null),
       quick && !fin ? el('div', { class: 'row', style: 'margin-bottom:8px' }, quick.map(v => btn(v, () => { inp.value = v; inp.oninput(); }, 'sm'))) : '',
-      el('div', { class: 'row' }, inp, bCheck, bHelp, bAn, bSelf, bFlag), out);
+      q.qt ? el('p', { class: 'qt' }, rich(q.qt, help)) : '', opts || '', el('div', { class: 'row' }, inp, bCheck, bHelp, bAn, bSelf, bFlag), out);
     cards.push({ box, inp, paint, check });
     return box;
   }
   /* chap oyna: passage yoki (yakunda) javoblar matni */
-  const two = !!S.px[t.id] || fin, pa = el('div', { class: 'pa' }), pq = el('div', { class: 'pq' }), split = el('div', { class: 'split' + (two ? ' two' : '') }, pa, pq), seg = el('div', { class: 'seg' });
+  const psg = t.px || S.px[t.id], two = !!psg || fin, pa = el('div', { class: 'pa' }), pq = el('div', { class: 'pq' }), split = el('div', { class: 'split' + (two ? ' two' : '') }, pa, pq), seg = el('div', { class: 'seg' });
   let view = S.view === 'x' && !fin ? 'q' : S.view || 'q';
   function setView(v) {
-    view = v; S.view = v; split.className = 'split' + (two ? ' two' : '') + ' v-' + v;
+    view = v; S.view = v; split.className = 'split' + (two ? ' two' : '') + (t.px ? ' stack' : '') + ' v-' + v; seg.hidden = !!t.px;
     seg.textContent = '';
-    [['q', 'Savollar', 'segq'], ['p', 'Passage'], fin ? ['x', "To'liq matn (javob va izohlar)"] : null].filter(Boolean).forEach(([k, n, c]) => seg.append(btn(n, () => setView(k), (view === k ? 'on ' : '') + (c || ''))));
+    [['q', 'Savollar', 'segq'], ['p', 'Matn'], fin && t.x ? ['x', "To'liq matn (javob va izohlar)"] : null].filter(Boolean).forEach(([k, n, c]) => seg.append(btn(n, () => setView(k), (view === k ? 'on ' : '') + (c || ''))));
     pa.textContent = '';
-    const showX = fin && (v === 'x' || (v === 'q' && !S.px[t.id]));
+    const showX = fin && (v === 'x' || (v === 'q' && !psg)) && !!t.x;
     if (showX) pa.append(el('div', { class: 'box' }, el('h3', null, "To'liq matn"), el('p', { class: 't' }, "Matnni belgilang: rang, izoh yoki tarjima tanlash paneli chiqadi."), reader('x' + t.id, t.x || '', FULL)));
-    else if (S.px[t.id]) pa.append(el('div', { class: 'box' }, el('div', { class: 'row', style: 'justify-content:space-between' }, el('h3', null, 'Passage'),
+    else if (psg) pa.append(el('div', { class: 'box' }, el('div', { class: 'row', style: 'justify-content:space-between' }, el('h3', null, 'Passage'),
       el('span', { class: 'row' }, btn('A−', () => { S.fs = Math.max(14, (S.fs || 17) - 1); save(); applyTheme(); }, 'sm'), btn('A+', () => { S.fs = Math.min(24, (S.fs || 17) + 1); save(); applyTheme(); }, 'sm'),
-        btn('Matnni almashtirish', () => { pa.textContent = ''; pa.append(el('div', { class: 'box' }, passageBox(t, route))); }, 'sm'))), reader('p' + t.id, S.px[t.id], help)));
+        t.px ? null : btn('Matnni almashtirish', () => { pa.textContent = ''; pa.append(el('div', { class: 'box' }, passageBox(t, route))); }, 'sm'))), reader('p' + t.id, psg, help)));
     else pa.append(el('div', { class: 'box' }, el('h3', null, 'Passage'), passageBox(t, route)));
   }
   app.className = two ? 'wide' : '';
   const chosen = [s.opt.tr && 'tarjima', s.opt.syn && 'sinonim'].filter(Boolean).join(' va ');
-  head(t.id + '. ' + t.t, btn(fin ? 'Qayta ishlash' : 'Bekor qilish', () => { if (confirm("Shu testdagi javoblaringiz o'chirilib, tanlov oynasi ochilsinmi?")) { delete S.t[t.id]; save(); route(); } }));
+  head(label(t), btn(fin ? 'Qayta ishlash' : 'Bekor qilish', () => { if (confirm("Shu testdagi javoblaringiz o'chirilib, tanlov oynasi ochilsinmi?")) { delete S.t[t.id]; save(); route(); } }));
   app.append(el('p', { class: 't' }, (exam ? 'Imtihon rejimi. ' : 'Mashq rejimi. ') + (fin ? "Test yakunlangan: so'z yordami to'liq ochiq." : chosen ? "So'z yordami: " + chosen + " (so'zni bosing)." : "So'z yordami tanlanmagan.")),
     el('div', { class: 'row top' }, clock, sum, fin ? null : btn('Yakunlash', () => { const empty = t.q.length - answered(s); if (!empty || confirm(empty + " ta savol bo'sh. Yakunlansinmi?")) finish(); }, 'main')),
     el('div', { class: 'prog' }, prog), nav, seg, split);
@@ -576,7 +627,7 @@ function mistakes() {
     el('div', { class: 'row' }, btn("Xatolardagi so'zlar", () => { wmode = 'err'; go('sozlar'); }, 'sm'))));
   w.forEach(({ t, q, i, s }) => {
     const out = el('div');
-    app.append(el('div', { class: 'q no' }, el('h3', null, t.id + '. ' + t.t + ' · savol ' + q.n + ' · ' + TYPES[q.ty]),
+    app.append(el('div', { class: 'q no' }, el('h3', null, label(t) + ' · savol ' + q.n + ' · ' + TYPES[q.ty]),
       el('div', { class: 'row' }, btn('Tahlil', () => { if (out.firstChild) out.textContent = ''; else out.append(analysis(t, q, i, s.ans[i], true, FULL)); }), btn("Testga o'tish", () => go('t' + t.id))), out));
   });
 }
@@ -630,12 +681,14 @@ function settings() {
 function go(h) { location.hash = h; }
 function route() {
   clearInterval(timer); pop.hidden = true; tool.hidden = true; app.textContent = ''; app.className = '';
-  const h = location.hash.slice(1), t = D.find(x => 't' + x.id === h);
+  const h = location.hash.slice(1), t = D.find(x => 't' + x.id === h), bk = BOOKS.find(b => 'b-' + b.id === h);
+  back = t ? 'b-' + t.b : '';
   drawTabs(h, !!(t && att(t.id) && att(t.id).run === 'on'));
   if (t) att(t.id) ? run(t, att(t.id)) : intro(t);
   else if (h === 'xato') mistakes();
   else if (h === 'sozlar') myWords();
   else if (h === 'soz') settings();
+  else if (bk) book(bk);
   else home();
   scrollTo(0, 0);
 }

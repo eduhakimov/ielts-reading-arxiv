@@ -14,6 +14,11 @@ pdf = {int(re.match(r"(\d+)", os.path.basename(p)).group(1)): os.path.relpath(p,
 for t in data:
     t["pdf"] = quote(pdf[t["id"]])
 data.sort(key=lambda t: t["id"])
+for t in data:
+    t["b"] = "ielts"
+dwu = os.path.join(R, "data", "dwu.json")
+if os.path.exists(dwu):
+    data = json.load(io.open(dwu, encoding="utf-8")) + data
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 html = io.open(os.path.join(R, "tools", "shablon.html"), encoding="utf-8").read().replace("__DATA__", blob)
 lugat = io.open(os.path.join(R, "data", "lugat.json"), encoding="utf-8").read().replace("<", "\u003c")
