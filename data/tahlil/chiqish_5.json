@@ -1,0 +1,1304 @@
+{
+ "d136": {
+  "1": {
+   "s": "It was made of shredded newspaper, white thread, a black glove, a green sock, and a pink ribbon.",
+   "k": "nest, black glove, mouse",
+   "e": "Uyada qora qo'lqop bor va uyani sichqon qurgan, demak qo'lqopni sichqon olgan.",
+   "w": {
+    "a": "Onaning yo'qolgan narsasi ip edi, qo'lqop emas.",
+    "b": "Stan o'zi ham paypoq yo'qotgan, u o'g'ri emas.",
+    "c": "Mushuk haqida matnda hech narsa aytilmagan."
+   }
+  },
+  "2": {
+   "s": "Stan hopped up and down in one green sock and one blue sock. “Who would take one green sock?”",
+   "k": "Stan, green sock, missing",
+   "e": "Standa bitta ko'k paypoq bor, yo'qolgan narsasi esa yashil paypoq.",
+   "w": {
+    "a": "Qo'lqopni Jin xola yo'qotgan, Stan emas.",
+    "b": "Ko'k paypoq Stanning oyog'ida turibdi, yo'qolmagan.",
+    "d": "Lenta Jillniki, Stanniki emas."
+   }
+  },
+  "3": {
+   "s": "“It’s a mystery,” she said. “Who is taking our things?”",
+   "k": "mystery, Who is taking our things",
+   "e": "Jill 'sir' deydi va kim narsalarni olayotganini so'raydi. Demak mystery — yechimi topilishi kerak bo'lgan topishmoq.",
+   "w": {
+    "a": "'Roman' ma'nosi bu gapga mos kelmaydi.",
+    "c": "'Film' ma'nosi bu gapga mos kelmaydi.",
+    "d": "Sichqon — sirning javobi, 'mystery' so'zining ma'nosi emas."
+   }
+  },
+  "4": {
+   "s": "There in a cabinet was a nest. It was made of shredded newspaper, white thread, a black glove, a green sock, and a pink ribbon.",
+   "k": "cabinet, nest, pink ribbon",
+   "e": "Uyaning ichida pushti lenta bor, u Jillning yo'qolgan lentasi.",
+   "w": {
+    "a": "Uyada yashil paypoq bor, ko'k emas.",
+    "b": "Uchta emas, beshta sichqon bolasi bor.",
+    "c": "Bu qush uyasi emas, sichqon uyasi."
+   }
+  }
+ },
+ "d137": {
+  "1": {
+   "s": "Kids stopped playing hide and seek. They stopped playing tag.",
+   "k": "playing, hide and seek, tag",
+   "e": "Bolalar yashirinmachoq va quvlashmachoq (tag) o'ynagan. Variantlardan faqat tag matnda bor.",
+   "w": {
+    "a": "'Kick the can' o'yini matnda yo'q.",
+    "b": "Firefighter — o'yin emas, o't o'chiruvchi.",
+    "c": "'Hide the cat' matnda yo'q; bolalar 'hide and seek' o'ynagan."
+   }
+  },
+  "2": {
+   "s": "Susan got a ladder from her house. She tried to reach the kitten. The ladder was too short.",
+   "k": "Susan, ladder, too short",
+   "e": "Susan uyidan narvon olib keldi, lekin u juda past edi. Demak qisqa narvon.",
+   "w": {
+    "a": "Baland narvonni o't o'chiruvchi olib kelgan, Susan emas.",
+    "c": "O't o'chirish mashinasini Joe chaqirgan, Susan olmagan.",
+    "d": "Mushukchani Susan olmaydi, uni o't o'chiruvchi qutqaradi."
+   }
+  },
+  "3": {
+   "s": "Finally, Joe had an idea. “I’ll call the fire department,” he said.",
+   "k": "Joe, call, fire department",
+   "e": "Joe 'I'll call the fire department' deydi, ya'ni o't o'chirish xizmatini u chaqiradi.",
+   "w": {
+    "a": "Susan narvon keltirgan, o't o'chiruvchilarni chaqirmagan.",
+    "c": "Mrs. Miller oxirida paydo bo'ladi, mushukcha egasi.",
+    "d": "Marvin — ko'chaning nomi, odam emas."
+   }
+  },
+  "4": {
+   "s": "“My kitty!” said Mrs. Miller. “Was she on fire?”",
+   "k": "Mrs. Miller, fire, firefighter held the kitten",
+   "e": "Mrs. Miller o't o'chiruvchi mushukchani ushlab turganini ko'rib, 'u yonganmi?' deb o'ylaydi.",
+   "w": {
+    "b": "Matnda alanga ko'rilgani aytilmagan.",
+    "c": "Daraxt yonmagan; mushukcha undan qutqarilgan.",
+    "d": "Shlang (hose) haqida matnda gap yo'q."
+   }
+  }
+ },
+ "d138": {
+  "1": {
+   "s": "“You are right,” he told Grandma that night. “The ocean is powerful.",
+   "k": "ocean, powerful, You are right",
+   "e": "Oxirida Jin buvisiga 'okean kuchli' deb tan oladi.",
+   "w": {
+    "a": "Jin avval shunday o'ylagan, lekin keyin fikridan qaytgan.",
+    "b": "Okean uni boshiga urgan, qo'liga emas; bu asosiy saboq ham emas.",
+    "d": "Okeanda to'lqinlar bor, ular Jinni uloqtiradi."
+   }
+  },
+  "2": {
+   "s": "He waited for a wave.",
+   "k": "waited for a wave, surfboard",
+   "e": "Jin to'lqinni kutadi, ya'ni wave — suvning ko'tarilgan qismi (to'lqin).",
+   "w": {
+    "a": "'Goodbye' ma'nosi (qo'l silkitish) bu yerga mos emas.",
+    "c": "'A glass of water' — bir stakan suv, to'lqin emas.",
+    "d": "'Hand' ma'nosi bu yerga mos emas."
+   }
+  },
+  "3": {
+   "s": "A big wave slapped him on the head. He almost lost his surfboard.",
+   "k": "almost lost, surfboard",
+   "e": "Matnda aynan 'he almost lost his surfboard' deyilgan.",
+   "w": {
+    "b": "Buvisini yo'qotmaydi, u bilan kechqurun gaplashadi.",
+    "c": "Boshini yo'qotmaydi, to'lqin unga urilgan xolos.",
+    "d": "Okeanni yo'qotib bo'lmaydi; bu mantiqsiz variant."
+   }
+  },
+  "4": {
+   "s": "He swam and swam toward the shore. He was very tired.",
+   "k": "swam and swam, toward the shore, very tired",
+   "e": "U qirg'oq tomon to'xtamay suzgani uchun charchagan.",
+   "w": {
+    "a": "Jinning ko'p surf qilishi charchash sababi sifatida aytilmagan.",
+    "b": "Uxlamasligi haqida matnda gap yo'q.",
+    "d": "Surfboard'ini yo'qotishiga oz qolgan, lekin charchash sababi suzish."
+   }
+  }
+ },
+ "d139": {
+  "1": {
+   "s": "“We are going on an adventure,” said Bob to his friends. “We need to be prepared.”",
+   "k": "prepared, picnic, I am prepared",
+   "e": "Bob 'tayyor bo'lish kerak' deydi va oxirida picnic uchun tayyor ekanini ko'rsatadi. 'Be Prepared' shu g'oyani aytadi.",
+   "w": {
+    "a": "Quicksand (quyqa qum) faqat Stivning qo'rquvi, asosiy g'oya emas.",
+    "b": "Tina'ning hushtagi bitta tafsilot, butun hikoya emas.",
+    "d": "Bobning arqoni yo'q; arqonni Stiv olib kelgan."
+   }
+  },
+  "2": {
+   "s": "Tina brought a whistle. “You never know when you might get lost and have to call someone,” she said.",
+   "k": "Tina, whistle, get lost",
+   "e": "Tina adashib qolsa, birovni chaqirish uchun hushtak olgan.",
+   "w": {
+    "a": "Quicksand haqida Stiv gapirgan, Tina emas.",
+    "b": "Tina piknik haqida bilmagan; hushtakni adashib qolish uchun olgan.",
+    "c": "Bobning qulog'iga puflash matnda yo'q."
+   }
+  },
+  "3": {
+   "s": "Steve brought a rope. “You never know when you will have to pull someone out of quicksand,” he said.",
+   "k": "Steve, rope, pull someone out of quicksand",
+   "e": "Stiv quyqa qumdan birovni tortib olish uchun arqon olgan.",
+   "w": {
+    "b": "Ko'lmakdan (puddle) tortish haqida gap yo'q.",
+    "c": "Devor yoki g'ishtdan tortish haqida gap yo'q.",
+    "d": "Pikniqqa tortish haqida gap yo'q."
+   }
+  },
+  "4": {
+   "s": "“It’s a picnic,” he said. “I am prepared. Are you?”",
+   "k": "Bob, picnic, I am prepared",
+   "e": "Bob piknik uchun yeguliklar olgan va 'I am prepared' deydi.",
+   "w": {
+    "a": "Quicksand uchrashmaydi; bu Stivning tayyorgarligi edi.",
+    "c": "Adashmaydilar; hushtak Tina'niki.",
+    "d": "Tornado haqida matnda umuman gap yo'q."
+   }
+  }
+ },
+ "d140": {
+  "1": {
+   "s": "Dad put spare change in a tin. He put the tin in his sock drawer.",
+   "k": "spare change, tin",
+   "e": "Dada qolgan mayda pullarni tunuka qutiga (tin) solgan.",
+   "w": {
+    "a": "Note (xat) keyinroq qutidan topiladi, pul solingan joy emas.",
+    "b": "Poyabzal haqida matnda gap yo'q.",
+    "c": "Paypoq (sock) tortmada, pul esa qutida."
+   }
+  },
+  "2": {
+   "s": "He put three nickels in his pocket and went to the store to buy candy.",
+   "k": "three nickels, buy candy",
+   "e": "Jon uch nikelni cho'ntagiga solib, do'konga konfet olishga boradi.",
+   "w": {
+    "a": "Paypoqlarni Jon sotib olmaydi.",
+    "c": "Bank qaroqchisi sotib olinadigan narsa emas.",
+    "d": "Toza kiyimlarni u faqat joylashtirishga yordam bergan."
+   }
+  },
+  "3": {
+   "s": "There in the tin was a note.",
+   "k": "fourth week, tin, note",
+   "e": "To'rtinchi haftada Jon qutidan xat topadi.",
+   "w": {
+    "b": "Tangalarni Jon olib qo'ygan; qutida xat bor.",
+    "c": "Paypoq tortmada, qutida emas.",
+    "d": "Bank so'zi faqat xatda 'bank robbers' sifatida uchraydi."
+   }
+  },
+  "4": {
+   "s": "John felt so bad. He did chores and earned money. Then he put it all back into Dad’s tin.",
+   "k": "felt so bad, earned money, put it all back",
+   "e": "Jon aybini his qilib, ishlab topgan pulini qutiga qaytaradi, ya'ni dadasiga qarzini to'laydi.",
+   "w": {
+    "a": "Bank o'g'irlash — xatdagi ogohlantirish, Jonning maqsadi emas.",
+    "b": "Paypoq sotib olish haqida matnda gap yo'q.",
+    "d": "Konfet sotib olish uchun u avval pulni o'g'irlagan, ishlashning sababi bu emas."
+   }
+  }
+ },
+ "d141": {
+  "1": {
+   "s": "Her tummy was swollen. She looked very full. “Look who ate the apples!” said Mom.",
+   "k": "tummy swollen, very full, ate the apples",
+   "e": "Poni olmalarni yeb qo'ygan, shuning uchun qorni shishgan.",
+   "w": {
+    "a": "Mariyani poni yemagan, u odam.",
+    "b": "Daraxtni yeganligi haqida gap yo'q, olmalarni yegan.",
+    "c": "Gullarni yeganligi haqida matnda gap yo'q."
+   }
+  },
+  "2": {
+   "s": "Mom and Maria lived on a farm.",
+   "k": "live, farm",
+   "e": "Matnda aynan 'lived on a farm' deyilgan.",
+   "w": {
+    "a": "Ular olma daraxtida emas, fermada yashaydi.",
+    "b": "Otxona (stall) haqida matnda gap yo'q; ular fermada yashaydi.",
+    "c": "Ular shaharda yashamaydi, ferma bor."
+   }
+  },
+  "3": {
+   "s": "But the next morning, all the apples were gone.",
+   "k": "pony, all the apples, gone",
+   "e": "Poni qorni shishib yotibdi: barcha olmalarni u yegan.",
+   "w": {
+    "a": "Ularning fermasida otlar ham, poni ham bor.",
+    "c": "Maria olmalarni yemagan, u 'No' deb javob bergan.",
+    "d": "Poni qora, oq emas."
+   }
+  },
+  "4": {
+   "s": "Then, they saw their black pony. She was lying down.",
+   "k": "lying down, black pony",
+   "e": "Poni yotgan (dam olayotgan), ya'ni 'lying' — yotib dam olish.",
+   "w": {
+    "b": "Yolg'on gapirish — 'lying'ning boshqa ma'nosi, bu yerga mos emas.",
+    "c": "Halol bo'lmaslik ham bu yerda mos kelmaydi.",
+    "d": "Stulda o'tirish emas, poni yerda yotibdi."
+   }
+  }
+ },
+ "d142": {
+  "1": {
+   "s": "Then Jill looked out the window. There was a red face with red eyes. She screamed.",
+   "k": "looked out the window, red face",
+   "e": "Jill derazadan qizil yuz va qizil ko'zlarni ko'radi, keyin bu uning akasi/ukasi Travis ekani ma'lum bo'ladi.",
+   "w": {
+    "a": "Goblin Jillning o'zi to'qigan hikoyada, haqiqatda emas.",
+    "b": "Derazada qiz emas, Jillning birodari Travis turgan.",
+    "c": "Yirtqich haqida matnda gap yo'q; uni goblin deb o'ylashgan."
+   }
+  },
+  "2": {
+   "s": "Jill asked her friends to spend the night. They had a slumber party.",
+   "k": "spend the night, slumber party",
+   "e": "Do'stlar tunni Jillnikida o'tkazadi, ya'ni 'stay over' (qolish).",
+   "w": {
+    "b": "'Give money' — pul berish, bu yerga mos emas.",
+    "c": "'Buy something' — biror narsa sotib olish, bu yerga mos emas.",
+    "d": "'Pay' — to'lash, tunash ma'nosida emas."
+   }
+  },
+  "3": {
+   "s": "They told scary stories in the dark.",
+   "k": "told scary stories, in the dark",
+   "e": "Matnda aynan 'in the dark' deyilgan.",
+   "w": {
+    "a": "Yorug'likda emas, qorong'ida.",
+    "b": "Daraxtlar haqida gap yo'q.",
+    "d": "Kunduzi emas, tunda."
+   }
+  },
+  "4": {
+   "s": "He held a flashlight under his chin. It made his face and eyes look red.",
+   "k": "flashlight, red, eyes",
+   "e": "Travis fonarni iyagi tagida ushlagan, shu sababli ko'zlari qizil ko'ringan.",
+   "w": {
+    "a": "Goblin yo'q edi; bu Jillning hikoyasi.",
+    "c": "Jillning hikoyasi qo'rquv uyg'otgan, lekin ko'zni qizartirmagan.",
+    "d": "Qichqiriq ko'zni qizartira olmaydi."
+   }
+  }
+ },
+ "d143": {
+  "1": {
+   "s": "When it was time for school, she cried. She didn’t want to leave her mice.",
+   "k": "time for school, cried, leave her mice",
+   "e": "Maktabga borish vaqti kelganda u sichqonlarini tashlab ketishni istamay yig'laydi.",
+   "w": {
+    "a": "Maktabni yoqtirmasligi haqida matnda gap yo'q.",
+    "b": "U sichqonlarni sevadi, yoqtirmaslik unga zid.",
+    "d": "Kasal ekani haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "Then, they heard a squeaking sound. “What is that?” asked the teacher.",
+   "k": "squeaking sound, mice",
+   "e": "Chiyillash Missining kurtkasidagi ikki sichqondan chiqqan.",
+   "w": {
+    "a": "Missi emas, kurtkasidagi sichqonlar chiyillagan.",
+    "b": "O'qituvchi savol berib turgan, chiyillamagan.",
+    "c": "Parta haqida matnda gap yo'q."
+   }
+  },
+  "3": {
+   "s": "The sounds came from Missy’s coat. The teacher reached into the pocket.",
+   "k": "Missy’s coat, pocket",
+   "e": "Sichqonlar Missining kurtkasi cho'ntagida edi.",
+   "w": {
+    "a": "Partada emas, kurtkasi cho'ntagida.",
+    "c": "Kitob haqida matnda gap yo'q.",
+    "d": "Ular uyda emas, maktabda, kurtkada."
+   }
+  },
+  "4": {
+   "s": "“I missed them,” said Missy. “They wanted to come to school!”",
+   "k": "I missed them, come to school",
+   "e": "Missi sichqonlarini sog'inganligi uchun ularni olib kelgan.",
+   "w": {
+    "b": "Suv kerak degan gap yo'q; ular uyda ovqat-suv olardi.",
+    "c": "Sichqonlar test yozmaydi.",
+    "d": "Ular jim emas edi, chiyillagan."
+   }
+  }
+ },
+ "d144": {
+  "1": {
+   "s": "Brian and Joann had gone hiking in the snow with their dog, Max.",
+   "k": "hiking, in the snow",
+   "e": "Matnda 'hiking in the snow' deyilgan, ya'ni qor ustida sayr.",
+   "w": {
+    "a": "Ular ko'lda emas, qorda sayr qilyapti; ko'lga keyin yetib boradi.",
+    "b": "Quyoshli emas, qor bor.",
+    "d": "Daryo haqida gap yo'q, muzlagan ko'l bor."
+   }
+  },
+  "2": {
+   "s": "There was Max. He had broken through the ice. Now, he was trying to swim in freezing water.",
+   "k": "Max, broken through the ice, lake",
+   "e": "Maks muzni sindirib, ko'lga tushib ketgan.",
+   "w": {
+    "a": "Ayiq uni yemaydi; Joann faqat qo'rqqan.",
+    "b": "U cho'kmaydi, Brian uni qutqaradi.",
+    "d": "Maks Brianni qutqarmaydi, aksincha."
+   }
+  },
+  "3": {
+   "s": "Brian and Joann ran to the side of a frozen lake.",
+   "k": "frozen lake, ice",
+   "e": "Ko'l muz bilan qoplangan, ya'ni frozen — muzlagan.",
+   "w": {
+    "b": "Muz kublari — 'ice cubes', bu ko'l emas.",
+    "c": "Muzqaymoq ma'nosi mos emas.",
+    "d": "Qor bo'roni (blizzard) boshqa narsa."
+   }
+  },
+  "4": {
+   "s": "He grabbed the dog’s collar and pulled him out.",
+   "k": "grabbed the dog’s collar, pulled him out",
+   "e": "Brian Maksning bo'yinbog'ini ushlab tortib chiqaradi, demak Maksda bo'yinbog' bor.",
+   "w": {
+    "a": "Maksning bog'ichi (leash) haqida gap yo'q.",
+    "b": "Maksning bo'yinbog'ini Joann emas, Brian ushlaydi.",
+    "d": "Ko'l muzlagan edi, bu gap noto'g'ri."
+   }
+  }
+ },
+ "d145": {
+  "1": {
+   "s": "Simon was confused. He kept finding dots of flour. They were on the street and under trees, all the way to school.",
+   "k": "finding dots of flour, street",
+   "e": "Saymon ko'chada un nuqtalarini topadi.",
+   "w": {
+    "a": "Un xaltasini topmaydi, faqat nuqtalarni.",
+    "b": "Kosmik changni do'sti Greys taxmin qilgan, topilmagan.",
+    "c": "Futbolka yugurayotganlar kiygan, Saymon topmagan."
+   }
+  },
+  "2": {
+   "s": "But he was glad he had solved the mystery.",
+   "k": "follow, park, solved the mystery",
+   "e": "Saymon un nuqtalari sirini ochmoqchi bo'lib, parkgacha ergashadi.",
+   "w": {
+    "a": "Yuguruvchi emas, u kuzatuvchi.",
+    "c": "Kosmosga ketmoqchi emas, Greys faqat taxmin qilgan.",
+    "d": "O'yinda u qatnashmaydi, keyin tushunadi."
+   }
+  },
+  "3": {
+   "s": "One runner marks a trail with dots of flour.",
+   "k": "marks a trail, dots of flour",
+   "e": "Yuguruvchi un nuqtalari bilan yo'lni 'belgilaydi', ya'ni 'shows' (ko'rsatadi).",
+   "w": {
+    "b": "Bolalar bu yerga mos emas.",
+    "c": "Yuguruvchilar — odamlar, 'marks' ma'nosi bu emas.",
+    "d": "'Grade' — baho, bu gapga mos emas."
+   }
+  },
+  "4": {
+   "s": "“We’re playing a game,” they said to Simon.",
+   "k": "playing a game, flour trail",
+   "e": "Un nuqtalari yuguruvchilar o'ynayotgan o'yinning bir qismi.",
+   "w": {
+    "a": "Maktab haqida emas, parkdagi o'yin.",
+    "b": "Tort haqida matnda gap yo'q.",
+    "d": "Piknik haqida matnda gap yo'q."
+   }
+  }
+ },
+ "d146": {
+  "1": {
+   "s": "Mother answered it. It was Mrs. Montez. “Have you seen my cat?” she said.",
+   "k": "Mrs. Montez, my cat, green eyes, hissed",
+   "e": "Ko'zlari yashil va xirillagan mavjudot — Mrs. Montezning mushugi.",
+   "w": {
+    "a": "Brynnli yo'q, u karavotdan tashqarida.",
+    "c": "Mrs. Montez — telefondagi ayol, karavot ostida emas.",
+    "d": "Onasi telefonda gaplashayotgan edi."
+   }
+  },
+  "2": {
+   "s": "“Monsters are not real,” said Mother.",
+   "k": "Mother, Monsters are not real",
+   "e": "Ona 'monsters are not real' deydi.",
+   "w": {
+    "a": "Yashil ko'zlarni Brynnli aytgan, onasi emas.",
+    "b": "Ona aksincha 'monsters are not real' deydi.",
+    "c": "Xirillash haqida ona gapirmagan."
+   }
+  },
+  "3": {
+   "s": "Mother answered it. It was Mrs. Montez. “Have you seen my cat?” she said.",
+   "k": "Mrs. Montez, cat",
+   "e": "Mrs. Montez mushugini yo'qotgan, shuning uchun qo'ng'iroq qilgan.",
+   "w": {
+    "b": "Karavot ostida yirtqich yo'q, mushuk edi.",
+    "c": "Ona qovoq uchirmaydi va xirillamaydi.",
+    "d": "Ko'zlar ko'k emas, yashil."
+   }
+  },
+  "4": {
+   "s": "There is a monster under my bed. It has green eyes.",
+   "k": "monster, green eyes, hissed",
+   "e": "Hikoya 'monster' deb o'ylangan, aslida esa mushuk bo'lib chiqadi: 'Cat Monster'.",
+   "w": {
+    "a": "Itga oid hech narsa yo'q.",
+    "c": "Sariq ko'zli mushuk noto'g'ri: ko'zlar yashil.",
+    "d": "Ilon haqida gap yo'q, mavjudot mushuk."
+   }
+  }
+ },
+ "d147": {
+  "1": {
+   "s": "Carlos and Maya walked through the old ruins of a city in Mexico.",
+   "k": "old ruins of a city, Mexico",
+   "e": "Matnda ruins — Meksikadagi qadimiy shahar xarobalari. Demak 'ruins' bu yerda 'an old city'.",
+   "w": {
+    "b": "'Wrecks' — vayron qiladi, bu gapda esa qadimiy shahar nazarda tutilgan.",
+    "c": "'Destroys' — yo'q qiladi (fe'l); bu yerda 'ruins' ot, qadimiy shahar.",
+    "d": "'Hurts' — og'ritadi, bu gapga mos emas."
+   }
+  },
+  "2": {
+   "s": "“Do not wander into the jungle,” said the tour guide. “It is dark and full of danger.”",
+   "k": "tour guide, dark, full of danger",
+   "e": "Gid o'rmon qorong'i va xavf-xatarga to'la, ya'ni dangerous, deydi.",
+   "w": {
+    "a": "Gid o'rmonni 'qiziqarli' demagan, aksincha ogohlantirgan.",
+    "b": "'Bright' (yorqin) emas, gid 'dark' degan; yorqin narsa — qush.",
+    "d": "'Old' qadimiy xarobalarga tegishli, o'rmonga emas."
+   }
+  },
+  "3": {
+   "s": "He saw a bright orange bird in a palm tree. It flew away. He followed it into the jungle.",
+   "k": "bright orange bird, followed, into the jungle",
+   "e": "Karlos to'q sariq qushni ko'rib, uning ortidan o'rmonga kiradi.",
+   "w": {
+    "a": "Kungaboqar urug'lari ortidan Maya keladi, Karlos emas.",
+    "c": "Gid ortidan emas, u gidga quloq solmagan.",
+    "d": "Maya unga keyin yetib keladi, Karlos uning ortidan yurmagan."
+   }
+  },
+  "4": {
+   "s": "Your sunflower seeds fell out. They made a trail so I could find you.",
+   "k": "sunflower seeds, trail, find you",
+   "e": "Maya Karlosning kungaboqar urug'lari izidan boradi.",
+   "w": {
+    "a": "Qushni Karlos kuzatgan, Maya emas.",
+    "b": "Tosh haqida faqat xarobalarda gap ketadi, iz emas.",
+    "c": "Pechenye haqida matnda gap yo'q."
+   }
+  }
+ },
+ "d148": {
+  "1": {
+   "s": "Uncle Steve needed his glasses to read a book.",
+   "k": "needed his glasses, read a book",
+   "e": "Matnning boshida: ko'zoynak kitob o'qish uchun kerak.",
+   "w": {
+    "a": "Tish yuvish uchun ko'zoynak kerak deyilmagan.",
+    "b": "Opasini topish uchun emas, u opasidan ko'zoynagini so'raydi.",
+    "c": "Sochni taramoq uchun ko'zoynak aytilmagan."
+   }
+  },
+  "2": {
+   "s": "He even found his missing watch, but no glasses.",
+   "k": "found, missing watch",
+   "e": "Hammomda u yo'qolgan soatini topadi.",
+   "w": {
+    "a": "Tayoqcha emas, saqich (stick of gum) topgan.",
+    "b": "Rezina qo'lqop emas, rezina tasma (rubber band) topgan.",
+    "d": "Kitob uning topgani emas, kerak bo'lgan narsa."
+   }
+  },
+  "3": {
+   "s": "He even found his missing watch, but no glasses.",
+   "k": "found, missing watch",
+   "e": "Bu yerda watch — soat, ya'ni vaqtni ko'rsatuvchi asbob.",
+   "w": {
+    "a": "'Stare' — tikilib qaramoq; bu gapda 'watch' soat degani.",
+    "c": "'Look at' — qaramoq; bu yerda 'watch' ot, soat.",
+    "d": "'Blink' ko'z qisish, soatga aloqasi yo'q."
+   }
+  },
+  "4": {
+   "s": "“Steve,” she said, “They are on your head!”",
+   "k": "sister laughed, on your head",
+   "e": "Ko'zoynak uning boshida edi, shuning uchun opasi kulgan.",
+   "w": {
+    "b": "Ko'zoynak qo'lida emas, boshida.",
+    "c": "Ko'zoynak stoli tortmasida emas.",
+    "d": "Soatni u topgan, lekin opasi bunga kulmaydi."
+   }
+  }
+ },
+ "d149": {
+  "1": {
+   "s": "It followed as she walked into the kitchen where Dad took a tray of chocolate chip cookies from the oven.",
+   "k": "kitchen, chocolate chip cookies",
+   "e": "Eng mazali hid oshxonadagi pechenye hididan edi.",
+   "w": {
+    "a": "Choy yoqimli, lekin 'eng mazali hid' emas.",
+    "b": "Atirgul ham yaxshi hid, ammo eng mazali emas.",
+    "d": "Velosiped hidi haqida matnda gap yo'q."
+   }
+  },
+  "2": {
+   "s": "It followed as she walked into the kitchen where Dad took a tray of chocolate chip cookies from the oven.",
+   "k": "Dad, chocolate chip cookies, oven",
+   "e": "Pechenyeni dada pishirgan.",
+   "w": {
+    "a": "Atirgullarni Mrs. Miller o'stiradi, janob Li emas.",
+    "b": "Pechenyeni Mrs. Miller emas, dada pishirgan.",
+    "c": "Anne atirgulni hidlaydi, romashka (daisy) emas."
+   }
+  },
+  "3": {
+   "s": "Anne stuck her nose into a big red rose.",
+   "k": "stuck her nose, big red rose",
+   "e": "Anne burnini atirguldan ichkariga tiqadi, ya'ni 'stuck' — itarib kiritmoq (pushed).",
+   "w": {
+    "a": "'Glue' — yelim; Anne burnini yelimlamagan, tiqqan.",
+    "c": "'Trapped' — tuzoqqa tushgan; burni tiqilib qolgani aytilmagan.",
+    "d": "'Paste' — yopishtirish/xamir, bu gapga mos emas."
+   }
+  },
+  "4": {
+   "s": "It followed as she walked into the kitchen where Dad took a tray of chocolate chip cookies from the oven.",
+   "k": "kitchen, Dad, cookies",
+   "e": "Pechenye Anne uyidagi oshxonadan keladi, dadasi pishirgan.",
+   "w": {
+    "b": "Bozordan choy hidi kelgan, pechenye emas.",
+    "c": "Mrs. Miller atirgul o'stiradi, oshxonasi emas.",
+    "d": "Dada atirgul emas, pechenye pishirgan."
+   }
+  }
+ },
+ "d150": {
+  "1": {
+   "s": "The object was a Snowy Owl. It landed on the runway.",
+   "k": "object, Snowy Owl, landed on the runway",
+   "e": "Boshqaruv minorasi 'The object was a Snowy Owl' deydi.",
+   "w": {
+    "a": "Arvoh yo'q; Pat shunday o'ylagan xolos.",
+    "b": "Uchta erkak yo'lakka mashinada keladi, ular qo'nmaydi.",
+    "d": "Uchuvchi — Pat, u samolyotni to'xtatgan."
+   }
+  },
+  "2": {
+   "s": "Pat felt bad for making them late.",
+   "k": "Pat felt bad, making them late",
+   "e": "Yo'lovchilar kechikayotgani uchun Pat o'zini yomon his qiladi.",
+   "w": {
+    "a": "Kasal ekani haqida gap yo'q.",
+    "b": "Boyqushni bosib ketmaydi, u samolyotni to'xtatgan.",
+    "c": "Arvohdan qo'rqish Pat'ning xafa bo'lishi sababi emas."
+   }
+  },
+  "3": {
+   "s": "Pat’s heart pounded.",
+   "k": "Pat’s heart, pounded",
+   "e": "Yurak 'pounded' — tez-tez urmoq (beat).",
+   "w": {
+    "b": "'Smashed' (ezib tashlamoq) yurakka mos emas.",
+    "c": "'Hammer' — bolg'a, yurakka mos emas.",
+    "d": "'Fist' (musht) bu yerga mos emas."
+   }
+  },
+  "4": {
+   "s": "“Pat to Control Tower. There is a big white object on the runway.”",
+   "k": "big white object, Snowy Owl, wide wings",
+   "e": "Yo'lakdagi katta oq narsa qor boyqushi (Snowy Owl) bo'lib chiqadi, demak ular katta va oq.",
+   "w": {
+    "b": "Arvoh — Pat'ning xayoli, boyqush emas.",
+    "c": "Boyqushning qanotlari keng, qanotsiz emas.",
+    "d": "Samolyot boshqa narsa; boyqush uchib ketgan."
+   }
+  }
+ },
+ "d151": {
+  "1": {
+   "s": "But the young owl could not hoot yet. He was not old enough.",
+   "k": "could not hoot yet, not old enough",
+   "e": "Yosh boyqush hali 'hoot' (boyqushcha ovoz) chiqara olmaydi, chunki hali kichik.",
+   "w": {
+    "a": "U keksa emas, aksincha kichik.",
+    "b": "Qarg'a boshqa qahramon, boyqush emas.",
+    "c": "U ona emas, yosh boyqush."
+   }
+  },
+  "2": {
+   "s": "He took a deep breath through his beak. He blew out air.",
+   "k": "beak, breath, blew out air",
+   "e": "Boyqush havoni tumshug'i (beak) orqali oladi, demak beak — uning og'zi.",
+   "w": {
+    "a": "Oyoq (foot) emas, tumshuq nafas olish uchun.",
+    "c": "Qo'l (arm) emas, boyqushda qanot bor.",
+    "d": "Qanot uchish uchun, nafas olish uchun emas."
+   }
+  },
+  "3": {
+   "s": "He opened his eyes to see a crow flying straight toward him.",
+   "k": "crow, flying straight toward him",
+   "e": "Unga qarg'a to'g'ri uchib kelgan.",
+   "w": {
+    "b": "Ona boyqush uni qo'llagan, unga uchib kelmagan.",
+    "c": "Boshqa boyqush haqida gap yo'q.",
+    "d": "Samolyot haqida matnda gap yo'q."
+   }
+  },
+  "4": {
+   "s": "The owl flew after him, hooting happily all the while. His mother had been right!",
+   "k": "hooting happily, mother had been right",
+   "e": "Oxirida u 'hoot' qila oladi va xursand bo'ladi, onasi to'g'ri aytgan edi.",
+   "w": {
+    "a": "Uchishni u oldin ham bilgan.",
+    "c": "Havo puflashni u oldin ham bilgan, endi tovush chiqardi.",
+    "d": "U hali yosh edi, bu xursandlik sababi emas."
+   }
+  }
+ },
+ "d152": {
+  "1": {
+   "s": "Sammy didn’t tell anyone the truth. He didn’t know how to swim.",
+   "k": "didn’t tell the truth, didn’t know how to swim",
+   "e": "Sammi suzishni bilmaydi, shuning uchun qo'rqadi.",
+   "w": {
+    "a": "Tulen bo'lishning o'zi qo'rquv sababi emas; sabab — suzishni bilmaslik.",
+    "b": "Flipperlari bor, bu qo'rquv sababi emas; ular suzishga yordam beradi.",
+    "c": "Suv iflos deyilmagan."
+   }
+  },
+  "2": {
+   "s": "“I’m going to teach you how to swim,” she said.",
+   "k": "Sue, teach you how to swim",
+   "e": "Sue unga suzishni o'rgatadi.",
+   "w": {
+    "a": "Uni suvga tashlamaydi; Sammi o'zi tushib ketadi.",
+    "c": "Uni masxara qilmaydi, aksincha yordam beradi.",
+    "d": "Quruqlikda emas, suvda mashq qildiradi."
+   }
+  },
+  "3": {
+   "s": "Then he put his head in the water. Suddenly, he fell in!",
+   "k": "put his head in the water, fell in",
+   "e": "Boshini suvga solgach u suvga tushib ketadi.",
+   "w": {
+    "a": "Kasal bo'lishi haqida gap yo'q.",
+    "c": "Yig'lamaydi, avval qo'rqadi, keyin quvonadi.",
+    "d": "Quruqlikda o'tirmaydi, suvda."
+   }
+  },
+  "4": {
+   "s": "“I’m going to teach you how to swim,” she said. “Then, you can have fun with us.”",
+   "k": "friend Sue, teach, have fun with us",
+   "e": "Do'st Sue yordam beradi va Sammi quvonadi: yaxshi do'st — yordam beruvchi do'st.",
+   "w": {
+    "b": "Suzish qo'rqinchli emas; Sammi suzishni yoqtiradi.",
+    "c": "Quruqlikda qolish saboq emas, Sammi suvga tushadi.",
+    "d": "Yaxshi do'st o'rgatadi, shuning uchun bu gap noto'g'ri."
+   }
+  }
+ },
+ "d153": {
+  "1": {
+   "s": "She always landed on her head. This is how she got the name “Ouch.”",
+   "k": "landed on her head, name “Ouch”",
+   "e": "Ouch doim boshiga qo'nardi va ismi shundan kelgan.",
+   "w": {
+    "b": "Oyoqlariga qo'nish uning ismiga sabab emas.",
+    "c": "G'azablangani uchun emas.",
+    "d": "Daraxtga chiqqani uchun emas."
+   }
+  },
+  "2": {
+   "s": "Like magic, she landed on her feet.",
+   "k": "landed on her feet, come to a stop",
+   "e": "Ouch oyoqqa tushib to'xtaydi, demak 'land' — qo'nmoq, to'xtamoq.",
+   "w": {
+    "a": "'Ground' (yer) ot, bu yerda fe'l.",
+    "b": "'Earth' ham ot, mos emas.",
+    "d": "Shikast olish 'land'ning ma'nosi emas."
+   }
+  },
+  "3": {
+   "s": "Once there was a clumsy cat named Ouch.",
+   "k": "clumsy cat, always landed on her head",
+   "e": "Ouch doim boshiga qo'nadi, ya'ni u chaqqon emas, qo'pol (clumsy).",
+   "w": {
+    "a": "U yomon emas, hech kimga zarar qilmagan.",
+    "b": "Jahldor ekanligi haqida gap yo'q.",
+    "d": "U ahmoq emas, otasining maslahatiga amal qilib uddalaydi."
+   }
+  },
+  "4": {
+   "s": "Then she did a somersault and a half-twist. Like magic, she landed on her feet.",
+   "k": "somersault, half-twist, landed on her feet",
+   "e": "Ouch somersault va yarim burilish qilgani uchun oyoqlariga qo'nadi.",
+   "w": {
+    "a": "Daraxtga chiqish va sakrash avval ham bor edi, lekin boshiga tushgan.",
+    "b": "Otasi uni tomosha qilmagan, faqat maslahat bergan.",
+    "d": "U aka-singillarini yoqtirmaydi deyilmagan."
+   }
+  }
+ },
+ "d154": {
+  "1": {
+   "s": "Gossip happens when you talk about someone behind his or her back.",
+   "k": "Gossip, behind his or her back",
+   "e": "G'iybat — birovning orqasidan gapirish, buning natijasi Freddi xafa bo'lishi. Demak bu yomon ish.",
+   "w": {
+    "a": "G'iybat yaxshi ish emas, Freddi uchun yomon bo'ldi.",
+    "c": "G'iybat faqat baqalar bilan cheklanmaydi; bu odamlarga ham tegishli.",
+    "d": "G'iybat hammaga qiziq emas; Freddi xafa bo'ldi."
+   }
+  },
+  "2": {
+   "s": "Big Mouth told everyone that Freddy Frog couldn’t hop very high. All the frogs laughed and laughed at Freddy Frog when they saw him. This made Freddy feel sad.",
+   "k": "Big Mouth told everyone, laughed at Freddy, feel sad",
+   "e": "Katta Og'iz Freddi haqida gap tarqatgan va hamma kulgan, shuning uchun Freddi xafa.",
+   "w": {
+    "b": "Bu Katta Og'izning sirri, Freddining xafaligi emas.",
+    "c": "Freddi yashagan ko'lmak sabab emas.",
+    "d": "Freddi va Fil o'rtasida janjal bo'lmagan."
+   }
+  },
+  "3": {
+   "s": "He said, “Don’t gossip, Big Mouth. How would you like it if I told everyone your secret—that you don’t like the taste of flies?”",
+   "k": "secret, don’t like the taste of flies",
+   "e": "Katta Og'izning siri — u pashshaning mazasini yoqtirmaydi.",
+   "w": {
+    "a": "Baland sakramasligi Freddining kamchiligi, Katta Og'izniki emas.",
+    "b": "Ko'lmakni yoqtirmaslik haqida gap yo'q.",
+    "c": "U g'iybat qilgan, 'hech qachon g'iybat qilmaydi' deb bo'lmaydi."
+   }
+  },
+  "4": {
+   "s": "“I wouldn’t like that at all,” he told Phil. Big Mouth never gossiped again.",
+   "k": "wouldn’t like that, never gossiped again",
+   "e": "Katta Og'iz o'z siri tarqalsa yoqmasligini tushunib, g'iybat yomonligini anglaydi.",
+   "w": {
+    "a": "U pashshalarni yemaydi, ularning mazasini yoqtirmaydi.",
+    "b": "Ko'ldan ketishi haqida gap yo'q.",
+    "d": "Fil uning sirini hech kimga aytmagan, faqat qo'rqitgan."
+   }
+  }
+ },
+ "d155": {
+  "1": {
+   "s": "“Every time we ask Casey to do something, he says he can’t,” they cried.",
+   "k": "Every time we ask, he says he can’t",
+   "e": "Kasi ularning buyruqlariga 'can't' deydi, shuning uchun ota-onasi xafa.",
+   "w": {
+    "a": "U ahmoq emas, 'please' desa qiladi.",
+    "b": "U yomon emas, faqat 'please' kutadi.",
+    "c": "Ularning kuchukchasi bo'lishi xafa qilmaydi."
+   }
+  },
+  "2": {
+   "s": "“I can’t,” said Casey.",
+   "k": "Sit, I can’t, said Casey",
+   "e": "O'qituvchi 'Sit' deganda Kasi 'I can't' deb javob beradi.",
+   "w": {
+    "a": "'I can' demaydi, 'I can't' deydi.",
+    "c": "'Roll over' — o'qituvchining keyingi buyrug'i, Kasi javobi emas.",
+    "d": "'Say please' degan gapni Kasi aytmagan; u 'please' ni yashirin kutgan."
+   }
+  },
+  "3": {
+   "s": "“I can,” he said, “because you said please.”",
+   "k": "said please, I can",
+   "e": "O'qituvchi 'please' demaguncha Kasi bajarmaydi; demak 'please' muhim ekanini tushunadi.",
+   "w": {
+    "b": "Qichqirish kerak degan gap yo'q.",
+    "c": "Hech kim o'girila olmaydi degan gap yo'q.",
+    "d": "O'qituvchi Kasini yoqtirmaydi degan gap yo'q."
+   }
+  },
+  "4": {
+   "s": "“I can,” he said, “because you said please.”",
+   "k": "because you said please, shake hands",
+   "e": "Kasi o'qituvchi odob bilan so'raganida qo'l beradi.",
+   "w": {
+    "a": "O'qituvchidan qo'rqmaydi.",
+    "c": "Ota-onasi yonida bo'lgani sabab emas.",
+    "d": "Kuchukcha bo'lgani sabab emas."
+   }
+  }
+ },
+ "d156": {
+  "1": {
+   "s": "His body turned the trash into rich black dirt.",
+   "k": "turned the trash, rich black dirt",
+   "e": "Chuvalchanglar chiqindini boy qora tuproqqa aylantiradi, shuning uchun ular ajoyib.",
+   "w": {
+    "a": "Jirkanch bo'lishi ularni ajoyib qilmaydi.",
+    "c": "Chuvalchanglar chiqindi emas, ular chiqindini yeydi.",
+    "d": "Shilimshiq bo'lishi ularni ajoyib qilmaydi."
+   }
+  },
+  "2": {
+   "s": "She thought about what life would be like if she were pretty like a swan, or strong like a horse.",
+   "k": "pretty like a swan, strong like a horse",
+   "e": "Vanda oqqushni chiroyli (pretty) deb hisoblaydi.",
+   "w": {
+    "a": "Oqqush chiqindi emas.",
+    "b": "Mog'orlagan narsa — Uilyam yeydigan salat.",
+    "d": "Kuchli — ot, oqqush emas."
+   }
+  },
+  "3": {
+   "s": "“Worms are important, too,” said Wanda’s friend William.",
+   "k": "William, Worms are important",
+   "e": "Uilyam chuvalchanglar muhim ekanini ko'rsatadi.",
+   "w": {
+    "a": "Shilimshiq bo'lishi — odamlarning gapi.",
+    "b": "Jirkanch bo'lishi ham odamlarning gapi, Uilyam buni ko'rsatmaydi.",
+    "d": "Chuvalchanglar otlarni yemaydi."
+   }
+  },
+  "4": {
+   "s": "His body turned the trash into rich black dirt.",
+   "k": "rich black dirt, planting",
+   "e": "'Rich dirt' — o'simliklar uchun yaxshi tuproq, ya'ni rich = good.",
+   "w": {
+    "a": "'Money' — pul, bu yerga mos emas.",
+    "c": "'Gold' (oltin) mos emas.",
+    "d": "'Expensive' (qimmat) mos emas."
+   }
+  }
+ },
+ "d157": {
+  "1": {
+   "s": "Elephant could run, but he was slow. “Why can’t I be fast?” Elephant cried to Monkey.",
+   "k": "Elephant, slow, Why can’t I be fast",
+   "e": "Fil sekin yugurgani uchun xafa.",
+   "w": {
+    "a": "Sichqonni ko'rishi uni xafa qilmaydi, aksincha kuldiradi.",
+    "b": "U sekin, tez emas.",
+    "c": "Aniq ko'rishi uning ustunligi, xafaligi emas."
+   }
+  },
+  "2": {
+   "s": "Suddenly, they heard a loud “Squeak!” They were scared. They ran as fast as they could.",
+   "k": "heard a loud “Squeak!”, scared, ran",
+   "e": "Hayvonlar baland chiyillashni eshitib qo'rqib qochadi.",
+   "w": {
+    "b": "Ular sichqonni ko'rmagan, faqat tovushini eshitgan.",
+    "c": "Maymunni ko'rmagan, u daraxtda.",
+    "d": "Ular Filni yomon ko'rmaydi."
+   }
+  },
+  "3": {
+   "s": "“Squeak!” said Mouse. Elephant laughed and laughed.",
+   "k": "tiny mouse, Squeak, laughed",
+   "e": "Fil kichkina sichqon hayvonlarni qo'rqitganini ko'rib kuladi.",
+   "w": {
+    "a": "O'zining sekinligi uni kuldirmaydi.",
+    "c": "Maymunni ko'rgani kulgi sababi emas.",
+    "d": "Chiyillash o'zi kulgi sababi emas, uni chiqargan kichik sichqon kuldiradi."
+   }
+  },
+  "4": {
+   "s": "“You may be slow,” he said, “but you see things clearly!”",
+   "k": "you may be slow, see things clearly",
+   "e": "Maymun Filga 'sen narsalarni aniq ko'rasan' deydi; clearly — aniq, ravshan (plainly).",
+   "w": {
+    "b": "'With glasses' — ko'zoynak bilan, bu ma'no emas.",
+    "c": "'Without spots' — dog'siz, bu ma'no emas.",
+    "d": "'Mice' — sichqonlar, bu gapga mos emas."
+   }
+  }
+ },
+ "d158": {
+  "1": {
+   "s": "Silly Squirrel hid acorns. But he could not find them again!",
+   "k": "hid acorns, could not find them again",
+   "e": "U yong'oqlarini yashiradi, lekin qayerda ekanini topa olmaydi, shuning uchun qishda och qoladi.",
+   "w": {
+    "a": "'Silly' uning ismi, och qolish sababi emas.",
+    "c": "Xarita unga yordam beradi, sabab emas.",
+    "d": "Yashirishning o'zi sabab emas; topa olmasligi sabab."
+   }
+  },
+  "2": {
+   "s": "“Make a map of the woods. Then, mark your hiding places with an X.”",
+   "k": "Make a map, mark your hiding places",
+   "e": "Silviya unga xarita chizishni maslahat beradi.",
+   "w": {
+    "a": "Silviya uni haydamaydi.",
+    "b": "Silviya undan yong'oq olmaydi, o'zidan beradi.",
+    "d": "Silviya o'z yong'oqlarini yashirmaydi, bunday gap yo'q."
+   }
+  },
+  "3": {
+   "s": "“Make a map of the woods. Then, mark your hiding places with an X.”",
+   "k": "mark, X",
+   "e": "Belgi (mark) — xaritadagi X.",
+   "w": {
+    "b": "Bola (boy) bu yerga mos emas.",
+    "c": "Yong'oq belgi emas.",
+    "d": "Barg — xarita uchun qog'oz, belgi emas."
+   }
+  },
+  "4": {
+   "s": "The next winter he took out his map. Then, he could find his acorns—every single one.",
+   "k": "took out his map, find his acorns",
+   "e": "Xarita yordamida u barcha yong'oqlarini topadi.",
+   "w": {
+    "a": "Yong'oqlarni yo'qotmaydi, topadi.",
+    "b": "Silviyaning yong'og'ini yemaydi, o'zinikini topadi.",
+    "d": "Adashmaydi, xarita yordam beradi."
+   }
+  }
+ },
+ "d159": {
+  "1": {
+   "s": "He wanted to see Saturn’s rings.",
+   "k": "wanted to go to Saturn, see Saturn’s rings",
+   "e": "Norm Saturnning halqalarini ko'rishni xohlagan.",
+   "w": {
+    "a": "Sirg'a olish uning maqsadi emas.",
+    "b": "Yulduz (Star) — itining ismi, uni qoldirish maqsad emas.",
+    "c": "Otasini ko'rish uchun emas; otasi teleskopda ko'rsatgan."
+   }
+  },
+  "2": {
+   "s": "Norm boarded his spaceship. He asked his dog, Star, to come with him.",
+   "k": "boarded his spaceship, come with him",
+   "e": "Norm kosmik kemaga kirdi, ya'ni 'get inside'.",
+   "w": {
+    "a": "'Wood' — yog'och, mos emas.",
+    "c": "'Hammer and nails' mos emas.",
+    "d": "'Tired' — charchagan, mos emas."
+   }
+  },
+  "3": {
+   "s": "They wore rings on their fingers.",
+   "k": "wore rings, fingers",
+   "e": "Saturndagi odamlar uzuklarni barmoqlariga taqadi.",
+   "w": {
+    "a": "Oyoq barmoqlari haqida gap yo'q.",
+    "b": "Bo'yin haqida gap yo'q.",
+    "d": "Itlar haqida gap yo'q."
+   }
+  },
+  "4": {
+   "s": "He asked his dog, Star, to come with him.",
+   "k": "his dog, Star",
+   "e": "Star — Normning iti.",
+   "w": {
+    "b": "Halqa emas, itning ismi.",
+    "c": "Kosmik kema emas.",
+    "d": "Odam emas, it."
+   }
+  }
+ },
+ "d160": {
+  "1": {
+   "s": "Cat Leader purred. “Here, we keep boys and girls as pets.”",
+   "k": "Cat Leader, keep boys and girls, pets",
+   "e": "Mushuklar bolalarni uy hayvonlari sifatida saqlaydi.",
+   "w": {
+    "b": "Bolalar mushuk emas, odam.",
+    "c": "Bolalar qush emas, odam.",
+    "d": "Bolalar o'zga sayyoraliklar emas, oddiy odamlar."
+   }
+  },
+  "2": {
+   "s": "Another cat brushed a girl’s long ponytail.",
+   "k": "cat, brushed, girl’s ponytail",
+   "e": "Mushuk qizning sochini tarayapti.",
+   "w": {
+    "a": "Ip to'pini mushuk tashlaydi, qiz uni quvadi.",
+    "b": "Sutni mushuk emas, bola yalaydi.",
+    "c": "Qo'ng'iroq bolaning qush tutishiga to'sqinlik qiladi; mushuklar haqida emas."
+   }
+  },
+  "3": {
+   "s": "He headed home to Earth.",
+   "k": "headed home, Earth",
+   "e": "Jon kemada uyiga, Yerga qaytadi.",
+   "w": {
+    "a": "Planet Cat — u ziyorat qilgan joy.",
+    "c": "Qush sayyorasi haqida gap yo'q.",
+    "d": "Kosmos — sayyora emas."
+   }
+  },
+  "4": {
+   "s": "Cat Leader purred. “Here, we keep boys and girls as pets.”",
+   "k": "keep boys and girls as pets, bowl of milk",
+   "e": "Mushuklar bolalarga yaxshi munosabatda, mehr bilan, shuning uchun 'mushuklar yomon' noto'g'ri.",
+   "w": {
+    "a": "Mushuklar bolalarni uy hayvonlari kabi ko'radi, bu to'g'ri.",
+    "b": "Jonning mushugi bor, bu to'g'ri.",
+    "d": "Jon Planet Catga qo'nadi, bu to'g'ri."
+   }
+  }
+ },
+ "d161": {
+  "1": {
+   "s": "Gus and Lisa walked down a dark path lined with trees.",
+   "k": "dark path lined with trees, forest",
+   "e": "Troll o'rmoni daraxtlar bilan o'ralgan, ya'ni o'rmonda.",
+   "w": {
+    "a": "Okean haqida gap yo'q.",
+    "b": "Yer markazi haqida gap yo'q.",
+    "d": "Cho'l haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "A tiny man jumped out. “Welcome to Troll Forest!” he said.",
+   "k": "tiny man, tiny chairs, smaller than thumbnail",
+   "e": "Trollar kichkina: kichkina odam, kichkina stullar, kichkina pechenyelar.",
+   "w": {
+    "a": "Ular baland emas.",
+    "c": "Ular mehribon, 'not kind' noto'g'ri.",
+    "d": "Og'ir emas, kichkina."
+   }
+  },
+  "3": {
+   "s": "so they slept on a soft bed of leaves",
+   "k": "slept, soft bed of leaves",
+   "e": "Ular yumshoq barglar to'shagida uxlaydi.",
+   "w": {
+    "a": "Patli (feather) to'shak haqida gap yo'q.",
+    "c": "Chaqaloq troll moxda o'ynaydi, Gus va Lisa uxlamaydi.",
+    "d": "Qo'ziqorin stullar ular uchun stul, to'shak emas."
+   }
+  },
+  "4": {
+   "s": "“Come back to Troll Forest,” they called after Gus and Lisa. “See you soon!”",
+   "k": "Come back, See you soon",
+   "e": "Trollar ularni qaytib kelishga chaqiradi, ya'ni ular kelishini istaydi.",
+   "w": {
+    "a": "Trollar ularni yoqtiradi, mehmon qiladi.",
+    "b": "Trollar ovqatini bo'lishadi: choy, pechenye va pancake beradi.",
+    "d": "Gus va Lisa qo'rqmaydi, o'tirib choy ichadi."
+   }
+  }
+ },
+ "d162": {
+  "1": {
+   "s": "Scotty laughed. “You don’t know how to build a rocket!”",
+   "k": "Scotty laughed, don’t know how to build a rocket",
+   "e": "Skotti Emilining raketa qura olishiga ishonmaydi, uning rejasini bema'ni deb biladi.",
+   "w": {
+    "a": "Uning raketa qura olishiga ishonmaydi; aksincha kuladi.",
+    "c": "Pirog yeyish haqida matnda gap yo'q.",
+    "d": "Velosiped haydash haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "She found an old pie tin and some bike pedals.",
+   "k": "wood, nails, pie tin, bike pedals",
+   "e": "Emili yog'och, mixlar, eski pirog qolipi va velosiped pedallaridan qurgan.",
+   "w": {
+    "a": "Gullar haqida gap yo'q.",
+    "b": "Velosiped emas, faqat pedallar.",
+    "d": "Pirog emas, pirog qolipi (pie tin) va pedallar ishlatilgan, shina emas."
+   }
+  },
+  "3": {
+   "s": "The rocket shot straight up into the air.",
+   "k": "turned the pedals, shot straight up",
+   "e": "Skotti pedallarni aylantirganda raketa havoga otilib chiqadi.",
+   "w": {
+    "a": "Raketa qulamaydi.",
+    "b": "Hech narsa bo'lmaydi degani noto'g'ri.",
+    "c": "Pluto'ga Skotti o'z raketasida boradi, Emilining raketasi Marsga boradi."
+   }
+  },
+  "4": {
+   "s": "She found an old pie tin and some bike pedals. She began to work.",
+   "k": "Emily, build, creative, pie tin",
+   "e": "Emili oddiy narsalardan raketa yasaydi, demak u ijodkor.",
+   "w": {
+    "a": "Emili emas, Skotti kuladi.",
+    "b": "Emili bolg'a topadi va ishlatadi.",
+    "d": "Skotti Emilining ketishiga to'sqinlik qilmaydi, aksincha pedallarni aylantiradi."
+   }
+  }
+ },
+ "d163": {
+  "1": {
+   "s": "She lived in a bowl on Nick’s desk.",
+   "k": "lived in a bowl, Nick’s desk",
+   "e": "Glenda Nikning stolidagi idishda yashaydi.",
+   "w": {
+    "a": "Novda (gutter) u keyin tushadigan joy.",
+    "b": "Ko'lmak oxirida uni kutadigan joy.",
+    "c": "Stol — idish turgan joy, Glenda yashaydigan joy emas."
+   }
+  },
+  "2": {
+   "s": "But she was bored. “I want to swim in the ocean,” Glenda said.",
+   "k": "she was bored, I want to swim in the ocean",
+   "e": "Glenda zerikkani uchun dunyoni ko'rishni xohlaydi.",
+   "w": {
+    "b": "Nikni yoqtirmasligi haqida gap yo'q.",
+    "c": "U kit emas, oltin baliq.",
+    "d": "Uning suvi toza edi."
+   }
+  },
+  "3": {
+   "s": "The rain washed her into the gutter.",
+   "k": "rain, washed her, into the gutter",
+   "e": "Yomg'ir uni novga itarib yuboradi, ya'ni 'washed' — itarilgan (pushed).",
+   "w": {
+    "a": "'Soap and water' — sovun bilan yuvish, mos emas.",
+    "c": "'Laundry' — kir yuvish, mos emas.",
+    "d": "'Castle' — qasr, mos emas."
+   }
+  },
+  "4": {
+   "s": "She waited in a puddle outside Nick’s house. When he saw her, he smiled.",
+   "k": "waited in a puddle, outside Nick’s house",
+   "e": "Nik uni uyi oldidagi ko'lmakda topadi.",
+   "w": {
+    "a": "Qasr uning idishidagi o'yinchoq.",
+    "b": "Novdan u o'zi suzib chiqadi, Nik topmaydi.",
+    "d": "Okeanni u tark etgan, u yerda emas."
+   }
+  }
+ },
+ "d164": {
+  "1": {
+   "s": "She was tired of Mars.",
+   "k": "tired of Mars, wanted to see Earth",
+   "e": "Minni Marsdan zerikkani uchun Yerni ko'rmoqchi.",
+   "w": {
+    "a": "Ko'chib o'tish haqida gap yo'q.",
+    "b": "Otasini yomon ko'rishi haqida gap yo'q.",
+    "c": "Minni haydashni biladi."
+   }
+  },
+  "2": {
+   "s": "Her older brother had taught her.",
+   "k": "older brother, taught her",
+   "e": "Minniga haydashni akasi o'rgatgan.",
+   "w": {
+    "a": "Dadasi uni haydashga ruxsat bermagan.",
+    "b": "Onasi haqida gap yo'q.",
+    "d": "Ukasi haqida emas, akasi haqida gap ketadi."
+   }
+  },
+  "3": {
+   "s": "The key to the spaceship fell into the river.",
+   "k": "key, fell into the river",
+   "e": "Kosmik kemaning kaliti daryoga tushib ketadi.",
+   "w": {
+    "b": "Minni loyda sirpanadi, lekin kalit loyga emas, daryoga tushadi.",
+    "c": "Kalit kemaga emas, daryoga tushadi.",
+    "d": "Tuproq (dirt) Mars tuprog'i, kalit tushmagan."
+   }
+  },
+  "4": {
+   "s": "He had a key in his hand. “Good thing we have an extra spaceship,” he said.",
+   "k": "Dad, a key in his hand, extra spaceship",
+   "e": "Dadasi qo'lida kalit bilan keladi, ya'ni boshqa kalit olib keladi.",
+   "w": {
+    "a": "Yer — sayyora, uni olib kelib bo'lmaydi.",
+    "c": "Kaltaklash haqida matnda gap yo'q.",
+    "d": "Aka haqida bu yerda gap yo'q."
+   }
+  }
+ },
+ "d165": {
+  "1": {
+   "s": "There was a boy who liked to step on ants.",
+   "k": "boy, liked to step on ants",
+   "e": "Bola chumolilarni bosishni yoqtirgan.",
+   "w": {
+    "a": "Sharbat ichishga chumoli bo'lgach majbur bo'ladi, bu uning yoqtirgan ishi emas.",
+    "b": "Shimni bosmaydi, chumolilarni bosadi.",
+    "c": "Chumolilarni qutqarmaydi, bosadi."
+   }
+  },
+  "2": {
+   "s": "He had strong jaws, but he could not eat solid food. He could only drink juice.",
+   "k": "could not eat solid food, only drink juice",
+   "e": "Chumoli bo'lgan bola qattiq ovqat yeya olmaydi, ya'ni chumolilar qattiq ovqat yemaydi.",
+   "w": {
+    "a": "Chumolilar odamlarni bosmaydi.",
+    "c": "Chumolining olti oyog'i bor, sakkizta emas.",
+    "d": "Chumolilar muhim emas deyish — bolaning dastlabki noto'g'ri fikri."
+   }
+  },
+  "3": {
+   "s": "He could not get dressed because his pants only had room for two legs.",
+   "k": "six legs, pants only had room for two legs",
+   "e": "Uning olti oyog'i bor, shim esa faqat ikkitasiga mo'ljallangan.",
+   "w": {
+    "a": "Birov shimni bosmagan.",
+    "c": "Kuchli jag shimga aloqador emas.",
+    "d": "Shim topilmagani haqida gap yo'q."
+   }
+  },
+  "4": {
+   "s": "“Please do not step on me! Ants do matter!”",
+   "k": "do not step on me, Ants do matter",
+   "e": "Bola chumoli bo'lib, chumolilar muhim ekanini tushunadi va endi bosmaydi.",
+   "w": {
+    "b": "U shunchaki uyg'onganida to'xtamaydi, tushunganidan keyin.",
+    "c": "Poyabzal topilmagani sabab emas.",
+    "d": "Kechikkani sabab emas."
+   }
+  }
+ },
+ "d166": {
+  "1": {
+   "s": "She hung bird feeders from her trees. She put birdbaths full of water in her backyard.",
+   "k": "bird feeders, put food out for the birds",
+   "e": "Rita qushlarga ovqat osib qo'yadi, ya'ni ularni boqadi.",
+   "w": {
+    "a": "U qushlarni yemaydi, ularni yaxshi ko'radi.",
+    "c": "Sharbat haqida matnda gap yo'q.",
+    "d": "U qanotlarini qirqmaydi, aksincha ularni ehtiyot qiladi."
+   }
+  },
+  "2": {
+   "s": "“I wish I could fly,” she said to herself.",
+   "k": "I wish, could fly",
+   "e": "Rita uchishni xohlaydi.",
+   "w": {
+    "a": "Urug' — qushlarga tashlaydigan ovqati, orzusi emas.",
+    "b": "Orzusi suv emas.",
+    "c": "Burgutlar uning orzusini ro'yobga chiqaradi, lekin orzu uchish edi."
+   }
+  },
+  "3": {
+   "s": "Suddenly, two Golden Eagles swooped down.",
+   "k": "two Golden Eagles, flew up to the sky with her",
+   "e": "Ritani ikki oltin burgut osmonga olib uchadi.",
+   "w": {
+    "a": "Qarg'a 'we're so small' deydi, u Ritani ko'tara olmaydi.",
+    "c": "Robin rejani boshlaydi, lekin Ritani uchirmaydi.",
+    "d": "Oq boshli burgut emas, oltin burgut."
+   }
+  },
+  "4": {
+   "s": "For hours, they flew her all over the town and the hills.",
+   "k": "flew her, Rita never forgot that flight",
+   "e": "Rita soatlab burgutlar bilan uchadi va yaxshi ko'rgan, demak balandlikdan qo'rqmaydi.",
+   "w": {
+    "b": "Rita qushlarni yaxshi ko'radi.",
+    "c": "Qushlar Ritadan qo'rqmaydi, u ularga yordam beradi.",
+    "d": "Rita uchishni xohlagan, yoqtirmaydi demak noto'g'ri."
+   }
+  }
+ }
+}

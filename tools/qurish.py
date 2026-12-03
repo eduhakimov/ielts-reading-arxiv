@@ -19,6 +19,11 @@ for t in data:
 dwu = os.path.join(R, "data", "dwu.json")
 if os.path.exists(dwu):
     data = json.load(io.open(dwu, encoding="utf-8")) + data
+for f in sorted(glob.glob(os.path.join(R, "data", "tahlil", "chiqish_*.json"))):   # Daily Warm-Up savollari tahlili
+    th = json.load(io.open(f, encoding="utf-8"))
+    for t in data:
+        for q in t["q"] if t["id"] in th else []:
+            q.update({k: v for k, v in th[t["id"]].get(str(q["n"]), {}).items() if k in ("s", "k", "e", "w")})
 toliq = os.path.join(R, "data", "ielts_matn.json")
 if os.path.exists(toliq):                     # to'liq matnli IELTS testlari
     tm = json.load(io.open(toliq, encoding="utf-8"))

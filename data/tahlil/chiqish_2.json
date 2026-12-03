@@ -1,0 +1,1304 @@
+{
+ "d41": {
+  "1": {
+   "s": "They eat leaves, stems, and dead roots.",
+   "k": "eat, leaves, stems, dead roots",
+   "e": "Matnda chuvalchanglar barg, poya va o'lik ildizlarni yeyishi aytilgan. Ya'ni ular o'lik o'simliklarni yeb, yerni boyitadi.",
+   "w": {
+    "a": "Ular shilimshiq, lekin matnda yerga yordami shilimshiqligidan emas, yeyishidan ekani aytilgan.",
+    "b": "Matnda ular tuproq emas, barg, poya va o'lik ildizlarni yeyishi aytilgan.",
+    "d": "O'lik o'simlik va hayvonlarning uyulib qolishi chuvalchang bo'lmasa yuz beradigan muammo, ularning yordami emas."
+   }
+  },
+  "2": {
+   "s": "Worms have lived for 120 million years.",
+   "k": "lived for, 120 million years",
+   "e": "Matnda aniq aytilgan: chuvalchanglar 120 million yildan beri yashaydi.",
+   "w": {
+    "a": "20 million emas, matnda 120 million deyilgan.",
+    "c": "20 yil juda kam, matnda million yillar haqida gap ketadi.",
+    "d": "120 yil emas, 120 million yil. Raqamning oxirini e'tiborsiz qoldirmang."
+   }
+  },
+  "3": {
+   "s": "One kind of worm from South America is eight feet long.",
+   "k": "eight feet long, South America",
+   "e": "Sakkiz fut uzunlikdagi chuvalchang Janubiy Amerikadan ekani to'g'ridan-to'g'ri aytilgan.",
+   "w": {
+    "a": "Matnda faqat 'America' emas, aniq 'South America' berilgan.",
+    "b": "North America matnda umuman tilga olinmagan.",
+    "d": "South Africa matnda yo'q, bu 'South' so'ziga o'xshatib chalg'itish."
+   }
+  },
+  "4": {
+   "s": "If there were no worms, we would be in trouble. Dead animals and plants would pile up.",
+   "k": "no worms, in trouble, pile up",
+   "e": "Chuvalchanglar bo'lmasa, o'lik hayvon va o'simliklar uyulib qolar edi.",
+   "w": {
+    "b": "Tunnelda yashash haqida gap yo'q, chuvalchanglar tunnel qazishi aytilgan xolos.",
+    "c": "'Thank you' deyish matn oxiridagi hazil, chuvalchang bo'lmasa nima bo'lishi emas.",
+    "d": "Odamlar tuproq yeyishi haqida matnda hech narsa aytilmagan."
+   }
+  }
+ },
+ "d42": {
+  "1": {
+   "s": "We can climb them, and they give us fruit.",
+   "k": "give us fruit, apples and pears",
+   "e": "Matnda daraxtlar bizga meva berishi aytilgan.",
+   "w": {
+    "a": "Karbonat angidridni daraxt bermaydi, barglar uni oladi.",
+    "b": "Dirt (tuproq) daraxt o'sadigan joy, daraxt uni bizga bermaydi.",
+    "c": "Suv haqida faqat ko'chatni sug'orish aytilgan, daraxt suv bermaydi."
+   }
+  },
+  "2": {
+   "s": "Tree leaves take in carbon dioxide. Then, they make oxygen.",
+   "k": "leaves, carbon dioxide, make oxygen",
+   "e": "Barglar karbonat angidridni olib, kislorod hosil qiladi.",
+   "w": {
+    "a": "Pears (nok) daraxtda o'sadi, lekin barglar uni hosil qilmaydi.",
+    "c": "Urug' haqida barglar bilan bog'liq hech narsa aytilmagan.",
+    "d": "Barglar karbonat angidridni hosil qilmaydi, aksincha uni oladi."
+   }
+  },
+  "3": {
+   "s": "They make the air smell good, and they also give us shade.",
+   "k": "give us shade, air smell good",
+   "e": "Daraxtlar soya beradi. Soya quyoshdan saqlaydigan panoh, ya'ni shelter.",
+   "w": {
+    "a": "Sunglasses (ko'zoynak) matnda tilga olinmagan.",
+    "b": "Curtains (parda) ham emas, daraxt soyasi tabiiy panoh.",
+    "d": "Shade bu yerda rang emas, soya ma'nosida."
+   }
+  },
+  "4": {
+   "s": "Find some soft dirt. Plant an acorn, and water it every week.",
+   "k": "soft dirt, plant an acorn, water it",
+   "e": "Ko'chat o'sishi uchun yumshoq tuproq va har hafta suv kerakligi aytilgan.",
+   "w": {
+    "b": "Acorn (eman mevasi) o'zi urug', o'sish uchun kerak narsa emas.",
+    "c": "Olma va nok daraxtdan olinadigan mevalar, urug' o'sishi uchun kerak emas.",
+    "d": "3,000 yil ba'zi daraxtlarning yoshi, o'sish sharti emas."
+   }
+  }
+ },
+ "d43": {
+  "1": {
+   "s": "It can cause fires.",
+   "k": "can cause, fires",
+   "e": "Matnda chaqmoq yong'in chiqarishi mumkinligi aytilgan.",
+   "w": {
+    "a": "Suv chaqmoq sabab bo'ladigan narsa sifatida aytilmagan.",
+    "b": "Chaqmoq o't-o'lanni yondirishi mumkin, lekin 'grass' sabab bo'ladigan narsa emas, yonadigan narsa.",
+    "c": "Chaqmoq bo'ron bulutlaridan tushadi, bo'ronni keltirib chiqarmaydi."
+   }
+  },
+  "2": {
+   "s": "Lightning is a big charge of electricity.",
+   "k": "big charge, electricity",
+   "e": "Chaqmoq elektr zaryadining katta zarbasi deb aniq ta'riflangan.",
+   "w": {
+    "a": "Nitrogen chaqmoq tuproqqa qo'shadigan narsa, uning ta'rifi emas.",
+    "c": "Chaqmoq yong'in chiqarishi mumkin, lekin olov uning ta'rifi emas.",
+    "d": "Yellow (sariq) matnda umuman yo'q."
+   }
+  },
+  "3": {
+   "s": "Plants need nitrogen to grow.",
+   "k": "plants need, nitrogen, to grow",
+   "e": "O'simliklar o'sishi uchun azot (nitrogen) kerakligi aytilgan.",
+   "w": {
+    "a": "Olov o'simlik uchun xavfli, kerakli narsa emas.",
+    "b": "Bulut o'simlik ehtiyoji sifatida aytilmagan.",
+    "c": "Elektr chaqmoqning ta'rifi. O'simlikka kerak narsa azot, uni chaqmoq tuproqqa tushiradi."
+   }
+  },
+  "4": {
+   "s": "Lightning can also strike through the phone.",
+   "k": "strike through, the phone",
+   "e": "Matnda chaqmoq telefon orqali ham urishi mumkinligi aytilgan.",
+   "w": {
+    "a": "O'simliklar chaqmoq bilan faqat o'sish jihatidan bog'liq, u ular orqali urmaydi.",
+    "b": "Olov chaqmoqning oqibati, u olov orqali urmaydi.",
+    "d": "Gullar haqida matnda gap yo'q."
+   }
+  }
+ },
+ "d44": {
+  "1": {
+   "s": "The butterfly is an insect that flies.",
+   "k": "insect that flies",
+   "e": "Matnda kapalak uchadigan hasharot ekani aytilgan.",
+   "w": {
+    "a": "Tishlash haqida matnda gap yo'q.",
+    "b": "Yig'lash matnda tilga olinmagan.",
+    "d": "Kapalak hasharot, u 'leaves' (barglarni tark etadi) emas. Barglarni uning qurti yeydi, bu ta'rif emas."
+   }
+  },
+  "2": {
+   "s": "Inside the shell, it turns into a pretty butterfly!",
+   "k": "inside the shell, turns into, butterfly",
+   "e": "Qobiq ichida kapalak qurti chiroyli kapalakka aylanadi.",
+   "w": {
+    "a": "Gul kapalakka o'xshab ko'rinadi, lekin kapalak qurti gulga aylanmaydi.",
+    "c": "Tuxum hayot siklining boshlanishi, kapalak qurti undan chiqadi.",
+    "d": "Barg qobiqning ko'rinishi, kapalak qurti barg bo'lib qolmaydi."
+   }
+  },
+  "3": {
+   "s": "Inside the shell, it turns into a pretty butterfly!",
+   "k": "turns into, becomes",
+   "e": "'Turns into' bu yerda 'aylanadi', ya'ni 'becomes' degani: kapalak qurti kapalakka aylanadi.",
+   "w": {
+    "b": "Spins (ip yigiradi, aylanadi) harakat, shakl o'zgarishi emas.",
+    "c": "Twists (buraladi) ham harakat ma'nosida, bu yerga mos emas.",
+    "d": "Twirls (aylanadi) ham harakat, o'zgarish emas."
+   }
+  },
+  "4": {
+   "s": "They drink juice from flowers.",
+   "k": "drink, juice from flowers",
+   "e": "Kapalaklar gullardan sharbat ichishi aytilgan, ya'ni gul sharbati.",
+   "w": {
+    "a": "Sut matnda yo'q.",
+    "b": "Ular gulning o'zini emas, uning sharbatini ichadi.",
+    "d": "Apelsin sharbati matnda yo'q, 'juice' so'ziga o'xshatib chalg'itilgan."
+   }
+  }
+ },
+ "d45": {
+  "1": {
+   "s": "In spring and summer, days are long.",
+   "k": "spring and summer, days are long",
+   "e": "Matnda bahor va yozda kunlar uzun ekani aytilgan.",
+   "w": {
+    "a": "Kuzda kunlar qisqaradi, shuning uchun 'spring and fall' noto'g'ri.",
+    "b": "Qish matnda uzun kunlar bilan bog'lanmagan.",
+    "d": "Kuz va qishda kunlar qisqa, uzun emas."
+   }
+  },
+  "2": {
+   "s": "In the fall, the days grow short.",
+   "k": "In the fall, the days grow short",
+   "e": "Bu yerda 'fall' fasl, ya'ni kuz ma'nosida, chunki kuzda kunlar qisqaradi.",
+   "w": {
+    "a": "'Fall' yiqilish ma'nosi ham bor, lekin 'In the fall' bu yerda faslni bildiradi.",
+    "c": "Suv bu gapga aloqasiz.",
+    "d": "Slip (sirpanmoq) ham bu jumlaga mos emas."
+   }
+  },
+  "3": {
+   "s": "There is only a little light, and it is very cold. The trees begin to rest.",
+   "k": "In the fall, trees begin to rest",
+   "e": "Kuzda yorug'lik kam va sovuq bo'ladi, shunda daraxtlar dam ola boshlaydi.",
+   "w": {
+    "b": "Bahorda issiq bo'lib, yangi barglar chiqadi, dam olish emas.",
+    "c": "Yozda daraxtlar ko'p oziq ishlab chiqaradi.",
+    "d": "Qish haqida matnda daraxtlarning dam olishi aytilmagan, u kuzda boshlanadi."
+   }
+  },
+  "4": {
+   "s": "Then, they turn brown, and they drop to the ground.",
+   "k": "turn brown, drop to the ground",
+   "e": "Barglar qo'ng'ir tusga kirgandan keyin yerga tushadi.",
+   "w": {
+    "a": "Barglar yashil bo'lganda tushmaydi, yashil rang kuzda so'nadi.",
+    "b": "Qizil rang yerga tushishdan oldingi bosqich, oxirgisi emas.",
+    "c": "Bahorda yangi barglar chiqadi, to'kilish bahorda emas."
+   }
+  }
+ },
+ "d46": {
+  "1": {
+   "s": "They search for sun and food.",
+   "k": "search for, sun and food",
+   "e": "G'ozlar quyosh va oziq qidirib janubga uchadi.",
+   "w": {
+    "b": "Quyonlar g'ozlarning maqsadi emas.",
+    "c": "Qushlarni qidirish haqida matnda gap yo'q.",
+    "d": "Uxlash ayiqlarga tegishli, g'ozlarga emas."
+   }
+  },
+  "2": {
+   "s": "Bears go to sleep for the winter.",
+   "k": "Bears, go to sleep, winter",
+   "e": "Qishda ayiqlar uyquga ketishi aytilgan.",
+   "w": {
+    "a": "Janubga uchadigan g'ozlar, ayiqlar emas.",
+    "b": "Oq tusga kiradigan ba'zi quyonlar, ayiqlar emas.",
+    "c": "Quyosh qidiradigan g'ozlar, ayiqlar emas."
+   }
+  },
+  "3": {
+   "s": "Their breathing slows down, and they use energy from fat stored in their bodies.",
+   "k": "energy, fat stored, bodies",
+   "e": "Ayiqlar tanasida saqlangan yog'dan energiya oladi.",
+   "w": {
+    "a": "Quyonlar ayiqlarning energiya manbai deyilmagan.",
+    "b": "Qishda ayiqlar ovqat yemaydi, ular yog' zaxirasidan foydalanadi.",
+    "d": "Barg yeydigan quyonlar, ayiqlar emas."
+   }
+  },
+  "4": {
+   "s": "Some rabbits grow white fur so they can hide from other animals in the snow.",
+   "k": "white fur, hide, in the snow",
+   "e": "Ba'zi quyonlar qorda yashirinish uchun oq mo'yna chiqaradi.",
+   "w": {
+    "a": "Quyonlar qishda uxlamaydi, buni matn aniq aytgan.",
+    "c": "Po'stloq yeyish oq mo'ynaning sababi emas.",
+    "d": "Quyosh qidirish g'ozlarga tegishli."
+   }
+  }
+ },
+ "d47": {
+  "1": {
+   "s": "A star is made up of a glowing ball of gas.",
+   "k": "made up of, glowing ball of gas",
+   "e": "Yulduz yonib turgan gaz sharidan iborat deyilgan.",
+   "w": {
+    "a": "Quyosh o'zi bitta yulduz, yulduz quyoshlardan tashkil topmagan.",
+    "b": "Cluster yulduzlar guruhi, yulduz uning tarkibi emas.",
+    "d": "Tilaklar matn boshidagi o'yin, fan emas."
+   }
+  },
+  "2": {
+   "s": "Small stars live longer than big stars.",
+   "k": "Small stars, live longer",
+   "e": "Kichik yulduzlar katta yulduzlardan uzoq yashaydi.",
+   "w": {
+    "a": "Eng kattalar kamroq yashaydi, bu matnga zid.",
+    "b": "Yorqinlik haqida matnda gap yo'q.",
+    "d": "Quyosh o'rtacha o'lchamli yulduz, eng uzoq yashovchi deyilmagan."
+   }
+  },
+  "3": {
+   "s": "Our sun is a star. It is the closest star to Earth.",
+   "k": "closest star to Earth, our sun",
+   "e": "Yerga eng yaqin yulduz quyosh ekani aytilgan.",
+   "w": {
+    "a": "Cluster yulduzlar guruhi, yaqinlik haqida emas.",
+    "c": "Quyosh eng katta deyilmagan, u o'rtacha kattalikda.",
+    "d": "Quyosh eng kichik ham emas, u o'rtacha."
+   }
+  },
+  "4": {
+   "s": "Big groups of stars are called clusters.",
+   "k": "Big groups of stars, clusters",
+   "e": "Yulduzlarning katta guruhlari 'cluster' deb ataladi.",
+   "w": {
+    "b": "Matnda kichik emas, katta guruh deyilgan.",
+    "c": "Tilaklar guruhi haqida faqat hazil bor, ta'rif emas.",
+    "d": "'Sons' (o'g'illar) matnda yo'q, 'stars' so'ziga o'xshatib chalg'itilgan."
+   }
+  }
+ },
+ "d48": {
+  "1": {
+   "s": "The moon makes a circle around Earth.",
+   "k": "moon, circle around, Earth",
+   "e": "Oy Yer atrofida aylana bo'ylab harakat qiladi.",
+   "w": {
+    "a": "Oy yulduzlar atrofida aylanmaydi, Yer atrofida aylanadi.",
+    "c": "Bulut matnda umuman yo'q.",
+    "d": "Kun atrofida aylanib bo'lmaydi, bu mantiqsiz variant."
+   }
+  },
+  "2": {
+   "s": "When Earth is between the sun and the moon, we see a full moon.",
+   "k": "Earth is between, sun and the moon, full moon",
+   "e": "To'lin oy Yer quyosh va oy orasida turganda ko'rinadi.",
+   "w": {
+    "b": "Ikki oy haqida matnda gap yo'q.",
+    "c": "Yerning quyosh atrofida aylanishi bor, lekin u to'lin oy sababi sifatida aytilmagan.",
+    "d": "Chiqish va botish oyga tegishli, to'lin oy sababi emas."
+   }
+  },
+  "3": {
+   "s": "We can see just a little of the moon when it is a new moon.",
+   "k": "just a little of the moon, new moon",
+   "e": "Yangi oyda oyning faqat kichik qismi ko'rinadi, ya'ni u 'little' ko'rinadi.",
+   "w": {
+    "a": "Large (katta) matnga zid.",
+    "b": "Round (dumaloq) to'lin oyga mos, yangi oyga emas.",
+    "d": "Sunny (quyoshli) matnda oyning ko'rinishi sifatida aytilmagan."
+   }
+  },
+  "4": {
+   "s": "The moon rises and sets every day. Even if you cannot see it, sometimes the moon is out with the sun during the day!",
+   "k": "rises and sets, every day, the moon, the sun",
+   "e": "Oy har kuni chiqadi va botadi, kunduz esa quyosh bilan birga ham bo'lishi mumkin. Shu sababli to'g'ri javob quyosh va oy.",
+   "w": {
+    "a": "Yer chiqmaydi va botmaydi, matnda faqat oy haqida aytilgan.",
+    "b": "Yer chiqib botmaydi, shuning uchun bu variant noto'g'ri.",
+    "c": "Yulduzlar matnda oy bilan birga chiqib-botishi aytilmagan."
+   }
+  }
+ },
+ "d49": {
+  "1": {
+   "s": "They live in oceans, and they even live in some rivers and lakes.",
+   "k": "live in, rivers and lakes",
+   "e": "Akulalar okeanlarda, hatto ba'zi daryo va ko'llarda ham yashaydi.",
+   "w": {
+    "a": "Akula avtobus kattaligida bo'lishi mumkin, lekin avtobusda yashamaydi.",
+    "b": "Basseyn haqida matnda gap yo'q.",
+    "d": "Favvora matnda tilga olinmagan."
+   }
+  },
+  "2": {
+   "s": "When one tooth is lost, they grow another one.",
+   "k": "tooth is lost, grow another one",
+   "e": "Akula tishini yo'qotsa, uning o'rniga yangisi o'sadi.",
+   "w": {
+    "a": "Oldinga suzish tish yo'qotishga javob emas.",
+    "c": "Ba'zi akulalar odamni tishlashga urinadi, lekin bu tish yo'qotish natijasi emas.",
+    "d": "Tishni yutish haqida matnda gap yo'q."
+   }
+  },
+  "3": {
+   "s": "Some of them have to keep swimming so they can breathe.",
+   "k": "keep swimming, so they can breathe",
+   "e": "Ba'zi akulalar nafas olish uchun doimo suzishi kerak.",
+   "w": {
+    "a": "Tishlash suzishning sababi sifatida aytilmagan.",
+    "b": "Kill (o'ldirish) matnda yo'q.",
+    "c": "Tish yo'qotish suzish bilan bog'liq emas."
+   }
+  },
+  "4": {
+   "s": "Sharks can only swim forward.",
+   "k": "only swim forward, cannot swim backwards",
+   "e": "Akulalar faqat oldinga suzadi, demak orqaga suza olmaydi.",
+   "w": {
+    "a": "Ko'pchilik akulalar odamga hujum qilmaydi, 'hammasi' noto'g'ri.",
+    "b": "Akulalar kichik ham, avtobus kattaligida ham bo'ladi, 'hammasi' noto'g'ri.",
+    "d": "Orqaga suzish matnga zid, ular faqat oldinga suzadi."
+   }
+  }
+ },
+ "d50": {
+  "1": {
+   "s": "All animals and plants need food in order to live.",
+   "k": "need food, in order to live",
+   "e": "Barcha hayvon va o'simliklar yashash uchun oziqqa muhtoj ekani aytilgan.",
+   "w": {
+    "a": "Otlar faqat misol, hamma uchun kerak narsa emas.",
+    "b": "Gamburger matn oxiridagi misol, hamma uchun shart emas.",
+    "d": "Zanjir oziq zanjirining nomi, ehtiyoj emas."
+   }
+  },
+  "2": {
+   "s": "A chain is made up of links. Links connect animals and plants.",
+   "k": "chain, links, connect",
+   "e": "Zanjir bo'g'inlardan iborat bo'lib, hayvon va o'simliklarni bog'laydi. Shuning uchun 'chain' bu yerda 'connection' (bog'lanish).",
+   "w": {
+    "b": "Necklace (marjon) zanjirga o'xshaydi, lekin matnda bu ma'no yo'q.",
+    "c": "Rope (arqon) ham matndagi ma'noga mos emas.",
+    "d": "Daisies (moychechak) matnda umuman yo'q."
+   }
+  },
+  "3": {
+   "s": "The weakest link in a chain is a plant. This is often eaten by stronger links like deer and horses.",
+   "k": "weakest link, eaten by stronger links",
+   "e": "Kuchlilar kuchsizlarni yeydi: o'simlikni kiyik va ot yeydi, quyonni koyot yeydi.",
+   "w": {
+    "a": "Aksincha, kuchsizlar kuchlilarni yemaydi.",
+    "b": "Quyon o't yeydi, puma yemaydi, puma koyotni yeydi.",
+    "d": "Pumalar koyotni yeydi, o't yemaydi."
+   }
+  },
+  "4": {
+   "s": "People are a link in the food chain, too. The next time you eat a hamburger, think about how it fits into the food chain!",
+   "k": "People, link, hamburger",
+   "e": "Odamlar oziq zanjirining bo'g'ini, gamburger yeyadi. Gamburger mol go'shtidan, demak odamlar sigir go'shtini yeydi.",
+   "w": {
+    "b": "Sigirlar odamlarni yemaydi, buni matn aytmagan.",
+    "c": "Otlar o'simlik yeydi, sigirni emas.",
+    "d": "Quyonlar o't yeydi, gamburger yemaydi."
+   }
+  }
+ },
+ "d51": {
+  "1": {
+   "s": "Most plants need water and sunlight to grow. The Venus Fly Trap needs bugs.",
+   "k": "Venus Fly Trap, needs bugs",
+   "e": "Venera pashsho'rt o'simligiga hasharotlar kerak, ya'ni u pashshalarni yeydi.",
+   "w": {
+    "a": "Ayiqlar matnda umuman tilga olinmagan.",
+    "c": "Mushuklar matnda yo'q.",
+    "d": "Barglar uning tuzog'i, ovqati emas."
+   }
+  },
+  "2": {
+   "s": "The edges of these leaves have spikes like little teeth.",
+   "k": "spikes like little teeth",
+   "e": "Matnda 'spikes like little teeth' deyilgan, ya'ni spikes kichik tishlarga o'xshaydi.",
+   "w": {
+    "a": "Sticks (tayoqlar) matnda yo'q.",
+    "b": "Spears (nayzalar) ham matnda yo'q.",
+    "c": "Itlar matnda umuman yo'q."
+   }
+  },
+  "3": {
+   "s": "It takes the Venus Fly Trap ten days to eat a bug.",
+   "k": "takes, ten days, eat a bug",
+   "e": "Bitta hasharotni hazm qilish uchun o'n kun ketishi aytilgan.",
+   "w": {
+    "b": "Ten hours matnga zid, vaqt kunlarda berilgan.",
+    "c": "Ten years noto'g'ri, o'simlik umri davomida atigi uchta hasharot yeydi.",
+    "d": "Ten minutes ham noto'g'ri."
+   }
+  },
+  "4": {
+   "s": "Water it with rainwater.",
+   "k": "Water it, rainwater",
+   "e": "Uni yomg'ir suvi bilan sug'orish kerakligi aytilgan.",
+   "w": {
+    "a": "Vodoprovod suvi matnda tavsiya etilmagan.",
+    "b": "Qaynoq suv matnda umuman yo'q.",
+    "d": "Ko'z yoshi hazil variant, matnda yo'q."
+   }
+  }
+ },
+ "d52": {
+  "1": {
+   "s": "Dust makes up the tails of comets. Dust is everywhere!",
+   "k": "Dust is everywhere, outer space",
+   "e": "Chang hamma joyda: sinfda, gilamda, hatto Marsda ham bor. Shuning uchun 'faqat Kaliforniyada' noto'g'ri.",
+   "w": {
+    "a": "Sinfda chang bor, buni matn aytgan, demak bu gap to'g'ri.",
+    "b": "Marsda chang bo'ronlari borligi aytilgan, bu to'g'ri.",
+    "d": "Gilamda chang oqaralari yashashi aytilgan, bu to'g'ri."
+   }
+  },
+  "2": {
+   "s": "Dust mites are little bugs.",
+   "k": "Dust mites, little bugs",
+   "e": "Matnda dust mites kichik hasharotlar (bugs) deb tushuntirilgan.",
+   "w": {
+    "a": "Strong (kuchli) mite so'zining ma'nosi emas.",
+    "c": "Gilam ular yashaydigan joy, so'zning ma'nosi emas.",
+    "d": "Power (kuch) ham mite ma'nosi emas."
+   }
+  },
+  "3": {
+   "s": "Dust mites can cause an allergy.",
+   "k": "Dust mites, cause, allergy",
+   "e": "Allergiyani chang oqaralari keltirib chiqarishi mumkinligi aytilgan.",
+   "w": {
+    "a": "Kometa dumi changdan iborat, lekin allergiya sababi deyilmagan.",
+    "b": "Koinot allergiya sababi sifatida aytilmagan.",
+    "c": "Teri chang tarkibida bor, lekin allergiya sababi chang oqaralari."
+   }
+  },
+  "4": {
+   "s": "Dust is everywhere!",
+   "k": "Dust is everywhere",
+   "e": "Matn oxirida changning hamma joyda ekani aytilgan.",
+   "w": {
+    "b": "Faqat Marsda emas, uyda va havoda ham chang bor.",
+    "c": "Hech qayerda emas, bu matnga butunlay zid.",
+    "d": "Faqat kiyimda emas, kiyim tolasi chang tarkibining faqat bir qismi."
+   }
+  }
+ },
+ "d53": {
+  "1": {
+   "s": "Did you know that light could bend? When it does, it makes a color.",
+   "k": "light, bend, makes a color",
+   "e": "Yorug'lik egilganda rang hosil bo'lishi aytilgan.",
+   "w": {
+    "a": "Suv kamalak tarkibida bor, lekin yorug'lik egilganda suv hosil bo'lmaydi.",
+    "b": "Quyosh yorug'lik manbai, egilishdan hosil bo'ladigan narsa emas.",
+    "d": "Ko'k kamalak ranglaridan faqat bittasi, hammasi emas."
+   }
+  },
+  "2": {
+   "s": "Some light moves slowly. Some light moves quickly.",
+   "k": "moves slowly, moves quickly, speed",
+   "e": "Yorug'likning tezligi har xil: ba'zisi sekin, ba'zisi tez harakat qiladi.",
+   "w": {
+    "b": "Times (vaqtlar) yorug'likning farqi sifatida aytilmagan.",
+    "c": "Joylar haqida matnda gap yo'q.",
+    "d": "Kamalak yorug'likning natijasi, farq o'lchovi emas."
+   }
+  },
+  "3": {
+   "s": "Rainbows are made up of red, orange, yellow, green, blue, indigo, and violet.",
+   "k": "made up of, red, orange, yellow, violet",
+   "e": "Ro'yxatda faqat qizil, to'q sariq, sariq, yashil, ko'k, indigo va binafsha bor. Kulrang yo'q.",
+   "w": {
+    "a": "Qizil rang ro'yxatda bor.",
+    "b": "Ko'k rang ro'yxatda bor.",
+    "d": "Binafsha (violet) rang ro'yxatda bor."
+   }
+  },
+  "4": {
+   "s": "It is made up of light and water.",
+   "k": "made up of, light and water",
+   "e": "Kamalak yorug'lik va suvdan tashkil topgan deb aytilgan.",
+   "w": {
+    "a": "To'q sariq kamalak rangi, lekin kamalak 'yorug'lik va to'q sariq'dan emas, yorug'lik va suvdan iborat.",
+    "b": "Tezlik va tovush kamalak tarkibi sifatida aytilmagan.",
+    "c": "'Show' matn oxirida ko'rinish ma'nosida, tarkibiy qism emas."
+   }
+  }
+ },
+ "d54": {
+  "1": {
+   "s": "They have made things so we are fast, healthy, and happy.",
+   "k": "fast, healthy, and happy",
+   "e": "Ixtirolar bizni tez, sog'lom va baxtli qiladi.",
+   "w": {
+    "a": "Sekin matnga zid, ixtirolar bizni tez qiladi.",
+    "b": "Kasal ham zid, ixtirolar sog'lom qiladi.",
+    "c": "Xafa ham zid, ixtirolar baxtli qiladi."
+   }
+  },
+  "2": {
+   "s": "The wheel was invented in the ancient Middle East. Now, we can ride a bike.",
+   "k": "wheel, ride a bike",
+   "e": "G'ildirak ixtiro qilingani uchun biz velosiped minamiz.",
+   "w": {
+    "a": "Rentgen tibbiyotga oid ixtiro, velosipedga aloqasi yo'q.",
+    "c": "Yangi yurak ham tibbiyotga oid.",
+    "d": "Musiqa boshqa ixtiro, velosipedga aloqasiz."
+   }
+  },
+  "3": {
+   "s": "Thanks to inventors, we do not get polio. We can get an X-ray.",
+   "k": "X-ray, inventors",
+   "e": "Matnda rentgen ixtirochilar tufayli mumkin bo'lgan narsa sifatida ro'yxatga kiritilgan, demak u ixtiro.",
+   "w": {
+    "b": "Yangi yurak olish mumkin, lekin rentgen yurak emas.",
+    "c": "O'rta Sharq g'ildirak ixtiro qilingan joy, rentgen emas.",
+    "d": "Telefon boshqa ixtiro, rentgen telefon emas."
+   }
+  },
+  "4": {
+   "s": "Some inventions are fun. We can write, and we can hear music.",
+   "k": "We can write, inventions",
+   "e": "Matnda yozish ham ixtirolar sabab mumkin deyiladi. Qolgan variantlar boshqa narsalar uchun: g'ildirak, radio va kamera.",
+   "w": {
+    "a": "G'ildirak velosiped va mashina uchun ixtiro qilingan, yozish uchun emas.",
+    "c": "Radio matnda umuman tilga olinmagan.",
+    "d": "Kamera suratga olish uchun, yozish uchun emas."
+   }
+  }
+ },
+ "d55": {
+  "1": {
+   "s": "They made towns called colonies.",
+   "k": "towns called colonies",
+   "e": "Matnda koloniyalar shaharchalar deb nomlangan.",
+   "w": {
+    "a": "Kemalar odamlarni olib kelgan, ular koloniya emas.",
+    "b": "Odamlar koloniya quradi, koloniya odamlar emas.",
+    "d": "Angliya ular kelgan mamlakat, koloniya emas."
+   }
+  },
+  "2": {
+   "s": "They had a fireplace. They also had a pot for cooking.",
+   "k": "fireplace, pot for cooking",
+   "e": "Uylarda kamin va ovqat pishirish uchun qozon bo'lgan.",
+   "w": {
+    "a": "Pech matnda tilga olinmagan.",
+    "c": "Tom ovqat pishirish joyi emas, u daraxt po'stlog'idan qilingan.",
+    "d": "Kema ular kelgan transport, ovqat pishirish joyi emas."
+   }
+  },
+  "3": {
+   "s": "The children picked berries.",
+   "k": "children, picked berries",
+   "e": "Matnda bolalar rezavor mevalarni terganligi aytilgan.",
+   "w": {
+    "a": "Kiyik ovlash erkaklarning ishi edi.",
+    "b": "Sovun yasash ayollarning ishi edi.",
+    "c": "Kurka ovlanadi, terilmaydi, buni erkaklar qilgan."
+   }
+  },
+  "4": {
+   "s": "But they worked hard to make a good home.",
+   "k": "worked hard, good home",
+   "e": "Odamlar yaxshi uy qurish uchun qattiq mehnat qilgan, ya'ni ular mehnatkash edi.",
+   "w": {
+    "a": "Dangasa va sekin matnga zid.",
+    "b": "Zerikarli matnda aytilmagan.",
+    "c": "Doim uxlash ham matnga zid."
+   }
+  }
+ },
+ "d56": {
+  "1": {
+   "s": "Finally, she made a flag to honor our country.",
+   "k": "made a flag, honor our country",
+   "e": "Matnda Betsi Ross bayroq tikkani aytilgan.",
+   "w": {
+    "a": "Stulga mato tikish uning kasbi edi, ammo u bayroq tikdi.",
+    "b": "Mamlakatni u yaratmagan, u mamlakatni hurmat qilish uchun bayroq tikkan.",
+    "c": "Yulduzlarni u bayroqqa qo'shgan, lekin yulduz yasamagan."
+   }
+  },
+  "2": {
+   "s": "It had seven red stripes. These stripes meant bravery.",
+   "k": "red stripes, meant bravery",
+   "e": "Qizil chiziqlar jasoratni (bravery) anglatgan.",
+   "w": {
+    "a": "Haqiqat (truth) oq chiziqlarni anglatgan.",
+    "b": "Adolat (fairness) ko'k kvadratni anglatgan.",
+    "d": "Qon matnda umuman tilga olinmagan."
+   }
+  },
+  "3": {
+   "s": "She put in a circle of thirteen stars—one for each colony.",
+   "k": "thirteen stars, one for each colony",
+   "e": "O'n uchta yulduzning har biri bitta koloniyani bildirgan.",
+   "w": {
+    "a": "Chiziqlar boshqa narsalarni anglatgan: jasorat va haqiqat.",
+    "c": "Haqiqat oq chiziqlarni anglatgan, yulduzlarni emas.",
+    "d": "Bayroqlar yulduzlarning belgisi emas, yulduzlar bayroqning qismi."
+   }
+  },
+  "4": {
+   "s": "Now our flag has many stars.",
+   "k": "Now, many stars, flag",
+   "e": "Hozirgi bayroqda ko'p yulduz bor. Betsi bayrog'ida o'n uchta bo'lgan, demak hozir o'n uchtadan ko'p.",
+   "w": {
+    "b": "Kamroq (fewer) matnga zid.",
+    "c": "O'n uchta yulduz Betsi bayrog'ida edi, hozirgisida emas.",
+    "d": "Betsi Ross odam, bayroqdagi narsa emas."
+   }
+  }
+ },
+ "d57": {
+  "1": {
+   "s": "Our leaders wanted a bird to stand for America.",
+   "k": "wanted a bird, stand for America",
+   "e": "Rahbarlar Amerika uchun ramz bo'ladigan qush xohlagan. 'Stand' bu yerda ramz bo'lmoq.",
+   "w": {
+    "a": "Oyoqda turish bu yerga mos emas, gap qush haqida.",
+    "c": "Surat ushlagich matnda umuman yo'q.",
+    "d": "Dam olish bu gapga mos emas."
+   }
+  },
+  "2": {
+   "s": "They said that the eagle was brave and strong.",
+   "k": "brave and strong",
+   "e": "Odamlar burgutni jasur va kuchli deb bilgani uchun uni xohlagan.",
+   "w": {
+    "a": "Burgut kal degani sabab emas, 'bald' faqat uning turi nomi.",
+    "b": "Kattaligi sabab sifatida aytilmagan.",
+    "c": "Pat har qanday qushda bor, bu sabab emas."
+   }
+  },
+  "3": {
+   "s": "Ben said the bald eagle stole fish from other birds.",
+   "k": "Ben, stole fish",
+   "e": "Ben burgut boshqa qushlardan baliq o'g'irlagani uchun uni yoqtirmagan.",
+   "w": {
+    "b": "Juda baland uchishi matnda yo'q.",
+    "c": "Juda kattaligi matnda sabab emas.",
+    "d": "Oq pat haqida matnda gap yo'q."
+   }
+  },
+  "4": {
+   "s": "It would be funny to see a turkey on our money and stamps!",
+   "k": "our money and stamps",
+   "e": "Matn oxirida kurka pul va markada ko'rinsa kulgili bo'lishi aytilgan. Demak pul va markada burgut tasvirlangan.",
+   "w": {
+    "a": "Uylar haqida matnda gap yo'q.",
+    "c": "Kurkalar ramz bo'lmadi, Ben ovozda yutqazgan.",
+    "d": "Kitoblar matnda tilga olinmagan."
+   }
+  }
+ },
+ "d58": {
+  "1": {
+   "s": "It gave them clothes, and it gave them houses.",
+   "k": "gave, clothes, houses",
+   "e": "Bizon ularga kiyim, uy va ovqat bergan.",
+   "w": {
+    "a": "Raqs ular bizon uchun qilgan, bizon ularga raqs bermagan.",
+    "b": "Dasht bizon yashaydigan joy, ular undan olgan narsa emas.",
+    "c": "O'qlar matnda tilga olinmagan."
+   }
+  },
+  "2": {
+   "s": "They used its hide for clothing. They also made its hide into tents.",
+   "k": "hide, clothing, tents",
+   "e": "Teri (hide) kiyim va chodir uchun ishlatilgan. 'Hide' bu yerda 'skin' ma'nosida.",
+   "w": {
+    "a": "Cover (qoplama) teriga o'xshaydi, lekin bu yerda aniq ma'no teri.",
+    "c": "Bury (ko'mmoq) bu gapga mos emas.",
+    "d": "Screen (ekran) mos emas."
+   }
+  },
+  "3": {
+   "s": "They wanted to bring the bison to their camps.",
+   "k": "wanted to bring the bison, camps",
+   "e": "Raqs bizonni o'z lagerlariga chaqirish uchun qilingan.",
+   "w": {
+    "b": "Bizon raqs tushishi emas, odamlar raqs tushgan.",
+    "c": "Yashirinish (hide) so'zi boshqa jumlada teri ma'nosida keladi.",
+    "d": "Ular bizonni chaqirmoqchi bo'lgan, haydamoqchi emas."
+   }
+  },
+  "4": {
+   "s": "We help them to live on the prairie.",
+   "k": "live on the prairie",
+   "e": "Hozir bizonlar dashtda (prairie) yashashi aytilgan.",
+   "w": {
+    "a": "Chodirlarda odamlar yashagan, bizonlar emas.",
+    "c": "Lagerlar ham odamlar uchun, bizonlar uchun emas.",
+    "d": "Okean matnda umuman yo'q."
+   }
+  }
+ },
+ "d59": {
+  "1": {
+   "s": "He wears a beard, and he has a tall hat.",
+   "k": "wears a beard, tall hat",
+   "e": "Matnda Amaki Sem soqolli ekani aytilgan.",
+   "w": {
+    "a": "Uning ko'ylagi qizil emas, ko'k.",
+    "b": "Shlyapasi past emas, baland.",
+    "c": "Shimi katakli emas, qizil-oq chiziqli."
+   }
+  },
+  "2": {
+   "s": "He stamped the meat with the letters U.S.",
+   "k": "stamped the meat, letters U.S.",
+   "e": "Sem Uilson go'shtga U.S. harflarini bosgan.",
+   "w": {
+    "a": "S.U. harflar tartibi teskari.",
+    "b": "S.W. uning ismining harflari, go'shtdagi emas.",
+    "d": "W.S. ham noto'g'ri, bu uning ismi."
+   }
+  },
+  "3": {
+   "s": "The man’s name stuck.",
+   "k": "name stuck",
+   "e": "Uning ismi qolib ketgan, ya'ni 'stuck' bu yerda 'stayed' (qoldi).",
+   "w": {
+    "a": "Glued (yelimlangan) so'zma-so'z yopishish, bu yerda ism haqida gap ketyapti.",
+    "c": "Jammed (tiqilib qolgan) noto'g'ri ma'no.",
+    "d": "Trapped (tuzoqqa tushgan) bu yerga mos emas."
+   }
+  },
+  "4": {
+   "s": "Now, people call our government Uncle Sam.",
+   "k": "call our government Uncle Sam",
+   "e": "Hozir odamlar hukumatni Amaki Sem deb ataydi.",
+   "w": {
+    "a": "Go'sht Sem sotgan narsa, uning nomi emas.",
+    "b": "Chiziqli shim uning kiyimi, nomi emas.",
+    "c": "Sem armiyaga go'sht sotgan, armiyaning boshqa nomi emas."
+   }
+  }
+ },
+ "d60": {
+  "1": {
+   "s": "But no one knows who wrote the song!",
+   "k": "no one knows, wrote the song",
+   "e": "Matnda qo'shiqni kim yozganini hech kim bilmasligi aytilgan.",
+   "w": {
+    "a": "Yankilar haqida kuylangan, ular yozmagan.",
+    "b": "Orkestrlar qo'shiqni chalgan, yozmagan.",
+    "d": "Onalar qo'shiq matnida tilga olingan, yozuvchi emas."
+   }
+  },
+  "2": {
+   "s": "A doodle was a fool.",
+   "k": "doodle, was a fool",
+   "e": "Matnda 'doodle' ahmoq (fool) degani deb tushuntirilgan.",
+   "w": {
+    "a": "Draw (chizmoq) doodle ning boshqa ma'nosi, bu yerda emas.",
+    "c": "Trick (hiyla) matnda yo'q.",
+    "d": "Scribble (chizmalamoq) ham boshqa ma'no."
+   }
+  },
+  "3": {
+   "s": "The singer said that Yankees were silly.",
+   "k": "singer said, Yankees were silly",
+   "e": "Ingliz xonanda yankilarni ahmoq (silly) deb kulgan.",
+   "w": {
+    "b": "Jasur matnga zid, uning aytishicha ular qo'rqoq.",
+    "c": "Aqlli matnga zid.",
+    "d": "Qo'rquvsiz ham zid, ularni urushdan qo'rqadi degan."
+   }
+  },
+  "4": {
+   "s": "Bands played it when they won a battle. The song that made fun of us is now one of our most loved tunes!",
+   "k": "most loved tunes, North American",
+   "e": "Qo'shiqni endi shimoliy amerikaliklar sevadi. Matn 'us' deb ularni nazarda tutadi.",
+   "w": {
+    "a": "Onalar qo'shiqda masxara qilingan, ularni sevishi aytilmagan.",
+    "b": "Ahmoqlar qo'shiqdagi ta'rif, uni sevadigan odamlar emas.",
+    "d": "Hech kim matnga zid, u 'most loved' deyilgan."
+   }
+  }
+ },
+ "d61": {
+  "1": {
+   "s": "A man named Johnny Appleseed planted some of these trees.",
+   "k": "planted some, apple trees",
+   "e": "Johnny olma daraxtlarining faqat bir qismini ekkan, ya'ni 'some'.",
+   "w": {
+    "a": "Hech biri matnga zid, u daraxt ekkan.",
+    "b": "Hammasini emas, faqat ba'zilarini ekkan.",
+    "d": "Yigirma degan aniq son matnda yo'q."
+   }
+  },
+  "2": {
+   "s": "He wore a tin pot as a hat.",
+   "k": "wore, tin pot, as a hat",
+   "e": "Johnny qalay qozonni shlyapa qilib kiygan.",
+   "w": {
+    "b": "Barglar uning yotog'i uchun ishlatilgan, shlyapa uchun emas.",
+    "c": "Olma matnda shlyapa sifatida aytilmagan.",
+    "d": "Hech narsa kiymagan emas, u qozon kiygan."
+   }
+  },
+  "3": {
+   "s": "He gave apple trees to people who were making new homes.",
+   "k": "gave apple trees, new homes",
+   "e": "U yangi uy quradigan odamlarga olma daraxtlari ko'chatini bergan.",
+   "w": {
+    "a": "Yotoq uning o'zi uchun barglardan qilingan.",
+    "b": "Poyabzal berilmagan, u yalangoyoq yurgan degan gap bor.",
+    "c": "Uylarni odamlar o'zlari qurgan, Johnny emas."
+   }
+  },
+  "4": {
+   "s": "March 11 is Johnny Appleseed Day.",
+   "k": "March 11, Johnny Appleseed Day",
+   "e": "Matnda 11 mart Johnny Appleseed kuni deb aniq aytilgan.",
+   "w": {
+    "a": "11 may noto'g'ri, oy mart.",
+    "b": "1 mart noto'g'ri, sana 11.",
+    "d": "Yozda emas, mart bahor boshi."
+   }
+  }
+ },
+ "d62": {
+  "1": {
+   "s": "Many towns set off fireworks on July 4th.",
+   "k": "set off fireworks, July 4th",
+   "e": "4 iyulda ko'p shaharlar salyut (fireworks) uchiradi.",
+   "w": {
+    "a": "Urush qilmaydi, ular urushdagi g'alabani nishonlaydi.",
+    "b": "Yong'in chiqishi xavf, odamlar uni qilmoqchi emas.",
+    "c": "Atashbozlikni yemaydi, uni uchiradi."
+   }
+  },
+  "2": {
+   "s": "Fireworks first began in China.",
+   "k": "first began, China",
+   "e": "Atashbozlik birinchi bo'lib Xitoyda paydo bo'lgan.",
+   "w": {
+    "a": "Yevropaga keyinroq o'tgan.",
+    "c": "Pikniklar bayram bilan bog'liq, atashbozlik tarixi bilan emas.",
+    "d": "Angliya bilan urush bo'lgan, lekin atashbozlik u yerda boshlanmagan."
+   }
+  },
+  "3": {
+   "s": "On that day, we won a war against England and became free. Now, we light fireworks as a symbol of winning the battle.",
+   "k": "symbol of winning the battle",
+   "e": "Atashbozlik urushda g'alaba qilish ramzi sifatida yoqiladi.",
+   "w": {
+    "b": "Piknik ba'zi bolalar yaxshi ko'rgan ish, ramz emas.",
+    "c": "Qizil va ko'k atashbozlik ranglari, ramz emas.",
+    "d": "Daraxt yonishi xavf-xatar, ramz emas."
+   }
+  },
+  "4": {
+   "s": "But fireworks have hurt kids.",
+   "k": "have hurt kids, Be careful",
+   "e": "Atashbozlik bolalarga zarar yetkazganligi uchun ehtiyot bo'lish kerak.",
+   "w": {
+    "a": "Atashbozlik urush boshlamaydi.",
+    "b": "Ular jim yoki baland bo'lishi mumkin, bu ehtiyot bo'lish sababi emas.",
+    "d": "Ranglari ehtiyot bo'lish sababi emas."
+   }
+  }
+ },
+ "d63": {
+  "1": {
+   "s": "Then, the people asked George to be the first president of the United States.",
+   "k": "first president, father of our country",
+   "e": "Jorj Vashington birinchi prezident bo'lgani va mamlakatni jasur va erkin qilgani uchun 'ota' deyiladi.",
+   "w": {
+    "a": "Farzandlari haqida matnda gap yo'q.",
+    "c": "U askar edi, lekin 'ota' deyilishi sababi prezidentligi.",
+    "d": "Yomon bo'lishi matnga zid, u jasur va aqlli edi."
+   }
+  },
+  "2": {
+   "s": "He learned to read and write at home.",
+   "k": "learned to read and write, at home",
+   "e": "Jorj o'qish va yozishni uyda o'rgangan.",
+   "w": {
+    "a": "Vashington shahri uning nomi bilan keyin nomlangan.",
+    "b": "Urushda u askar edi, o'qishni urushda o'rganmagan.",
+    "d": "Britaniyalik askarlar uning dushmani edi."
+   }
+  },
+  "3": {
+   "s": "He helped us to win the war.",
+   "k": "helped us to win the war",
+   "e": "Jorj urushda g'alaba qozonishimizga yordam bergan.",
+   "w": {
+    "a": "O'qish va yozishni o'rgatish haqida matnda gap yo'q.",
+    "b": "Hammani askar bo'lishga o'rgatmagan.",
+    "c": "Urushni yutqazishga emas, g'alabaga yordam bergan."
+   }
+  },
+  "4": {
+   "s": "Early Americans had to fight to be free from British rule.",
+   "k": "free from British rule",
+   "e": "'Free' bu yerda Britaniya hukmronligidan mustaqil bo'lish ma'nosida.",
+   "w": {
+    "b": "Cheap (arzon) boshqa ma'no.",
+    "c": "No cost (bepul) ham boshqa ma'no.",
+    "d": "Fly away (uchib ketmoq) mos emas."
+   }
+  }
+ },
+ "d64": {
+  "1": {
+   "s": "He could not go to school very often, so he learned to read and write at home.",
+   "k": "learned to read and write, at home",
+   "e": "Abe maktabga kam bora olgani uchun o'qish va yozishni uyda o'rgangan.",
+   "w": {
+    "b": "Onasi o'qish-yozishni bilmagan.",
+    "c": "Otasi ham bilmagan.",
+    "d": "Maktabga kam borgan, shuning uchun u o'qishni u yerda o'rganmagan."
+   }
+  },
+  "2": {
+   "s": "He used to keep important papers rolled up in his hat.",
+   "k": "keep important papers, in his hat",
+   "e": "Abe muhim qog'ozlarni o'ralgan holda shlyapasida saqlagan.",
+   "w": {
+    "a": "Uyidagi stol matnda tilga olinmagan.",
+    "b": "Cho'ntak ham matnda yo'q.",
+    "d": "Poyabzal matnda yo'q, uning shlyapasi mashhur edi."
+   }
+  },
+  "3": {
+   "s": "He was also very honest and was known by the nickname “Honest Abe.”",
+   "k": "nickname, Honest Abe",
+   "e": "Abening laqabi Honest Abe, ya'ni halol Abe.",
+   "w": {
+    "a": "Good Old Abe matnda yo'q.",
+    "c": "Lawyer Abe uning kasbi, laqabi emas.",
+    "d": "Happy Abe matnda yo'q."
+   }
+  },
+  "4": {
+   "s": "She said that he should grow a beard.",
+   "k": "should grow a beard",
+   "e": "O'n bir yoshli qiz Abega soqol qo'yishni maslahat bergan.",
+   "w": {
+    "a": "Poyabzal haqida matnda gap yo'q.",
+    "b": "Abe allaqachon prezidentlikka nomzod bo'lgan, qiz bunga maslahat bermagan.",
+    "d": "It haqida matnda gap yo'q."
+   }
+  }
+ },
+ "d65": {
+  "1": {
+   "s": "Her name means “bird woman.”",
+   "k": "name means, bird woman",
+   "e": "Matnda uning ismi 'qush ayol' degan ma'noni bildirishi aytilgan.",
+   "w": {
+    "a": "Qush yeydigan ayol emas, 'bird woman' deyilgan.",
+    "b": "O'simlik ayol matnda yo'q, u o'simlik yeyishni o'rgatgan.",
+    "d": "U aqlli edi, lekin ismning ma'nosi bu emas."
+   }
+  },
+  "2": {
+   "s": "Two men named Lewis and Clark went across the country. Forty men went with them.",
+   "k": "Two men, Forty men, went",
+   "e": "Lyuis va Klark ikki kishi, ular bilan yana qirq kishi bordi, jami 42.",
+   "w": {
+    "a": "Faqat 40 emas, ikki rahbar ham bor.",
+    "c": "Faqat ikki kishi emas, ular bilan qirq kishi bordi.",
+    "d": "3 matnda yo'q."
+   }
+  },
+  "3": {
+   "s": "Sacagawea taught them to eat wild plants.",
+   "k": "taught them, eat wild plants",
+   "e": "Sakagaviya ularga yovvoyi o'simliklarni yeyishni o'rgatgan.",
+   "w": {
+    "b": "Bola ko'tarishni u o'z o'g'li uchun qilgan, o'rgatmagan.",
+    "c": "Daryo nomlash matnda yo'q, daryo uning nomi bilan nomlangan.",
+    "d": "Suzish haqida matnda gap yo'q."
+   }
+  },
+  "4": {
+   "s": "“Bird Woman” walked with her baby son on her back.",
+   "k": "walked with her baby son, on her back",
+   "e": "Bu yerda 'back' tananing orqa qismi ma'nosida, ya'ni rear. U bolasini orqasida ko'tarib yurgan.",
+   "w": {
+    "a": "'Back up' zaxira yoki orqaga qaytish ma'nosi, bu yerga mos emas.",
+    "b": "Reverse (teskari) ham mos emas.",
+    "c": "In the past (o'tmishda) ham mos emas."
+   }
+  }
+ },
+ "d66": {
+  "1": {
+   "s": "She tried to stop a fight between a slave and a master.",
+   "k": "tried to stop a fight, got hurt",
+   "e": "Harriet qul bilan xo'jayin o'rtasidagi urishni to'xtatmoqchi bo'lib jarohatlangan.",
+   "w": {
+    "a": "Maktablar uchun pul yig'gan, lekin jarohatlanishi bunga bog'liq emas.",
+    "b": "Kanadaga piyoda borgan, ammo bu keyingi voqea.",
+    "c": "Urushda askarlarga qaragan, bu ham keyin bo'lgan."
+   }
+  },
+  "2": {
+   "s": "On the way, they stopped at houses for food and sleep.",
+   "k": "stopped at houses, food and sleep",
+   "e": "Xavfsiz uylarda qullar ovqat va uyqu olgan.",
+   "w": {
+    "a": "Tuzoqlar matnga zid, bu uylar xavfsiz.",
+    "c": "Maktablar matnda xavfsiz uylar bilan bog'lanmagan.",
+    "d": "Dushmanlar matnga zid."
+   }
+  },
+  "3": {
+   "s": "Harriet was also a nurse. She took care of men in the Civil War.",
+   "k": "nurse, took care of, helped",
+   "e": "Harriet hamshira bo'lgan, odamlarga qaragan va yordam bergan. Shuning uchun u g'amxo'r (caring).",
+   "w": {
+    "a": "Dangasa matnga zid, u ko'p ish qilgan.",
+    "c": "Qo'rqoq ham zid, u jasur ayol edi.",
+    "d": "Zerikkan matnda umuman yo'q."
+   }
+  },
+  "4": {
+   "s": "She also helped women win the right to vote.",
+   "k": "win the right to vote",
+   "e": "'Right' bu yerda ovoz berish huquqi, ya'ni ayollar uchun erkinlik va huquq.",
+   "w": {
+    "a": "Hand (o'ng qo'l) boshqa ma'no.",
+    "b": "Correct (to'g'ri) ham boshqa ma'no.",
+    "c": "Best (eng yaxshi) mos emas."
+   }
+  }
+ },
+ "d67": {
+  "1": {
+   "s": "Offspring of the Mayans still live in Mexico today.",
+   "k": "Offspring, still live, Mexico today",
+   "e": "Mayyalarning avlodlari hali ham Meksikada yashaydi, ya'ni offspring bu bolalar, avlod.",
+   "w": {
+    "a": "Suv matnda ma'no emas.",
+    "c": "Favvora ham mos emas.",
+    "d": "Ball games matnda boshqa narsa, o'yin."
+   }
+  },
+  "2": {
+   "s": "The Mayans called the corn “maize.” They prayed to the “maize god” for food.",
+   "k": "maize god, corn, food",
+   "e": "Mayyalar makkajo'xorini 'maize' deb atagan va 'maize god'ga ibodat qilgan, ya'ni makkajo'xori xudosiga.",
+   "w": {
+    "a": "Piramidalar ibodat joyi sifatida emas, qurilgan inshoot sifatida aytilgan.",
+    "c": "Daraxt po'stlog'iga ular kitob yozgan.",
+    "d": "O'rmon ular yashagan joy, ibodat ob'ekti emas."
+   }
+  },
+  "3": {
+   "s": "The Mayans built tall pyramids.",
+   "k": "built tall pyramids",
+   "e": "Mayyalar baland piramidalar qurganligi aytilgan.",
+   "w": {
+    "b": "Past matnga zid, piramidalar baland.",
+    "c": "Aqlli odamlarga tegishli so'z, piramidaga emas.",
+    "d": "Kichik ham zid."
+   }
+  },
+  "4": {
+   "s": "Offspring of the Mayans still live in Mexico today.",
+   "k": "still live in Mexico today",
+   "e": "Mayyalar avlodlari bugun Meksikada yashaydi.",
+   "w": {
+    "a": "Piramidalarda yashashi aytilmagan, ularga faqat chiqish mumkin.",
+    "c": "To'p o'yinida emas, ular o'sha o'yinlarni o'ynagan.",
+    "d": "Kaliforniya matnda yo'q."
+   }
+  }
+ },
+ "d68": {
+  "1": {
+   "s": "People want to know what is beyond Earth.",
+   "k": "want to know, beyond Earth",
+   "e": "Odamlar Yerdan tashqarida nima borligini bilishni xohlaydi, ya'ni ular qiziquvchan (curious).",
+   "w": {
+    "a": "Yerni yomon ko'rishlari matnda aytilmagan.",
+    "c": "Yomon ko'rinishlari matnda yo'q.",
+    "d": "O'rgimchak qo'rquvi matnga aloqasiz."
+   }
+  },
+  "2": {
+   "s": "He said, “That’s one small step for man; one giant leap for mankind.”",
+   "k": "one giant leap for mankind, all people",
+   "e": "'Mankind' butun insoniyat, ya'ni barcha odamlar degani. Oyga qadam butun odamzod uchun katta yutuq.",
+   "w": {
+    "a": "Faqat erkaklar emas, butun odamzod nazarda tutilgan.",
+    "b": "'Yaxshi odamlar' matnda yo'q.",
+    "d": "Chimplar insoniyat emas, ular boshqa jumlada tilga olingan."
+   }
+  },
+  "3": {
+   "s": "In July of 1969, the first man walked on the moon.",
+   "k": "July of 1969, first man walked on the moon",
+   "e": "1969 yil iyulda birinchi odam oyda yurgan.",
+   "w": {
+    "b": "Birinchi chimp oyga chiqqani matnda aytilmagan.",
+    "c": "Bayroqni chimp emas, Neil Armstrong qo'ygan.",
+    "d": "Kosmik kemalar hozir yasaladi, 1969 da emas."
+   }
+  },
+  "4": {
+   "s": "Now, we make space shuttles. They can take many people into space.",
+   "k": "space shuttles, take many people into space",
+   "e": "Kosmik kema ko'p odamni kosmosga olib chiqa oladi.",
+   "w": {
+    "a": "Oyga avtobus matnda yo'q.",
+    "c": "Marsga tramvay matnda yo'q.",
+    "d": "Bir kishilik raketa matnga zid, ular ko'p odamni olib boradi."
+   }
+  }
+ },
+ "d69": {
+  "1": {
+   "s": "Germs are so small that you need a microscope to see them.",
+   "k": "so small, need a microscope, see them",
+   "e": "Mikroblar shu qadar kichikki, ularni ko'rish uchun mikroskop kerak.",
+   "w": {
+    "a": "Qo'lda mikrob ko'rinmaydi, mikroskop kerak.",
+    "b": "Mikroblar butun dunyoda bor, faqat Amerikada emas.",
+    "d": "Mikroblar bizni kasal qiladi, sog'lom qilmaydi."
+   }
+  },
+  "2": {
+   "s": "They spread when someone sneezes or coughs.",
+   "k": "spread, sneezes or coughs",
+   "e": "Mikroblar odam aksirganda yoki yo'talganda tarqaladi.",
+   "w": {
+    "a": "Mikroblar so'z bilan tarqalmaydi.",
+    "c": "Mikroskop ularni ko'rish uchun, tarqalish uchun emas.",
+    "d": "Qo'l yuvish ulardan himoya, tarqalish yo'li emas."
+   }
+  },
+  "3": {
+   "s": "Germs produce a toxin. This is like a poison.",
+   "k": "toxin, like a poison",
+   "e": "Matnda toxin zahar (poison) kabi narsa deb tushuntirilgan.",
+   "w": {
+    "a": "Yo'tal mikroblar tarqalish yo'li, 'toxin' emas.",
+    "b": "Aksirish ham tarqalish yo'li, toxin emas.",
+    "c": "Tissue salfetka, toxin emas."
+   }
+  },
+  "4": {
+   "s": "Sneeze into the crook of your arm or use a tissue. Then, wash your hands again!",
+   "k": "sneeze, Then, wash your hands again",
+   "e": "Aksirgandan keyin qo'lni yana yuvish kerak.",
+   "w": {
+    "b": "Uxlash haqida matnda gap yo'q.",
+    "c": "Mikroskop olish tavsiya qilinmagan.",
+    "d": "Mikrob qidirish tavsiya qilinmagan."
+   }
+  }
+ },
+ "d70": {
+  "1": {
+   "s": "Exercise is any action that gets you moving.",
+   "k": "any action, gets you moving",
+   "e": "Mashq bu sizni harakatga keltiradigan har qanday ish.",
+   "w": {
+    "a": "Tag o'ynash mashq misoli, ta'rif emas.",
+    "b": "Mashq foydali, zararli emas.",
+    "d": "Mashq faqat tashqarida emas, uyda ham bo'lishi mumkin."
+   }
+  },
+  "2": {
+   "s": "When you stretch, you keep your muscles bendable.",
+   "k": "stretch, keep your muscles bendable",
+   "e": "Cho'zilganda mushaklar egiluvchan bo'lib qoladi.",
+   "w": {
+    "a": "Yurak tez urishi aerobik mashqda bo'ladi, cho'zilishda emas.",
+    "c": "Mushaklar sinmaydi, matnda bunday gap yo'q.",
+    "d": "Mushaklar yig'lamaydi, bu mantiqsiz variant."
+   }
+  },
+  "3": {
+   "s": "Aerobic exercise makes your heart beat fast. You get this kind of exercise when you walk or run.",
+   "k": "heart beat fast, walk or run",
+   "e": "Yurganda yoki yugurganda yurak tezroq uradi.",
+   "w": {
+    "b": "Yurak suzmaydi, suzish mashq turi.",
+    "c": "Cho'zilish boshqa turdagi mashq.",
+    "d": "Yurak tag o'ynamaydi, tag mashq misoli."
+   }
+  },
+  "4": {
+   "s": "You build strong muscles when you lift weights.",
+   "k": "build strong muscles, lift weights",
+   "e": "Og'irlik ko'targanda mushaklar kuchayadi.",
+   "w": {
+    "a": "Cho'zilish mushakni egiluvchan qiladi, kuchli emas.",
+    "b": "Ismaloq matnda umuman yo'q.",
+    "c": "Divanda o'tirish mushakni kuchaytirmaydi."
+   }
+  }
+ },
+ "d71": {
+  "1": {
+   "s": "You need it for shiny hair and strong bones.",
+   "k": "shiny hair, strong bones, grow tall",
+   "e": "Sog'lom ovqat go'zal soch, kuchli suyaklar va o'sish uchun kerak, ya'ni sizni kuchli qiladi.",
+   "w": {
+    "a": "Kasal qilish matnga zid.",
+    "c": "Yashil qilish matnda yo'q.",
+    "d": "Mazali bu ovqatning xususiyati, odamga ta'siri emas."
+   }
+  },
+  "2": {
+   "s": "Milk, cheese, and yogurt are also important. These will give you strong bones.",
+   "k": "cheese, strong bones",
+   "e": "Sut, pishloq va yogurt kuchli suyaklar beradi.",
+   "w": {
+    "a": "Non don mahsuloti, suyak uchun emas.",
+    "b": "Yong'oq temir va oqsil beradi.",
+    "d": "Chips mazali, lekin ozgina yeyish kerak."
+   }
+  },
+  "3": {
+   "s": "Fruit and vegetables are good to eat. Eat many kinds each week.",
+   "k": "Eat many kinds each week",
+   "e": "Har hafta sabzavotlarning ko'p turini yeyish kerak.",
+   "w": {
+    "a": "Hech biri matnga zid.",
+    "b": "Bir xil emas, ko'p turi kerak.",
+    "c": "Faqat yashil sabzavotlar haqida matnda gap yo'q."
+   }
+  },
+  "4": {
+   "s": "Chips and cookies are tasty, but eat only a few at a time.",
+   "k": "tasty, only a few at a time",
+   "e": "Pechenye mazali, lekin ularni ba'zan, oz yeyish kerak.",
+   "w": {
+    "b": "Doim yeyish matnga zid.",
+    "c": "Oatmeal o'rniga yeyish maslahat berilmagan.",
+    "d": "Kuchli bo'lish uchun yeyish matnda yo'q."
+   }
+  }
+ }
+}

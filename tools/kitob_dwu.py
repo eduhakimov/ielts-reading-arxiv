@@ -54,7 +54,7 @@ for i, page in enumerate(d):
         t = "\n".join(l for l in fix(b[4]).split("\n") if l.strip() and not JUNK.search(l))
         if not t.strip():
             continue
-        if t.strip().startswith("Warm-Up"):
+        if t.strip().startswith("Warm-Up") or re.match(r"(?i)story questions", t.strip()):
             break
         if not on:
             on = True

@@ -1,0 +1,1304 @@
+{
+ "d105": {
+  "1": {
+   "s": "They lived in the White House with many pets.",
+   "k": "live, White House",
+   "e": "Matnda ularning Oq uyda yashashi aytilgan.",
+   "w": {
+    "a": "Hayvonlar bog'i haqida gap yo'q, faqat uy hayvonlari bor.",
+    "b": "Fermada yashashlari aytilmagan.",
+    "c": "Lift faqat poniy yuqoriga chiqqan joy, yashash joyi emas."
+   }
+  },
+  "2": {
+   "s": "His brothers and sisters took their pets upstairs to cheer up Archie.",
+   "k": "pets upstairs, cheer up, Archie",
+   "e": "Ular kasal Archie'ni xursand qilish uchun hayvonlarni olib chiqishgan.",
+   "w": {
+    "a": "Onasini jahlini chiqarish haqida hech narsa aytilmagan.",
+    "c": "Otlarda minish haqida gap yo'q, faqat poniy keltirilgan.",
+    "d": "Shumlik emas, maqsad Archie'ni quvontirish."
+   }
+  },
+  "3": {
+   "s": "His pet was so big that it had to make a special trip upstairs in the White House elevator.",
+   "k": "pony, elevator, upstairs",
+   "e": "Poniy Oq uyning liftida yuqoriga chiqqan.",
+   "w": {
+    "a": "Eskalator haqida matnda gap yo'q.",
+    "b": "Zinadan chiqqani aytilmagan, u katta bo'lgani uchun lift ishlatilgan.",
+    "d": "Deraza orqali kirgani aytilmagan."
+   }
+  },
+  "4": {
+   "s": "His brothers and sisters took their pets upstairs to cheer up Archie.",
+   "k": "brothers and sisters, pets, cheer up",
+   "e": "Ular hayvonlarni olib kelib, ukasiga g'amxo'rlik qilishgan; demak hayvonlarni yaxshi ko'rishadi.",
+   "w": {
+    "a": "Aksincha, ular bir-biriga g'amxo'rlik qiladi.",
+    "b": "Hayvonlardan qo'rqmaydi, ularni xonaga to'ldirib kelishgan.",
+    "c": "Archie'ni yaxshi ko'rishadi, shuning uchun xursand qilmoqchi."
+   }
+  }
+ },
+ "d106": {
+  "1": {
+   "s": "At night, she held up a lantern to make sure each man’s room was clean. That is why they loved her.",
+   "k": "lantern, each man's room, Lady with a Lamp",
+   "e": "Matnda aytilishicha, u kechasi fonus ko'tarib xonalarni tekshirgan.",
+   "w": {
+    "a": "Mebel haqida gap yo'q.",
+    "b": "Hamshira bo'lgani to'g'ri, lekin laqabning sababi fonus.",
+    "d": "Ish kirligi laqabga sabab emas."
+   }
+  },
+  "2": {
+   "s": "“It’s a dirty job,” they said.",
+   "k": "friends, dirty job",
+   "e": "Do'stlari uning \"iflos ish\" ekanini aytishgan.",
+   "w": {
+    "a": "Erkaklar uni sevadi degan gap do'stlarning gapida yo'q.",
+    "c": "Kalamush va hasharotlar keyinroq, askarlar binosida ko'rilgan.",
+    "d": "Do'stlari aksincha, \"sen yomon ko'rasan\" deyishgan."
+   }
+  },
+  "3": {
+   "s": "She cleaned each room.",
+   "k": "soldiers, cleaned each room",
+   "e": "Florence askarlarni ko'rgach, har bir xonani tozalagan.",
+   "w": {
+    "a": "U qochmagan, \"Men yordam beraman\" degan.",
+    "b": "Askarlarga baqirgani aytilmagan.",
+    "c": "Fonusni kechasi ko'targan, lekin ko'rgan zahoti topmagan."
+   }
+  },
+  "4": {
+   "s": "“I will help these men,” Florence said.",
+   "k": "help these men, worked twenty hours",
+   "e": "U askarlarga yordam berib, kechayu kunduz ishlagan, ya'ni mehribon.",
+   "w": {
+    "b": "Iflos ish qilgan, lekin yomon emas.",
+    "c": "U kuniga yigirma soat ishlagan, dangasa emas.",
+    "d": "U kirdan qo'rqmagan, uni tozalagan."
+   }
+  }
+ },
+ "d107": {
+  "1": {
+   "s": "“I want to run and play outside,” he said.",
+   "k": "run and play outside",
+   "e": "Billy tashqarida yugurib o'ynashni yaxshi ko'rgan.",
+   "w": {
+    "a": "Chiroyli kiyimni yoqtirmagan.",
+    "b": "Prezident bo'lishni xohlamagan, \"Never!\" degan.",
+    "c": "Shlyapa haqida faqat prezident bo'lgach aytilgan."
+   }
+  },
+  "2": {
+   "s": "“Someday, you will be a man,” his father said. “Then, you will have to dress up.”",
+   "k": "father, man, dress up",
+   "e": "Otasi \"erkak bo'lganingda kiyinishing kerak\" degan.",
+   "w": {
+    "a": "Maktab haqida gap yo'q.",
+    "c": "Gul taqish kiyinishga sabab emas.",
+    "d": "Daraxtga chiqishni u bolaligida yaxshi ko'rgan."
+   }
+  },
+  "3": {
+   "s": "But Billy grew up to be William McKinley, president of the United States.",
+   "k": "grew up, William McKinley",
+   "e": "Billy katta bo'lib William McKinley bo'lgan.",
+   "w": {
+    "a": "U bolaligida bola edi, kattalarda emas.",
+    "c": "U otasiga aylanmagan.",
+    "d": "\"Messy\" so'zi matnda yo'q."
+   }
+  },
+  "4": {
+   "s": "Every day that he was president, he wore a red flower in his buttonhole. That way, he could remember being a boy.",
+   "k": "red flower, remember, boy",
+   "e": "Gul unga bolaligini eslatgan.",
+   "w": {
+    "b": "Kiyinishni yoqtirmagan, gulni esa bolaligini eslash uchun taqqan.",
+    "c": "Otasi gul taqishni buyurmagan.",
+    "d": "Sariq gul haqida matnda gap yo'q."
+   }
+  }
+ },
+ "d108": {
+  "1": {
+   "s": "“All you do is read,” cried her little sister Agatha. “You never play with me.”",
+   "k": "read, never play with me",
+   "e": "Agatha opasi u bilan o'ynamagani uchun xafa.",
+   "w": {
+    "b": "Madge detektivlarni yaxshi ko'radi.",
+    "c": "Madge detektiv yozmaydi, faqat o'qiydi.",
+    "d": "Madge keyinroq tavakkalga chorlagan, bu xafa bo'lish sababi emas."
+   }
+  },
+  "2": {
+   "s": "“Anyone can write a mystery,” she said.",
+   "k": "anyone can write, mystery",
+   "e": "Agatha \"hamma detektiv yoza oladi\" deb aytgan.",
+   "w": {
+    "a": "\"Silly\" so'zi matnda yo'q.",
+    "b": "\"Boring\" so'zi matnda yo'q.",
+    "d": "Aksincha, hamma yoza oladi degan."
+   }
+  },
+  "3": {
+   "s": "Madge smiled. “Really? I dare you to write one yourself!”",
+   "k": "dare, write one yourself",
+   "e": "Opasi uni yozishga da'vat qilgan (dare).",
+   "w": {
+    "a": "Majburlagan emas, tavakkalga chorlagan.",
+    "b": "Detektivni yaxshi ko'rgan, yomon deb o'ylamagan.",
+    "d": "Opasi emas, Agathaning o'zi yozgan."
+   }
+  },
+  "4": {
+   "s": "Agatha Christie became a much-loved writer because of a dare.",
+   "k": "Agatha Christie, last name",
+   "e": "\"Agatha Christie\" ismda Christie familiya.",
+   "w": {
+    "a": "Madge opasining ismi.",
+    "c": "\"Mystery\" janr, familiya emas.",
+    "d": "Holmes qahramon familiyasi."
+   }
+  }
+ },
+ "d109": {
+  "1": {
+   "s": "Mother Teresa lived in India.",
+   "k": "lived in",
+   "e": "Matnning birinchi gapi uning Hindistonda yashaganini aytadi.",
+   "w": {
+    "a": "U maktabda dars bergan, lekin u yerda yashamagan.",
+    "b": "Ko'chada yashagani aytilmagan.",
+    "d": "Amerika haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "The woman gave the poor children food.",
+   "k": "help, poor people, sick",
+   "e": "U kambag'allarga va kasallarga yordam bergan.",
+   "w": {
+    "a": "O'quvchilar haqida gap yo'q.",
+    "c": "Suv so'ragan odam bor, lekin sabab bu emas.",
+    "d": "U boylarga emas, kambag'allarga yordam bergan."
+   }
+  },
+  "3": {
+   "s": "But she felt very rich. She gave hope to many people. They loved her because she was so good.",
+   "k": "felt very rich, loved her",
+   "e": "Pul yo'q edi, lekin ko'p odam uni sevgani uchun o'zini boy his qilgan.",
+   "w": {
+    "a": "Matnda uning puli kam bo'lgani aytilgan.",
+    "b": "Uning kiyimi kam bo'lgan.",
+    "c": "Dars berish boylik hissiga sabab emas."
+   }
+  },
+  "4": {
+   "s": "They loved her because she was so good.",
+   "k": "loved her, so good",
+   "e": "Odamlar uni yaxshi bo'lgani uchun sevgan.",
+   "w": {
+    "b": "Kasallarga yordam bergan, o'zi g'amgin emas.",
+    "c": "Charchagani aytilmagan.",
+    "d": "U kasal emas, kasallarga yordam bergan."
+   }
+  }
+ },
+ "d110": {
+  "1": {
+   "s": "Dinner was the biggest meal of all.",
+   "k": "biggest meal, dinner",
+   "e": "Matnda kechki ovqat eng katta ovqat deyilgan.",
+   "w": {
+    "a": "Nonushtada uch kosa bo'tqa yeydi, bu eng katta emas.",
+    "c": "Tushlikda to'rtta sendvich yeydi, ko'p emas.",
+    "d": "Gazak uchun oltita olma, kechki ovqatdan kam."
+   }
+  },
+  "2": {
+   "s": "He was too fat to fit into the bathtub in the White House.",
+   "k": "too fat, bathtub",
+   "e": "U juda semiz bo'lgani uchun vannaga sig'magan.",
+   "w": {
+    "b": "Bo'yi haqida gap yo'q.",
+    "c": "Past bo'yli deyilmagan.",
+    "d": "Ozoda edi, \"too clean\" degan gap yo'q."
+   }
+  },
+  "3": {
+   "s": "Four men could fit into it at once—four small men, of course.",
+   "k": "four men, biggest bathtub",
+   "e": "Yangi vanna to'rt kishiga yetgan, ya'ni Bill taxminan to'rt kishicha katta.",
+   "w": {
+    "a": "Xotini bilan solishtirilmagan.",
+    "c": "Prezident o'lchov emas, o'zi ham prezident.",
+    "d": "Oq uy bilan solishtirish noo'rin."
+   }
+  },
+  "4": {
+   "s": "When Bill got into the tub, he smiled. “Perfect!” he said.",
+   "k": "special bathtub, smiled, Perfect",
+   "e": "U yangi vannaga sig'ib, xursand bo'lgan.",
+   "w": {
+    "a": "U toza bo'lishni xohlagan.",
+    "c": "U ovqat yeyishni yaxshi ko'radi.",
+    "d": "U ifloslik emas, tozalik uchun vanna so'ragan."
+   }
+  }
+ },
+ "d111": {
+  "1": {
+   "s": "Rosa Parks was tired. She had been sewing all day.",
+   "k": "tired, sewing all day",
+   "e": "Rosa kun bo'yi tikuvchilik qilgani uchun charchagan.",
+   "w": {
+    "a": "Qora tanli bo'lishi o'tirish sababi emas.",
+    "b": "U oq tanli emas edi.",
+    "c": "Yomon deb aytilmagan."
+   }
+  },
+  "2": {
+   "s": "Rosa was black. He said it was a rule that she should stand so that white people could sit down.",
+   "k": "Rosa was black, rule, stand",
+   "e": "Haydovchi qora tanli bo'lgani uchun turishi kerak degan.",
+   "w": {
+    "a": "Ayol bo'lgani sabab emas.",
+    "b": "U oq tanli emas.",
+    "d": "Tikishi sabab emas, u shunchaki charchagan."
+   }
+  },
+  "3": {
+   "s": "She was brave.",
+   "k": "She was brave",
+   "e": "Matnda aniq \"u jasur edi\" deyilgan.",
+   "w": {
+    "a": "Ahmoq deyilmagan.",
+    "c": "U qo'rqmagan, \"No\" degan.",
+    "d": "U qora tanli edi."
+   }
+  },
+  "4": {
+   "s": "They said that black people should get to sit down, just like white people.",
+   "k": "stopped riding, sit down, white people",
+   "e": "Odamlar qoida adolatsiz deb avtobusga chiqmay qo'ygan.",
+   "w": {
+    "b": "Narx haqida gap yo'q.",
+    "c": "Rosa borligi sabab emas, qoida sabab.",
+    "d": "Charchash Rosaga tegishli."
+   }
+  }
+ },
+ "d112": {
+  "1": {
+   "s": "He knew that some people did not have food.",
+   "k": "felt bad, did not have food",
+   "e": "Franklin odamlarning ovqati yo'qligini bilib, xafa bo'lgan.",
+   "w": {
+    "a": "O'zida pul yo'qligi haqida gap yo'q.",
+    "c": "Oq uyda yashashi sabab emas.",
+    "d": "Prezident bo'lishi sabab emas."
+   }
+  },
+  "2": {
+   "s": "He worked to make new jobs.",
+   "k": "make new jobs",
+   "e": "U odamlar uchun yangi ish o'rinlari yaratgan.",
+   "w": {
+    "a": "Oq uyda uy bermagan.",
+    "c": "Qariyalarni \"bermagan\", ularga pul ajratgan.",
+    "d": "Olma haqida gap yo'q."
+   }
+  },
+  "3": {
+   "s": "He gave people roads to build and murals to paint.",
+   "k": "roads to build, murals",
+   "e": "Odamlar yo'l qurish ishini olgan.",
+   "w": {
+    "b": "Yo'l qurishgan, yo'llarni bo'yamagan; bo'yash devoriy rasmlarga tegishli.",
+    "c": "Oq uy qurish haqida gap yo'q.",
+    "d": "Oq uyni bo'yash haqida gap yo'q."
+   }
+  },
+  "4": {
+   "s": "They called his work “The New Deal.”",
+   "k": "called his work, New Deal",
+   "e": "Ishi \"The New Deal\" deb atalgan.",
+   "w": {
+    "a": "\"Old Deal\" deyilmagan.",
+    "b": "Bu nom matnda yo'q.",
+    "c": "\"New Work\" deyilmagan."
+   }
+  }
+ },
+ "d113": {
+  "1": {
+   "s": "There was a war. People wanted to hurt them. They had to hide.",
+   "k": "war, wanted to hurt, hide",
+   "e": "Odamlar ularga zarar yetkazmoqchi bo'lgani uchun yashirinishgan.",
+   "w": {
+    "b": "Kundalik yoqmagani haqida gap yo'q.",
+    "c": "Uy yoqmagani haqida gap yo'q.",
+    "d": "U yaxshi yozuvchi edi."
+   }
+  },
+  "2": {
+   "s": "But we also feel brave and full of hope, just like Anne.",
+   "k": "brave, full of hope",
+   "e": "Matnda oxirida umidga to'la ekanimiz aytilgan.",
+   "w": {
+    "a": "U qo'rqoq emas, jasur edi.",
+    "c": "U yashiringan joyda edi, o'z uyida emas.",
+    "d": "U yozuvchi edi."
+   }
+  },
+  "3": {
+   "s": "There was a war.",
+   "k": "war, diary",
+   "e": "U urush paytida yashiringan va yozgan.",
+   "w": {
+    "a": "Bo'ron haqida gap yo'q.",
+    "b": "Maktab haqida gap yo'q.",
+    "d": "Kechki ovqat haqida gap yo'q."
+   }
+  },
+  "4": {
+   "s": "People wanted to hurt them.",
+   "k": "hurt, hide",
+   "e": "Hurt shu yerda \"zarar yetkazmoq\" ma'nosida.",
+   "w": {
+    "a": "Sad (xafa) \"hurt\"ning bu yerdagi ma'nosi emas.",
+    "c": "Cry yig'lamoq, bu mos emas.",
+    "d": "Pinch chimdimoq, bu tor ma'no."
+   }
+  }
+ },
+ "d114": {
+  "1": {
+   "s": "There, Mary saw all sorts of art.",
+   "k": "In Paris, all sorts of art",
+   "e": "Parijda Meri har xil san'atni ko'rgan.",
+   "w": {
+    "a": "Erkaklar haqida bunday gap yo'q.",
+    "b": "Bolalar haqida gap yo'q.",
+    "c": "Pul haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "“Nonsense,” said her father. “You are a girl.”",
+   "k": "father, You are a girl",
+   "e": "Otasi \"sen qizsan\" deb, qizlar rassom bo'la olmaydi deb hisoblagan.",
+   "w": {
+    "a": "Uni aqlli deb o'ylamagan.",
+    "b": "U qiz edi, o'g'il emas.",
+    "c": "U hali rassom emas edi."
+   }
+  },
+  "3": {
+   "s": "There, she learned to paint pictures.",
+   "k": "art school, learned, paint",
+   "e": "Rassomlik maktabida rasm chizishni o'rgangan.",
+   "w": {
+    "a": "Pul topish haqida gap yo'q.",
+    "b": "Parijga borish o'rganilmagan.",
+    "d": "Kamera haqida gap yo'q."
+   }
+  },
+  "4": {
+   "s": "Then they saw her art. Mary had become a great painter.",
+   "k": "saw her art, great painter",
+   "e": "Erkaklar uning rasmlarini ko'rgach, buyuk rassom bo'lganini tushungan.",
+   "w": {
+    "a": "Yomon rassom degan gap yo'q.",
+    "c": "Boy ekani muhim emas, ular san'atiga qaragan.",
+    "d": "U rassom bo'la olgan."
+   }
+  }
+ },
+ "d115": {
+  "1": {
+   "s": "When he was three years old, Father taught him to play the organ.",
+   "k": "three years old, organ",
+   "e": "Mozart organ chalishni uch yoshida o'rgangan.",
+   "w": {
+    "a": "Katta odam emas, bola edi.",
+    "b": "Father otasi, Mozart emas.",
+    "d": "O'ttiz yosh emas, uch yosh."
+   }
+  },
+  "2": {
+   "s": "“He can play with a blindfold over his eyes,” said Father.",
+   "k": "blindfold, over his eyes",
+   "e": "Ko'zi bog'langan holda chalishi, ya'ni ko'rmasdan.",
+   "w": {
+    "b": "Eshitmasdan haqida gap yo'q.",
+    "c": "Tegmasdan chalib bo'lmaydi.",
+    "d": "Tatib ko'rish bu yerda bog'liq emas."
+   }
+  },
+  "3": {
+   "s": "“You are wrong,” said the king.",
+   "k": "wrong, king",
+   "e": "Qirol boshida xato qilgan, oxirida tan olgan.",
+   "w": {
+    "a": "Mozart to'g'ri edi.",
+    "c": "Organ xato emas, jonsiz narsa.",
+    "d": "Otasi to'g'ri aytgan."
+   }
+  },
+  "4": {
+   "s": "“I am sorry,” he said. “You are right. Mozart makes amazing music!”",
+   "k": "amazing music",
+   "e": "Qirol Mozart musiqasi ajoyib ekanini aytgan.",
+   "w": {
+    "a": "Noto'g'ri deyilmagan.",
+    "b": "Xunuk deyilmagan.",
+    "c": "Baland deyilmagan."
+   }
+  }
+ },
+ "d116": {
+  "1": {
+   "s": "He jumped into the fire truck and raced to the forest.",
+   "k": "fire truck, firefighters",
+   "e": "Mark o't o'chirish mashinasiga sakrab, o'tni o'chirgan; u o't o'chiruvchi.",
+   "w": {
+    "a": "U hayvonot bog'ida ishlamaydi.",
+    "b": "Ayiq o'rgatuvchi emas, ayiqchani qutqargan.",
+    "d": "Poyga mashinasi haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "There in a tree was a bear cub.",
+   "k": "find, bear cub, in a tree",
+   "e": "Mark ayiqchani daraxtda topgan.",
+   "w": {
+    "b": "Hayvonot bog'iga keyin borgan.",
+    "c": "Mashinada emas, daraxtda edi.",
+    "d": "Ayiqchani paltosiga o'ragan, lekin topgan joyi bu emas."
+   }
+  },
+  "3": {
+   "s": "“We have to save him!” Mark cried.",
+   "k": "save, rescue",
+   "e": "\"Save\" bu yerda \"qutqarmoq\" degani.",
+   "w": {
+    "a": "Piggy bank boshqa narsa.",
+    "b": "Money (pul) matnda save ma'nosi emas.",
+    "c": "Hurt zarar, qutqarishga qarama-qarshi."
+   }
+  },
+  "4": {
+   "s": "An artist drew him as a cartoon. It reminded people never to play with fire.",
+   "k": "cartoon, reminded, never play with fire",
+   "e": "Multfilm odamlarga olov bilan o'ynamaslikni eslatgan.",
+   "w": {
+    "a": "Ayiq tutish haqida gap yo'q.",
+    "b": "Multfilm chizish emas, olovdan ehtiyot bo'lish.",
+    "c": "Aksincha, olov yoqmaslikni eslatadi."
+   }
+  }
+ },
+ "d117": {
+  "1": {
+   "s": "There, Pat heard his first band.",
+   "k": "first band, meeting in Ireland",
+   "e": "Pat birinchi guruhni Irlandiyada majlisda eshitgan.",
+   "w": {
+    "a": "Bostonga keyin borgan.",
+    "b": "Bayram Linkoln bilan keyin.",
+    "c": "Kemada ketgan, lekin u yerda eshitmagan."
+   }
+  },
+  "2": {
+   "s": "“I want to play my trumpet in Boston.”",
+   "k": "play my trumpet in Boston",
+   "e": "Pat Bostonda karnay chalmoqchi bo'lgan.",
+   "w": {
+    "a": "Irlandiyada karnay o'rgangan.",
+    "c": "Urush haqida bu gap yo'q.",
+    "d": "Zambarak bayramda bo'lgan."
+   }
+  },
+  "3": {
+   "s": "“The war is over,” Abe said. “Let us have a party with music.”",
+   "k": "war is over, party with music",
+   "e": "Linkoln urush tugagani uchun bayram xohlagan.",
+   "w": {
+    "b": "Musiqani yaxshi ko'rishi aytilmagan.",
+    "c": "Karnayni Pat chalgan, Linkoln emas.",
+    "d": "Zambarak haqida bunday gap yo'q."
+   }
+  },
+  "4": {
+   "s": "A little boy heard him and said to his father, “I want to make music, too.”",
+   "k": "little boy, heard him",
+   "e": "Pat chalayotganini kichik bola eshitgan.",
+   "w": {
+    "a": "Otasi bolaga gapirgan.",
+    "c": "It haqida gap yo'q.",
+    "d": "Beauty (go'zallik) odam emas."
+   }
+  }
+ },
+ "d118": {
+  "1": {
+   "s": "Katharine Bates looked out the window of the train. There was the tallest mountain she had ever seen.",
+   "k": "train, tallest mountain",
+   "e": "Poyezdda Kat tog'ni ko'rgan.",
+   "w": {
+    "a": "Gazetani keyinroq ko'rgan.",
+    "b": "She'rni uyga qaytgach yozgan, poyezdda ko'rmagan.",
+    "d": "Mushuk haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "She wrote books about travel, books for kids, and short stories.",
+   "k": "wrote books, poem",
+   "e": "U kitob ham, she'r ham yozgan.",
+   "w": {
+    "b": "Faqat she'r yozgani noto'g'ri, kitoblar ham bor.",
+    "c": "Faqat kitob ham noto'g'ri, she'r ham yozgan.",
+    "d": "Kino haqida gap yo'q."
+   }
+  },
+  "3": {
+   "s": "People liked Kat’s poem so much that they put it to music.",
+   "k": "liked, put it to music",
+   "e": "Odamlarga she'r juda yoqqani uchun kuyga solishgan.",
+   "w": {
+    "b": "Yozishni yaxshi ko'rgan Kat.",
+    "c": "She'r yoqqan.",
+    "d": "Pianino haqida gap yo'q."
+   }
+  },
+  "4": {
+   "s": "“For purple mountain’s majesty,” they sang.",
+   "k": "purple mountain, majesty",
+   "e": "Majesty bu yerda tog'ning ulug'vorligi, go'zalligi.",
+   "w": {
+    "a": "King (qirol) boshqa ma'no.",
+    "b": "Queen (malika) boshqa ma'no.",
+    "c": "Kat odam, majesty emas."
+   }
+  }
+ },
+ "d119": {
+  "1": {
+   "s": "But when the men rang it, the bell cracked!",
+   "k": "bell cracked, problem",
+   "e": "Tom'ning muammosi qo'ng'iroq qayta-qayta yorilishi.",
+   "w": {
+    "a": "AQSHni yoqtirmaslik haqida gap yo'q.",
+    "b": "Erkinlik haqida emas, qo'ng'iroq haqida.",
+    "c": "Qo'ng'iroq mukammal emas, yorilgan."
+   }
+  },
+  "2": {
+   "s": "So Tom melted down the bell.",
+   "k": "melted down, metal",
+   "e": "Tom birinchi qo'ng'iroqni eritgan.",
+   "w": {
+    "a": "Uni tashlab yubormagan.",
+    "b": "Tepish haqida gap yo'q.",
+    "c": "Uni jiringlatgan, lekin keyin eritgan."
+   }
+  },
+  "3": {
+   "s": "But when the men rang it, the bell cracked again.",
+   "k": "second bell, cracked again",
+   "e": "Ikkinchi qo'ng'iroq yana yorilgan.",
+   "w": {
+    "a": "81 yil jiringlagan uchinchi qo'ng'iroq, ikkinchisi emas.",
+    "b": "U yaxshi ishlamagan.",
+    "c": "Tom ustiga tushgan degan gap yo'q."
+   }
+  },
+  "4": {
+   "s": "The men in the United States asked him to make a liberty bell to show that they were free.",
+   "k": "liberty bell, free",
+   "e": "Qo'ng'iroq erkinlik belgisi.",
+   "w": {
+    "b": "Yoriqlar belgi emas.",
+    "c": "Metall material, belgi emas.",
+    "d": "Angliya yuborilgan joy, belgi emas."
+   }
+  }
+ },
+ "d120": {
+  "1": {
+   "s": "He put them in a box under his bed to look at.",
+   "k": "box under his bed, to look at",
+   "e": "Stuart narsalarni qarab turish uchun olgan.",
+   "w": {
+    "a": "Sotish haqida gap yo'q.",
+    "c": "Jahlini chiqarish uchun emas.",
+    "d": "U foydalanmagan, qutiga solgan."
+   }
+  },
+  "2": {
+   "s": "“Where is my book?” cried Mother. “I need to study!”",
+   "k": "my book, study",
+   "e": "Onasining kitobi yo'qolgani uchun o'qiy olmagan.",
+   "w": {
+    "a": "Roller konki haqida gap yo'q.",
+    "b": "Ustara otasiniki.",
+    "c": "Band emas, kitobi yo'q."
+   }
+  },
+  "3": {
+   "s": "There on his father’s desk were the glove, the ball, and the car.",
+   "k": "father, desk, toys",
+   "e": "Otasi unga saboq berish uchun o'yinchoqlarni olgan.",
+   "w": {
+    "b": "O'ynash uchun emas.",
+    "c": "Qarab turish uchun emas, u Stuart.",
+    "d": "Onaga yordam uchun emas."
+   }
+  },
+  "4": {
+   "s": "“Don’t take things that don’t belong to you,” Father said.",
+   "k": "don't take things, belong",
+   "e": "Stuart boshqalarning narsalariga tegmaslikni o'rgangan.",
+   "w": {
+    "a": "Aksincha, o'g'irlamaslikka va'da bergan.",
+    "b": "Roller haqida gap yo'q.",
+    "c": "Soqol olish haqida gap yo'q."
+   }
+  }
+ },
+ "d121": {
+  "1": {
+   "s": "Sarah Small was the smallest girl in second grade. She could not reach the water fountain. She felt very sad.",
+   "k": "smallest girl, sad",
+   "e": "Sara eng kichik bo'lgani uchun xafa.",
+   "w": {
+    "a": "Besh dollarni keyin topgan, xafa emas.",
+    "b": "Muzqaymoqni xursand bo'lib olgan.",
+    "c": "Futbolda yaxshi, xafa emas."
+   }
+  },
+  "2": {
+   "s": "She was so small that she could run through tall people’s legs.",
+   "k": "soccer, run through legs",
+   "e": "Kichkina bo'lgani uchun oyoqlar orasidan o'tgan.",
+   "w": {
+    "b": "Pul topishi futbol bilan bog'liq emas.",
+    "c": "Kuchli deyilmagan.",
+    "d": "Teshikdan o'tish pul uchun edi, futbol uchun emas."
+   }
+  },
+  "3": {
+   "s": "There was a five-dollar bill on the other side of the fence, beside a small hole.",
+   "k": "find, five-dollar bill",
+   "e": "Sara yerdan besh dollarlik pul topgan.",
+   "w": {
+    "a": "Futbol to'pini ko'rgan, ammo uni topmagan.",
+    "c": "Muzqaymoq keyin.",
+    "d": "Chuvalchang haqida gap yo'q."
+   }
+  },
+  "4": {
+   "s": "Then she told her friends she would buy them all ice cream.",
+   "k": "buy them all ice cream, friends",
+   "e": "U pul bilan hammaga muzqaymoq olmoqchi.",
+   "w": {
+    "b": "Yashirmagan.",
+    "c": "Qoldirmagan, olgan.",
+    "d": "Faqat o'ziga emas, hammaga."
+   }
+  }
+ },
+ "d122": {
+  "1": {
+   "s": "The other kids stayed away from him because he looked different.",
+   "k": "stayed away, looked different",
+   "e": "Mark boshqacha ko'ringani uchun bolalar undan qo'rqqan.",
+   "w": {
+    "b": "Tez yugurishi sabab emas.",
+    "c": "Urishi haqida gap yo'q.",
+    "d": "U sekin gapirgan."
+   }
+  },
+  "2": {
+   "s": "But he was a fast runner.",
+   "k": "fast runner",
+   "e": "Mark tez yuguradi.",
+   "w": {
+    "a": "O'qiy olmagan.",
+    "b": "Qo'rqish emas.",
+    "d": "Sekin gapirgan."
+   }
+  },
+  "3": {
+   "s": "Thanks to Mark, Scott’s team won the relay.",
+   "k": "Scott's team, won",
+   "e": "Mark yutgani uchun Skott jamoasi g'olib bo'lgan.",
+   "w": {
+    "b": "Mark Skottning jamoasida edi.",
+    "c": "Jamoasi g'olib bo'ldi.",
+    "d": "Skottni emas, Markni ko'tarishgan."
+   }
+  },
+  "4": {
+   "s": "Now they weren’t scared. They all wanted Mark to run on their team.",
+   "k": "everyone has a talent, fast",
+   "e": "Mark yugurishda ustun bo'lgan; xabar: har kimning iste'dodi bor.",
+   "w": {
+    "a": "Odamlardan qo'rqishga chaqirmaydi.",
+    "b": "O'qiy olmaganlardan qochish kerak degan emas.",
+    "d": "Aksincha, Mark yaxshi yuguradi."
+   }
+  }
+ },
+ "d123": {
+  "1": {
+   "s": "“Tamales remind me of Christmas,” Mondo said.",
+   "k": "tamales, remind me of Christmas",
+   "e": "Mondoga tamale Rojdestvoni eslatadi.",
+   "w": {
+    "a": "Tovuq tamaledagi masalliq.",
+    "b": "Zanjabilli odamchalar do'stlarining taomi.",
+    "d": "Qamish konfetlar do'stlarining taomi."
+   }
+  },
+  "2": {
+   "s": "“We eat gingerbread men and candy canes.”",
+   "k": "gingerbread men, Christmas food",
+   "e": "Do'stlari zanjabilli pechenelarni Rojdestvo taomi deb bilgan.",
+   "w": {
+    "a": "Tamalesni ular bunday demagan.",
+    "b": "Mol go'shti tamale ichida.",
+    "c": "Tovuq ham tamale ichida."
+   }
+  },
+  "3": {
+   "s": "They ate and they ate. They even asked for more!",
+   "k": "asked for more",
+   "e": "Do'stlari tamaleni yeb, yana so'ragan.",
+   "w": {
+    "b": "Tupurmagan.",
+    "c": "Kulishi oldin edi.",
+    "d": "Aksincha, yoqqan."
+   }
+  },
+  "4": {
+   "s": "My mother made them for me when I was a child. Her mother made them for her.",
+   "k": "my mother made them, special",
+   "e": "Onasining onasi unga pishirgan, bu an'ana.",
+   "w": {
+    "a": "Osonligi haqida gap yo'q.",
+    "c": "Tovuq sabab emas.",
+    "d": "Ular xafa qilmaydi, aksincha, maxsus."
+   }
+  }
+ },
+ "d124": {
+  "1": {
+   "s": "“You have to walk them every day.”",
+   "k": "walk them every day",
+   "e": "Itlarni har kuni sayr qildirish kerak.",
+   "w": {
+    "a": "Quti sovg'a edi.",
+    "c": "Tug'ilgan kun itga kerak emas.",
+    "d": "Qiz bolaga bog'liq emas."
+   }
+  },
+  "2": {
+   "s": "They need fresh water, too.",
+   "k": "fresh water, clean water",
+   "e": "\"Fresh\" bu yerda toza degan.",
+   "w": {
+    "a": "Havo bu yerda mos kelmaydi.",
+    "b": "Salat bu yerda mos emas.",
+    "d": "Yorqin degani bu yerda mos emas."
+   }
+  },
+  "3": {
+   "s": "The box wiggled. Then it barked. “My dog!” cried Molly.",
+   "k": "box, barked, My dog",
+   "e": "Molli kuchukchani qutida topgan.",
+   "w": {
+    "a": "Tasma haqida gap yo'q.",
+    "b": "Do'konda topmagan.",
+    "d": "Tashqarida emas."
+   }
+  },
+  "4": {
+   "s": "“I will take good care of a dog,” Molly said.",
+   "k": "take good care, parents",
+   "e": "Molli parvarish qilishini aytgan, shuning uchun it olishgan.",
+   "w": {
+    "b": "Yig'lagani sabab emas.",
+    "c": "Sayr qila olish sabab emas.",
+    "d": "Ota-onasi emas, Molli g'amxo'rlik qilishi kerak."
+   }
+  }
+ },
+ "d125": {
+  "1": {
+   "s": "“This is my sister, Jean. She is a firefighter.”",
+   "k": "my sister, Jean, firefighter",
+   "e": "Juliening opasi o't o'chiruvchi.",
+   "w": {
+    "a": "U kuchli, zaif emas.",
+    "b": "U baland bo'yli.",
+    "c": "Sariq faqat kiyim rangi."
+   }
+  },
+  "2": {
+   "s": "They cannot lift a heavy hose or carry people to safety.",
+   "k": "strong, heavy hose",
+   "e": "O't o'chiruvchilar kuchli bo'lishi kerak, shlang og'ir.",
+   "w": {
+    "a": "Ayollar ham bo'lishi mumkin.",
+    "c": "Bolalar haqida emas.",
+    "d": "\"Mean\" haqida gap yo'q."
+   }
+  },
+  "3": {
+   "s": "“Only men can be firefighters,” they said.",
+   "k": "only men, laugh",
+   "e": "O'g'il bolalar faqat erkaklar o't o'chiruvchi bo'ladi deb o'ylagan.",
+   "w": {
+    "a": "Ular Julieni ahmoq demagan.",
+    "b": "Ular o'zlari xato qilgan.",
+    "d": "Opasi emas, orzusi."
+   }
+  },
+  "4": {
+   "s": "“Women can be firefighters,” Julie said. “You’ll see.”",
+   "k": "Women can be firefighters",
+   "e": "Julie ayollar ham o't o'chiruvchi bo'lishini ko'rsatgan.",
+   "w": {
+    "b": "Kiyimlar mavzu emas.",
+    "c": "Shlang haqida ogohlantirish yo'q.",
+    "d": "Opasi to'g'ri."
+   }
+  }
+ },
+ "d126": {
+  "1": {
+   "s": "She sewed his clothes.",
+   "k": "sewed his clothes",
+   "e": "Buvisi kiyimlarini tikib bergan.",
+   "w": {
+    "a": "Keki Jim dadasi yordamida pishirgan, buvisi emas.",
+    "c": "\"Get Well\" kartasini Jim yasagan.",
+    "d": "Kasal bo'lish Jim uchun qilingan ish emas."
+   }
+  },
+  "2": {
+   "s": "Jim felt very sad. “Grandma can’t take care of me,” he told his father.",
+   "k": "Grandma, sick, sad",
+   "e": "Jim buvisi kasal bo'lgani uchun xafa.",
+   "w": {
+    "a": "Jim kasal emas.",
+    "b": "Velosiped shinasi buvisi kasalligidan oldingi gap, Jim xafa bo'lishiga sabab emas.",
+    "c": "Dadasi jahli chiqmagan."
+   }
+  },
+  "3": {
+   "s": "He even helped Jim to fix the flat tire on Grandma’s bike.",
+   "k": "fix the flat tire, Grandma's bike",
+   "e": "Jim buvisining velosipedini tuzatgan.",
+   "w": {
+    "b": "Pechene buvi pishirgan.",
+    "c": "Ko'ylak buvi tikkan.",
+    "d": "U tug'ilgan kun emas, \"Get Well\" kartasi yasagan."
+   }
+  },
+  "4": {
+   "s": "“Thank you for taking care of me,” she said.",
+   "k": "Thank you, taking care",
+   "e": "Buvisi Jim unga g'amxo'rlik qilgani uchun minnatdor.",
+   "w": {
+    "b": "Velosipedga minish sabab emas.",
+    "c": "Tort yoqqan.",
+    "d": "Kasalligi minnatdorlik sababi emas."
+   }
+  }
+ },
+ "d127": {
+  "1": {
+   "s": "But she lived in an apartment with no backyard.",
+   "k": "apartment, no backyard",
+   "e": "Sue'ning hovlisi yo'q.",
+   "w": {
+    "a": "U o'simliklarni yaxshi ko'radi.",
+    "c": "Bog'ni xohlagan.",
+    "d": "Ota-onasi yomon emas."
+   }
+  },
+  "2": {
+   "s": "One day, her mother gave her a bean seed.",
+   "k": "mother gave, bean seed",
+   "e": "Onasi loviya urug'ini bergan.",
+   "w": {
+    "a": "Stakan keyin kerak bo'lgan.",
+    "b": "Pomidor haqida gap yo'q.",
+    "c": "Hovli haqida orzu qilgan."
+   }
+  },
+  "3": {
+   "s": "She made sure the plant got sunlight and water.",
+   "k": "sunlight and water",
+   "e": "Sue o'simlikka suv va quyosh nuri bergan.",
+   "w": {
+    "b": "Loviya o'simlikdan chiqqan, uni bermagan.",
+    "c": "Loviya mahsulot, bermagan.",
+    "d": "Hovli haqida orzu."
+   }
+  },
+  "4": {
+   "s": "It got bigger, and she had to put it in a pot.",
+   "k": "got bigger, pot",
+   "e": "O'simlik kattalashgani uchun idishga o'tkazgan.",
+   "w": {
+    "a": "Kichik bo'lgani uchun emas.",
+    "c": "Yashil bo'lishi sabab emas.",
+    "d": "Yeyish uchun emas."
+   }
+  }
+ },
+ "d128": {
+  "1": {
+   "s": "He did not wear a collar or a nametag.",
+   "k": "did not wear, nametag",
+   "e": "Mushukning nom yorlig'i yo'q.",
+   "w": {
+    "a": "Uzun qora mo'yna bor.",
+    "c": "Veterinar bor, mushukda emas.",
+    "d": "U xirillagan."
+   }
+  },
+  "2": {
+   "s": "Mom called the animal shelter to find out if anyone had lost a black cat. Dad put up “Found Cat” signs",
+   "k": "called the animal shelter, signs",
+   "e": "Ular e'lonlar yopishtirgan va boshpanaga qo'ng'iroq qilgan.",
+   "w": {
+    "a": "Egasini topolmagan.",
+    "b": "Ann eshikma-eshik yurgan, ota-onasi emas.",
+    "c": "\"Sehrli so'zlar\" oxirida."
+   }
+  },
+  "3": {
+   "s": "Ann took care of the cat for two weeks.",
+   "k": "two weeks",
+   "e": "Ann ikki hafta qarab turgan.",
+   "w": {
+    "b": "Ikki kun emas.",
+    "c": "Ikki oy emas.",
+    "d": "Abadiy emas."
+   }
+  },
+  "4": {
+   "s": "No one at the shelter had lost a black cat. No one called about the “Found Cat” signs.",
+   "k": "no one, belongs",
+   "e": "Egasi topilmagani uchun mushuk Ann'ga berilgan.",
+   "w": {
+    "a": "Qora rang sabab emas.",
+    "b": "Xirillashi sabab emas.",
+    "d": "Sehrli emas."
+   }
+  }
+ },
+ "d129": {
+  "1": {
+   "s": "Mother is resting,” he said. “Soon, you will have a baby brother.",
+   "k": "Mother is resting, baby brother",
+   "e": "Onasi bola tug'ayotgani uchun charchagan.",
+   "w": {
+    "a": "Pechene pishirish sabab emas.",
+    "b": "Kasalxonaga keyin borgan.",
+    "d": "Xafa emas, charchagan."
+   }
+  },
+  "2": {
+   "s": "He smiled.",
+   "k": "He smiled",
+   "e": "Dadasi jilmaygan, ya'ni xursand.",
+   "w": {
+    "a": "Xafa emas.",
+    "b": "G'azablanmagan.",
+    "c": "Charchagan Onasi."
+   }
+  },
+  "3": {
+   "s": "Then Roni wasn’t sad anymore. She knew now that having a brother would be fun.",
+   "k": "brother would be fun",
+   "e": "Roni ukasi bilan qiziqarli bo'lishini bilgan.",
+   "w": {
+    "a": "Zerikarli deyilmagan.",
+    "c": "Qo'rqinchli deyilmagan.",
+    "d": "Xafa bo'lmagan."
+   }
+  },
+  "4": {
+   "s": "“Soon, this little boy will be able to play, too.”",
+   "k": "play, hide and seek",
+   "e": "Bu yerda \"play\" o'ynamoq, quvnoq bo'lmoq.",
+   "w": {
+    "b": "Teatr boshqa ma'no.",
+    "c": "Ijro etmoq mos emas.",
+    "d": "Pianino mos emas."
+   }
+  }
+ },
+ "d130": {
+  "1": {
+   "s": "“It’s too high,” Bill said. “I like to be on the ground.”",
+   "k": "too high, ground",
+   "e": "Bill samolyot juda balandda uchishini aytgan.",
+   "w": {
+    "b": "Soda yoqmaydi deyilmagan.",
+    "c": "Qushlar yoqmaydi deyilmagan.",
+    "d": "Uchish qiziqarli deb do'sti aytgan."
+   }
+  },
+  "2": {
+   "s": "Then one day, Grandpa invited Bill for his birthday.",
+   "k": "Grandpa invited, New York",
+   "e": "Bobosi Nyu-Yorkka taklif qilgan.",
+   "w": {
+    "b": "Uchishni yaxshi ko'rmagan.",
+    "c": "Bobosi Oregon'da emas, Nyu-Yorkda yashaydi.",
+    "d": "Qush emas."
+   }
+  },
+  "3": {
+   "s": "Bill’s hands were wet with sweat.",
+   "k": "hands were wet",
+   "e": "Qo'llari terdan ho'l bo'lgan.",
+   "w": {
+    "b": "Soda uning qo'lini ho'l qilmagan.",
+    "c": "Yomg'ir samolyotda emas.",
+    "d": "Ginger ale keyin."
+   }
+  },
+  "4": {
+   "s": "But outside, he saw fluffy white clouds. They were pretty!",
+   "k": "fluffy white clouds, pretty",
+   "e": "Bulutlar chiroyli ekan.",
+   "w": {
+    "a": "Qora emas, oq.",
+    "b": "Xunuk emas.",
+    "c": "Juda baland deyilmagan."
+   }
+  }
+ },
+ "d131": {
+  "1": {
+   "s": "“We can’t afford a new computer right now,” said Dad.",
+   "k": "can't afford",
+   "e": "Oilasi yangi kompyuter sotib olishga qodir emas.",
+   "w": {
+    "b": "Hamma bor, lekin sabab bu emas.",
+    "c": "U ishlaydi.",
+    "d": "Eski kompyuterni sotmagan."
+   }
+  },
+  "2": {
+   "s": "Jonah mowed the lawn for Mrs. Sanchez. He walked Mr. Frank’s dog.",
+   "k": "mowed, walked, weeded",
+   "e": "Jonah ko'p mehnat qilib pul yig'gan, demak u mehnatkash.",
+   "w": {
+    "a": "U dangasa emas.",
+    "b": "Xafa emas, rejasi bor.",
+    "d": "Jahli chiqmagan."
+   }
+  },
+  "3": {
+   "s": "“The owner takes people’s old computers and cleans them up,” Jonah said. “Then he sells them for a little money.”",
+   "k": "sells them for a little money",
+   "e": "Eski kompyuter arzonroq.",
+   "w": {
+    "a": "Yaxshiroq deyilmagan.",
+    "b": "O'yin o'ynash yangi uchun ham.",
+    "c": "Tozalanishi sabab emas."
+   }
+  },
+  "4": {
+   "s": "“I worked hard and saved money,” he said proudly.",
+   "k": "worked hard, saved money, proudly",
+   "e": "U mehnat qilib pul yig'ganidan faxrlangan.",
+   "w": {
+    "a": "It sayr qilish faqat bir ish.",
+    "c": "Kompyuteri yo'qligidan faxrlanmaydi.",
+    "d": "Gul o'tash faqat bir ish."
+   }
+  }
+ },
+ "d132": {
+  "1": {
+   "s": "She thought their eight legs were creepy.",
+   "k": "eight legs, creepy",
+   "e": "Holly o'rgimchakning oyoqlari dahshatli deb o'ylagan.",
+   "w": {
+    "a": "Pashsha tutishini keyin bilgan.",
+    "b": "Plastik o'rgimchaklar hazil.",
+    "d": "Akasi yoqtiradi, sabab emas."
+   }
+  },
+  "2": {
+   "s": "He hung a plastic spider from her chair.",
+   "k": "hung, plastic spider, chair",
+   "e": "Fred stuliga plastik o'rgimchak osgan.",
+   "w": {
+    "b": "Bankadagi o'rgimchak yostiq ostida.",
+    "c": "O'rgimchak to'ri haqida bunday gap yo'q.",
+    "d": "Pashsha stulga osilmagan."
+   }
+  },
+  "3": {
+   "s": "“Amazing,” thought Holly.",
+   "k": "pretty, amazing",
+   "e": "Holly o'rgimchak ajoyib deb o'ylagan.",
+   "w": {
+    "a": "Plastik emas.",
+    "b": "Matnda ular ajoyib deyilgan, qo'rqinchli emas.",
+    "c": "Yomon deb o'ylamagan."
+   }
+  },
+  "4": {
+   "s": "The next time Fred teased her with a plastic spider, she laughed.",
+   "k": "she laughed, tease",
+   "e": "Holly kulgani uchun Fred hazilni to'xtatadi.",
+   "w": {
+    "b": "Yig'lasa, davom etadi.",
+    "c": "Yoqtirmasa ham sabab bu emas.",
+    "d": "Qo'rqmaydi."
+   }
+  }
+ },
+ "d133": {
+  "1": {
+   "s": "Lisa thought it was ugly. She didn’t want to hurt Jan.",
+   "k": "ugly, didn't want to hurt",
+   "e": "Lisa'ga kofta yoqmagan, lekin yolg'on aytishni ham istamagan.",
+   "w": {
+    "b": "Yolg'on aytishni yoqtirmaydi.",
+    "c": "Doim rost gapiradi.",
+    "d": "Kofta uniki emas."
+   }
+  },
+  "2": {
+   "s": "It was fuzzy like a baby duck’s down.",
+   "k": "fuzzy, baby duck's down",
+   "e": "Down bu yerda tuklar, pat.",
+   "w": {
+    "a": "Below (pastda) boshqa ma'no, bu yerda \"down\" qush patiga tegishli.",
+    "c": "Under boshqa ma'no.",
+    "d": "Oyoq emas."
+   }
+  },
+  "3": {
+   "s": "Finally, she said, “It is very bright. It looks soft. I’m glad that you love it.”",
+   "k": "very bright, soft",
+   "e": "Lisa kofta juda yorqin deb aytgan.",
+   "w": {
+    "a": "Xunuk deb aytmagan.",
+    "b": "Chiroyli deb aytmagan.",
+    "c": "Apelsin rangli sharcha bor, lekin shunday demagan."
+   }
+  },
+  "4": {
+   "s": "She did not want to tell a lie.",
+   "k": "honest, never told a lie",
+   "e": "Lisa yolg'on aytmagan, ya'ni halol.",
+   "w": {
+    "a": "Yolg'onchi emas.",
+    "b": "Kofta yumshoq, u emas.",
+    "d": "U xunuk emas."
+   }
+  }
+ },
+ "d134": {
+  "1": {
+   "s": "But he was lazy.",
+   "k": "lazy",
+   "e": "Frank dangasa bo'lgani uchun tozalamagan.",
+   "w": {
+    "a": "U ozoda emas.",
+    "b": "Beysbolni yaxshi ko'radi, lekin sabab emas.",
+    "d": "Kechki ovqat sabab emas."
+   }
+  },
+  "2": {
+   "s": "Frank was old enough to clean his room.",
+   "k": "old enough",
+   "e": "U xonasini tozalay oladigan yoshda.",
+   "w": {
+    "b": "Band emas.",
+    "c": "Besh yoshda emas.",
+    "d": "Yosh emas."
+   }
+  },
+  "3": {
+   "s": "Frank ran to look for his mitt. But his room was so messy.",
+   "k": "mitt, missed the game",
+   "e": "Qo'lqopini topolmagani uchun o'yinni o'tkazib yuborgan.",
+   "w": {
+    "a": "Kitoblari topilgan.",
+    "b": "Kiyimlari topilgan.",
+    "c": "Beysbolni yoqtiradi."
+   }
+  },
+  "4": {
+   "s": "There on the floor was his mitt! “I will keep my room clean from now on,” he said.",
+   "k": "keep my room clean, mitt",
+   "e": "Toza xonada narsalarni topish oson.",
+   "w": {
+    "a": "Kechki ovqat haqida gap yo'q.",
+    "b": "O'yin o'tib ketgan.",
+    "d": "Tartibsiz bo'lishni xohlamaydi."
+   }
+  }
+ },
+ "d135": {
+  "1": {
+   "s": "Jenny was afraid to go camping.",
+   "k": "afraid",
+   "e": "Jenny qo'rqqani uchun yoqtirmaydi.",
+   "w": {
+    "a": "Makkajo'xori yoqadi.",
+    "c": "Ko'l haqida bu emas.",
+    "d": "Chodir bor."
+   }
+  },
+  "2": {
+   "s": "Then, something hooted. “What was that noise?” Jenny cried. “Only an owl,” said Mike.",
+   "k": "hooted, owl",
+   "e": "Matnda \"Only an owl\" deyilgan, ya'ni hushtak ovozi boyqushdan.",
+   "w": {
+    "a": "It xirillagan.",
+    "b": "Baliq chayqalgan.",
+    "c": "Mike emas."
+   }
+  },
+  "3": {
+   "s": "Then, something whined and scratched on the door.",
+   "k": "whined and scratched, our dog",
+   "e": "Eshikni tirnab ingragan narsa itlari ekan.",
+   "w": {
+    "a": "Boyqush uh-uh qiladi.",
+    "b": "Baliq chayqalgan.",
+    "c": "Ayiq haqida gap yo'q."
+   }
+  },
+  "4": {
+   "s": "“We forgot to put him in the tent with us!”",
+   "k": "forgot to put him in the tent",
+   "e": "Itni chodirga solmagan, shuning uchun ingragan.",
+   "w": {
+    "a": "Kasal emas.",
+    "c": "Ko'lda uxlamoqchi emas.",
+    "d": "Non pishirayotgan emas."
+   }
+  }
+ }
+}

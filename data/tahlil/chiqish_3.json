@@ -1,0 +1,1304 @@
+{
+ "d72": {
+  "1": {
+   "s": "There are three parts to your ear. They are the outer ear, the middle ear, and the inner ear.",
+   "k": "three parts, outer ear, middle ear, inner ear",
+   "e": "Matnda quloqning uch qismi aniq sanab o'tilgan: tashqi, o'rta va ichki quloq.",
+   "w": {
+    "a": "Quloq moyi, nog'ora parda va suyuqlik quloqning qismlari emas, ular alohida tafsilotlar.",
+    "b": "\"Hairy ear\" degan qism matnda yo'q; tuklar faqat ichki quloqda bor.",
+    "c": "Suyaklar, tuklar va suyuqlik qismlarning ichidagi narsalar, quloqning uchta qismi emas."
+   }
+  },
+  "2": {
+   "s": "Its job is to collect sounds, and it also collects earwax.",
+   "k": "earwax, outer ear, collects",
+   "e": "Tashqi quloq tovushni yig'adi va quloq moyini ham yig'adi.",
+   "w": {
+    "b": "O'rta quloqda nog'ora parda va mayda suyaklar bor, quloq moyi emas.",
+    "c": "Miya quloq moyi joylashgan joy emas, tovush miyaga boradi.",
+    "d": "Ichki quloqda tuklar va suyuqlik bor, quloq moyi haqida gap yo'q."
+   }
+  },
+  "3": {
+   "s": "The eardrum and little bones in your ear help to move sound to your brain.",
+   "k": "eardrum, little bones, move sound, brain",
+   "e": "Nog'ora parda va mayda suyaklar tovushni miyaga olib boradi.",
+   "w": {
+    "a": "Tashqi quloq tovushni yig'adi, lekin nog'ora parda va suyaklar uni miyaga yetkazadi.",
+    "c": "Quloq moyi tashqi quloqda yig'iladi, tovush unga ko'chirilmaydi.",
+    "d": "Og'iz tovush yo'lida umuman tilga olinmagan."
+   }
+  },
+  "4": {
+   "s": "The inner ear is full of fluid.",
+   "k": "inner ear, full of, fluid",
+   "e": "Matn aniq aytadi: ichki quloq suyuqlikka to'la.",
+   "w": {
+    "b": "Quloq moyi tashqi quloqda yig'iladi, ichki quloqda emas.",
+    "c": "Paxtali tayoqchalar haqida matnda hech narsa aytilmagan.",
+    "d": "Suyaklar o'rta quloqda, ichki quloq esa suyuqlikka to'la."
+   }
+  }
+ },
+ "d73": {
+  "1": {
+   "s": "Your ribs protect your lungs from getting hurt.",
+   "k": "ribs, protect, lungs",
+   "e": "Qovurg'alar o'pkani shikastlanishdan himoya qiladi.",
+   "w": {
+    "a": "Qo'shiq aytishda yordam beradigan narsa o'pka, qovurg'alar emas.",
+    "b": "Kislorodni o'pka qabul qiladi, qovurg'alar emas.",
+    "d": "Qovurg'alar o'pkani himoya qiladi, unga zarar bermaydi (poke bu yerda noto'g'ri)."
+   }
+  },
+  "2": {
+   "s": "Then oxygen from the air goes into your blood.",
+   "k": "oxygen, goes into, blood",
+   "e": "Havodagi kislorod o'pkadan qonga o'tadi.",
+   "w": {
+    "b": "Qovurg'alar o'pkani himoya qiladi, kislorod ularga o'tmaydi.",
+    "c": "Kislorod havodan keladi, havoga qaytib ketmaydi.",
+    "d": "Til haqida matnda gap yo'q."
+   }
+  },
+  "3": {
+   "s": "This air is warm from being inside your body.",
+   "k": "old air, warm, inside your body",
+   "e": "Eski havo tananing ichida bo'lgani uchun iliq.",
+   "w": {
+    "a": "Havo qo'shiq aytgani uchun emas, tana ichida bo'lgani uchun iliq.",
+    "b": "Matnda \"suyaklar ichida\" deyilmagan, havo tana ichida bo'ladi.",
+    "d": "Havo jahli chiqqani uchun iliq bo'lmaydi, bu matnda yo'q."
+   }
+  },
+  "4": {
+   "s": "The more air you breathe in, the louder and longer you can talk in one breath.",
+   "k": "more air, louder, longer, talk",
+   "e": "Qancha ko'p havo olsangiz, shuncha baland va uzoq gapira olasiz.",
+   "w": {
+    "a": "Matn aksini aytadi: ko'p havo olsangiz, uzoqroq gapirasiz.",
+    "b": "Hayvonlar bilan gaplashish haqida matnda hech narsa yo'q.",
+    "d": "O'pkangiz bilan gaplashish haqida gap yo'q, o'pka gapirishga yordam beradi."
+   }
+  }
+ },
+ "d74": {
+  "1": {
+   "s": "Children need 10 to 12 hours of sleep each night.",
+   "k": "children, 10 to 12 hours, each night",
+   "e": "Bolalarga har kecha 10-12 soat uyqu kerak.",
+   "w": {
+    "a": "8 soat kattalar uchun, bolalar uchun emas.",
+    "b": "20 soat uxlaydigan hayvonlar, masalan mushuklar.",
+    "c": "Naplar (kunduzgi uyqu) mushuklar haqida aytilgan, bolalar uchun emas."
+   }
+  },
+  "2": {
+   "s": "We can solve problems, and we can be creative.",
+   "k": "sleep helps, solve problems, creative",
+   "e": "Uyqu miyaga yaxshi o'ylashga, masalalarni yechishga va ijodkor bo'lishga yordam beradi.",
+   "w": {
+    "b": "Mushukka o'xshab o'ylash haqida matnda gap yo'q; mushuk faqat ko'p uxlashi uchun tilga olingan.",
+    "c": "Uyqu kasal qilmaydi, aksincha kasallikka qarshi kurashishga yordam beradi.",
+    "d": "Uxlamasangiz juda charchaysiz, uyqu charchatmaydi."
+   }
+  },
+  "3": {
+   "s": "Make sure you get exercise at least three hours before bedtime.",
+   "k": "exercise, three hours, before bedtime",
+   "e": "Yaxshi uxlash uchun mashqni yotishdan kamida uch soat oldin qilish kerak.",
+   "w": {
+    "a": "Kechasi mashq qilish matnda tavsiya etilmagan, yotishdan oldin uch soat kutish kerak.",
+    "c": "20 soat mushuklarning kunlik uyqusi, mashqqa aloqasi yo'q.",
+    "d": "\"Qorong'ida\" yotoqxonaga tegishli, mashq vaqtiga emas."
+   }
+  },
+  "4": {
+   "s": "Your bedroom should be cool, dark, and quiet.",
+   "k": "bedroom, cool, dark, quiet",
+   "e": "Yotoqxona salqin, qorong'i va tinch bo'lishi kerak, shuning uchun derazada parda yoki jalyuzi bo'lgani ma'qul.",
+   "w": {
+    "a": "Baland ovozli televizor yotoqxonani tinch qilmaydi.",
+    "b": "Yorqin chiroq yotoqxonani qorong'i qilmaydi.",
+    "d": "Mushuklar haqida matnda faqat ular ko'p uxlashi aytilgan, yotoqxonada bo'lishi emas."
+   }
+  }
+ },
+ "d75": {
+  "1": {
+   "s": "If you didn’t have water to drink, you would die.",
+   "k": "need water, drink, die",
+   "e": "Suv ichmasangiz, o'lasiz, ya'ni yashash uchun suv kerak.",
+   "w": {
+    "a": "Suvning hidi yo'q, hid uchun suv kerak emas.",
+    "c": "Suv o'lish uchun emas, yashash uchun kerak.",
+    "d": "Suvning ta'mi yo'q, ta'm bilish uchun suv kerak emas."
+   }
+  },
+  "2": {
+   "s": "But there are many people on the earth, and some of them don’t have much water.",
+   "k": "many people, some of them, don’t have much water",
+   "e": "Yer yuzida suvi kam bo'lgan odamlar bor, ya'ni hammada ham ko'p suv yo'q.",
+   "w": {
+    "b": "Matn aksini aytadi: ba'zi odamlarda suv yetarli emas.",
+    "c": "Hamma suvga muhtoj: odamlar, o'simliklar va hayvonlar.",
+    "d": "Hammada ko'l bo'lishi haqida matnda gap yo'q."
+   }
+  },
+  "3": {
+   "s": "Don’t leave the hose running.",
+   "k": "hose, running",
+   "e": "Shlangni \"running\" qoldirma, ya'ni suv oqib turmasin. Bu yerda running \"oqish\" degani.",
+   "w": {
+    "a": "Jogging yugurish, bu yerda suv haqida gap ketyapti.",
+    "b": "Racing poyga, shlangga mos kelmaydi.",
+    "c": "Managing boshqarish, bu yerda mos emas."
+   }
+  },
+  "4": {
+   "s": "Turn off the tap water when you wash dishes or brush your teeth.",
+   "k": "turn off, tap water, save water",
+   "e": "Suvni tejash uchun idish yuvganda yoki tish yuvganda kranni o'chirish kerak.",
+   "w": {
+    "a": "Kranni ochiq qoldirish suvni isrof qiladi.",
+    "b": "Yomg'ir yog'dirish haqida matnda gap yo'q.",
+    "d": "Idish yuvish faqat misol, kranni o'chirish suvni tejaydi."
+   }
+  }
+ },
+ "d76": {
+  "1": {
+   "s": "You will have 32 of them when you grow up.",
+   "k": "32, grow up, adults",
+   "e": "Katta bo'lganda 32 ta tishingiz bo'ladi.",
+   "w": {
+    "a": "20 ta tish kichik bolalarda.",
+    "b": "6 raqami yosh yoki oy bilan bog'liq, tish soni emas.",
+    "d": "Katta odamlarda tish bor, 32 ta."
+   }
+  },
+  "2": {
+   "s": "They fall out when you are about six years old.",
+   "k": "fall out, six years old, baby teeth",
+   "e": "Sut tishlari taxminan olti yoshda tushadi.",
+   "w": {
+    "a": "Olti oyligida tishlar chiqa boshlaydi, tushmaydi.",
+    "c": "32 yosh emas, 32 tish soni.",
+    "d": "Dentistlar shifokor, yosh emas."
+   }
+  },
+  "3": {
+   "s": "They help you to bite into apples and sandwiches.",
+   "k": "help you to bite, apples and sandwiches",
+   "e": "Tishlar olma va sendvichni tishlashga yordam beradi.",
+   "w": {
+    "b": "Floss qilish tishni parvarish qilish, tish bunga yordam bermaydi.",
+    "c": "O'sish tishga bog'liq emas.",
+    "d": "Uxlash haqida matnda gap yo'q."
+   }
+  },
+  "4": {
+   "s": "Brush your teeth after every meal.",
+   "k": "brush your teeth, after every meal",
+   "e": "Bu yerda brush \"tozalamoq\" degani: tishni tozalash.",
+   "w": {
+    "a": "Sweep (supurmoq) polga mos, tishga emas.",
+    "b": "Touch (tegmoq) tish yuvish ma'nosini bermaydi.",
+    "c": "Hair (soch) ot, bu yerda esa brush fe'l bo'lib kelgan."
+   }
+  }
+ },
+ "d77": {
+  "1": {
+   "s": "Your skin would fall down, and you could not walk or run.",
+   "k": "without bones, skin, fall down",
+   "e": "Suyaksiz teringiz tushib ketardi.",
+   "w": {
+    "a": "Teri yugurib ketmaydi, matnda bunday gap yo'q.",
+    "b": "Teri sinishi haqida gap yo'q.",
+    "d": "Suyaksiz skelet ham bo'lmaydi; savol teriga nima bo'lishi haqida."
+   }
+  },
+  "2": {
+   "s": "A baby who has just been born has 300 bones.",
+   "k": "baby, 300 bones, adults 206",
+   "e": "Chaqaloqda 300 ta suyak bor, kattalarda esa 206 ta, ya'ni chaqaloqda ko'proq.",
+   "w": {
+    "b": "Chaqaloqlarda suyak bor, 300 ta.",
+    "c": "206 ta suyak kattalarda, chaqaloqlarda emas.",
+    "d": "Chaqaloqda kattalardan ko'ra ko'proq suyak bor, kamroq emas."
+   }
+  },
+  "3": {
+   "s": "By the time they are 25 years old, all bones have finished growing. Now, you have a strong skeleton!",
+   "k": "skeleton, all bones, finished growing",
+   "e": "Suyaklar o'sib bo'lgach \"strong skeleton\" bo'ladi, ya'ni skelet hamma suyaklaringiz.",
+   "w": {
+    "a": "Halloween plakati matnda umuman tilga olinmagan.",
+    "b": "Kinodagi qo'rqinchli narsa matn ma'nosiga mos emas.",
+    "d": "Dinozavr matnda yo'q."
+   }
+  },
+  "4": {
+   "s": "A broken bone hurts, and it takes a long time to heal.",
+   "k": "broken bone, hurts, long time to heal",
+   "e": "Singan suyak og'riydi va tuzalishi uzoq vaqt oladi.",
+   "w": {
+    "a": "Velosiped haydashga yordam berish haqida matnda gap yo'q.",
+    "c": "Singan suyak og'riydi, og'rimaydi deyilmagan.",
+    "d": "Bosh suyagini dubulg'a himoya qiladi, singan suyak emas."
+   }
+  }
+ },
+ "d78": {
+  "1": {
+   "s": "Is your throat sore? If so, you might have a common cold.",
+   "k": "sore throat, common cold",
+   "e": "Shamollaganda tomoq og'rishi mumkin.",
+   "w": {
+    "a": "Suyak sinishi shamollash alomati emas.",
+    "c": "Eshik tutqichi shamollash alomati emas, mikroblar uning ustida yashashi mumkin.",
+    "d": "Toshmalar haqida matnda gap yo'q."
+   }
+  },
+  "2": {
+   "s": "A cold is caused by an infection in the nose.",
+   "k": "caused by, infection, nose",
+   "e": "Shamollash burundagi infeksiyadan kelib chiqadi.",
+   "w": {
+    "a": "Tomoq og'rishi alomat, infeksiya joyi emas.",
+    "b": "Quloq haqida matnda gap yo'q.",
+    "d": "Qo'llar mikrob tashishi mumkin, lekin infeksiya burunda."
+   }
+  },
+  "3": {
+   "s": "Wash your hands often.",
+   "k": "keep from getting a cold, wash your hands",
+   "e": "Shamollamaslik uchun qo'llarni tez-tez yuvish kerak.",
+   "w": {
+    "a": "Burun qoqish keyin yana qo'l yuvishni talab qiladi, o'zi himoya qilmaydi.",
+    "b": "Aksirish mikrobni tarqatishi mumkin, himoya qilmaydi.",
+    "c": "Eshik tutqichiga tegish mikrob olishga olib keladi."
+   }
+  },
+  "4": {
+   "s": "A cold is caused by an infection in the nose.",
+   "k": "cold, infection, colds each year",
+   "e": "Bu yerda cold \"kasallik, shamollash\" degani.",
+   "w": {
+    "a": "Chilly (salqin) ob-havoga tegishli, kasallik emas.",
+    "b": "Frozen (muzlagan) matnga mos emas.",
+    "d": "Cool (salqin) ham harorat, kasallik emas."
+   }
+  }
+ },
+ "d79": {
+  "1": {
+   "s": "It is a disease that usually affects kids.",
+   "k": "disease, usually affects, kids",
+   "e": "Suvchechak odatda bolalarga yuqadi.",
+   "w": {
+    "a": "Matn bolalar haqida, kattalar haqida emas.",
+    "b": "Birinchi jumla: suvchechakning tovuqlarga aloqasi yo'q.",
+    "c": "Sores (yaralar) alomat, kasallanadigan odamlar emas."
+   }
+  },
+  "2": {
+   "s": "You will also have sores on your body.",
+   "k": "have sores, fever, body",
+   "e": "Suvchechakda tanada yaralar paydo bo'ladi.",
+   "w": {
+    "b": "Matn boshida: suvchechakning tovuqlarga aloqasi yo'q.",
+    "c": "Jo'xori bo'tqasi (oatmeal) vannada qichishni to'xtatadi, kasallik alomati emas.",
+    "d": "Singan suyaklar haqida matnda gap yo'q."
+   }
+  },
+  "3": {
+   "s": "You can catch chicken pox through the air.",
+   "k": "catch, through the air, spreads",
+   "e": "Suvchechak havo orqali tarqaladi.",
+   "w": {
+    "a": "Oatmeal qichishni to'xtatish uchun, tarqalish yo'li emas.",
+    "c": "Yaralar alomat, tarqalish yo'li emas.",
+    "d": "Qichishish alomat, yuqish yo'li emas."
+   }
+  },
+  "4": {
+   "s": "You can take a bath in oatmeal. This will stop the itching!",
+   "k": "oatmeal, stop the itching",
+   "e": "Oatmeal vannasi qichishni to'xtatadi.",
+   "w": {
+    "a": "Sog'lom ekani matnda aytilmagan, foydasi qichishni to'xtatishda.",
+    "b": "Oatmeal qichishtirmaydi, aksincha.",
+    "d": "Isitmani tushirishi haqida matnda gap yo'q."
+   }
+  }
+ },
+ "d80": {
+  "1": {
+   "s": "You should use a light when you read.",
+   "k": "read, use a light, eyes work",
+   "e": "O'qiganda ko'zlar zo'riqmasligi uchun chiroq ishlatish kerak.",
+   "w": {
+    "a": "Quyoshda ko'zoynak taqiladi, o'qishda emas.",
+    "c": "Goggles xokkey va chang'i uchun.",
+    "d": "Shifokor ko'rish qiyin bo'lsa kerak, o'qish uchun emas."
+   }
+  },
+  "2": {
+   "s": "It hurts to get poked or hit in the eye. When you play hockey or ski, make sure to wear goggles.",
+   "k": "hockey, goggles, hit in the eye",
+   "e": "Xokkeyda ko'zga zarba tegishi mumkin, shuning uchun goggles taqiladi.",
+   "w": {
+    "a": "Yorqin quyoshdan ko'zoynak (sunglasses) himoya qiladi, goggles emas.",
+    "b": "\"Ko'zlar navbatchilikda\" deyilishi umumiy gap, goggles sababi emas.",
+    "c": "Qalam ko'zga zarar berishi mumkin, lekin xokkeyda goggles zarbadan."
+   }
+  },
+  "3": {
+   "s": "Don’t run with pencils, scissors, or other sharp objects. Be careful of other people’s eyes, too.",
+   "k": "be careful, other people’s eyes, too",
+   "e": "Matn \"too\" bilan boshqalarning ko'zini ham asrashni aytadi, demak hammaning ko'zini.",
+   "w": {
+    "a": "\"Faqat o'z ko'zingiz\" noto'g'ri: matn boshqalarning ko'zini ham asrashni aytadi.",
+    "b": "\"Faqat boshqalarning\" noto'g'ri: o'z ko'zingizni ham asrash kerak.",
+    "c": "Hech kimning ko'ziga e'tibor bermaslik matnga zid."
+   }
+  },
+  "4": {
+   "s": "If you have a hard time seeing, you should get your eyes checked by a doctor.",
+   "k": "hard time seeing, checked, doctor",
+   "e": "Ko'rish qiyin bo'lsa, shifokorga borib ko'zni tekshirtirish kerak.",
+   "w": {
+    "b": "Xokkey o'yini ko'zni himoya qilish misoli, ko'rish muammosi uchun joy emas.",
+    "c": "Chang'i uchish ko'zni himoya qilish misoli.",
+    "d": "Ko'zlar kechqurun yotganda dam oladi, tekshiruvga aloqasi yo'q."
+   }
+  }
+ },
+ "d81": {
+  "1": {
+   "s": "Everyone feels mad sometimes.",
+   "k": "everyone, mad, sometimes",
+   "e": "Matn: hamma ba'zan jahli chiqadi.",
+   "w": {
+    "b": "Faqat siz emas, hamma jahli chiqadi.",
+    "c": "Faqat bolalar emas, hamma.",
+    "d": "Faqat ota-onalar emas, hamma."
+   }
+  },
+  "2": {
+   "s": "Take deep breaths.",
+   "k": "control your anger, deep breaths",
+   "e": "Jahl chiqqanda chuqur nafas olish tavsiya etiladi.",
+   "w": {
+    "a": "Birovni ayblash matnda taqiqlangan: \"Never call someone names\".",
+    "c": "Do'stni tepish zarar, bunday qilmaslik kerak.",
+    "d": "Itga baqirish ham yaxshi usul emas, yurish yoki nafas olish kerak."
+   }
+  },
+  "3": {
+   "s": "Then, say what you feel out loud.",
+   "k": "say what you feel, think about",
+   "e": "Bu yerda feel \"his qilmoq\" degani, ya'ni o'z his-tuyg'ularingiz haqida o'ylash.",
+   "w": {
+    "a": "Touch (tegmoq) bu yerda mos emas.",
+    "b": "Pet (erkalamoq) bu yerda mos emas.",
+    "c": "Hate (nafratlanmoq) bu yerda mos emas."
+   }
+  },
+  "4": {
+   "s": "Getting mad is normal.",
+   "k": "normal, everyone",
+   "e": "Matn boshida aytilgan: jahl chiqishi normal.",
+   "w": {
+    "a": "Jahl chiqishi noto'g'ri deyilmagan, uni boshqarish kerak.",
+    "b": "Jahl chiqishi ahmoqlik emas, normal.",
+    "c": "Jahl yomon emas, uni boshqarish kerak."
+   }
+  }
+ },
+ "d82": {
+  "1": {
+   "s": "We see the blue-black color. We call the blue-black color a bruise.",
+   "k": "bruise, blue-black, blood vessels",
+   "e": "Matn butunlay ko'karish (bruise) qanday paydo bo'lishi haqida.",
+   "w": {
+    "a": "Hujayralar faqat sabab sifatida tushuntirilgan, asosiy mavzu emas.",
+    "c": "Qon sabab sifatida tilga olingan.",
+    "d": "Ranglar ko'karishning o'zgarishini ko'rsatadi, asosiy mavzu emas."
+   }
+  },
+  "2": {
+   "s": "Living things are made of cells.",
+   "k": "living things, cells, building blocks",
+   "e": "Tirik mavjudotlar hujayralardan iborat.",
+   "w": {
+    "a": "Qon tananing bir qismi, hamma narsaning asosi emas.",
+    "b": "Qon tomirlari qonni tashiydi, tirik mavjudotlarni tashkil etmaydi.",
+    "d": "Naylar (tubes) qon tomirlarining boshqa nomi."
+   }
+  },
+  "3": {
+   "s": "It changes from purple to yellow. Finally, the bruise is gone.",
+   "k": "yellow, purple, bruise is gone",
+   "e": "Ko'karish sarg'ayganda tez orada ketadi.",
+   "w": {
+    "b": "Qon ketishi ko'karishning boshida, sarg'ayganda emas.",
+    "c": "Ko'karish doim qolmaydi, rangi o'zgarib keyin yo'qoladi.",
+    "d": "Binafsha rangdan keyin sariq keladi, aksi emas."
+   }
+  },
+  "4": {
+   "s": "Red blood cells make your blood look red.",
+   "k": "red blood cells, blood look red",
+   "e": "Matn: qizil qon hujayralari qonni qizil qiladi.",
+   "w": {
+    "a": "Sizda suyak hujayralari bor.",
+    "b": "Sizda qon tomirlari juda ko'p.",
+    "c": "Ko'karishda teri kesilmaydi, faqat urilish bo'ladi."
+   }
+  }
+ },
+ "d83": {
+  "1": {
+   "s": "The average person laughs 17 times a day.",
+   "k": "average person, laughs, 17 times",
+   "e": "O'rtacha odam kuniga 17 marta kuladi.",
+   "w": {
+    "a": "Kun bo'yi kulish matnda aytilmagan.",
+    "b": "7 emas, 17 marta.",
+    "c": "Odamlar bilan kulish yoqimli, lekin savol sonni so'raydi."
+   }
+  },
+  "2": {
+   "s": "You smile, and you take in more air, which gives more oxygen to the brain.",
+   "k": "laugh, take in, more air",
+   "e": "Kulganda ko'proq havo olasiz, bu miyaga kislorod beradi.",
+   "w": {
+    "a": "Hasharotlar haqida matnda gap yo'q.",
+    "c": "Masxarabozlar kulgi sababi, olinadigan narsa emas.",
+    "d": "Itlar kula oladi deyiladi, lekin ularni ichga olmaysiz."
+   }
+  },
+  "3": {
+   "s": "Some scientists say that dogs can laugh, too.",
+   "k": "scientists say, dogs can laugh",
+   "e": "Ba'zi olimlar itlar ham kula oladi deydi.",
+   "w": {
+    "a": "Itlar kula oladi deb aytgan odam bor, boshqa itlar emas.",
+    "b": "O'rtacha odam kuniga 17 marta kuladi, itlar haqida bunday demaydi.",
+    "d": "Masxarabozlar kulgi manbai, itlar haqida gapirmaydi."
+   }
+  },
+  "4": {
+   "s": "They make a sound like panting when they are happy.",
+   "k": "panting, sound, dogs, happy",
+   "e": "Panting itlar xursand bo'lganda chiqaradigan tez va baland nafas tovushi.",
+   "w": {
+    "a": "Kiyim bu yerda mos emas.",
+    "b": "Shim ham mos emas.",
+    "d": "Hazil aytish kulgi sababi, panting emas."
+   }
+  }
+ },
+ "d84": {
+  "1": {
+   "s": "Your sister might feel fine after a bee sting, but you might get a rash and feel bad.",
+   "k": "bee sting, rash, feel bad",
+   "e": "Asalari chaqqanda allergiyasi bor odamda toshma paydo bo'lishi mumkin.",
+   "w": {
+    "a": "Pechenye allergiya sababi bo'lishi mumkin, chaqishdan keladigan narsa emas.",
+    "b": "Mushuk allergiya sababi bo'lishi mumkin.",
+    "d": "Gul ham allergiya sababi bo'lishi mumkin, chaqishdan emas."
+   }
+  },
+  "2": {
+   "s": "Do your eyes burn in the spring?",
+   "k": "eyes burn, spring",
+   "e": "Bu yerda burn \"achishmoq, og'rimoq\" degani, ko'z achishadi.",
+   "w": {
+    "a": "Flames (alanga) mos emas.",
+    "c": "Fire (olov) ko'z haqida mos emas.",
+    "d": "Candle (sham) mos emas."
+   }
+  },
+  "3": {
+   "s": "An allergy means that something in the air or in your food makes you sick.",
+   "k": "something in your food, makes you sick",
+   "e": "Ovqatdan kasal bo'lish allergiya belgisi bo'lishi mumkin.",
+   "w": {
+    "b": "Itga ega bo'lish kasallik alomati emas.",
+    "c": "Sendvich ovqat, kasallik emas.",
+    "d": "Pechenye ovqat misoli, kasallik emas."
+   }
+  },
+  "4": {
+   "s": "Your doctor can test you.",
+   "k": "doctor, test, stay away",
+   "e": "Sizni kasal qilgan narsani bilish uchun shifokor test qila oladi.",
+   "w": {
+    "a": "Ko'proq yeyish yomonlashtirishi mumkin.",
+    "b": "Mushuk olish allergiyani yomonlashtirishi mumkin.",
+    "c": "Jahl chiqarish kasallikka yordam bermaydi."
+   }
+  }
+ },
+ "d85": {
+  "1": {
+   "s": "The more colors you eat, the better you will feel!",
+   "k": "more colors, better, healthy",
+   "e": "Ko'p rangli ovqat yesangiz o'zingizni yaxshi his qilasiz, ya'ni sog'lom bo'lasiz.",
+   "w": {
+    "a": "Kasal bo'lish aksi bo'ladi.",
+    "b": "Kamalak matnda tilga olinmagan.",
+    "d": "Ko'k rang ovqat rangi, his-tuyg'u emas."
+   }
+  },
+  "2": {
+   "s": "Eat your greens. Broccoli, spinach, and dark green lettuce are good for you. You can make a salad or a tasty stir-fry dish.",
+   "k": "spinach, salad, greens",
+   "e": "Ismaloq yashil sabzavot, undan salat qilish mumkin.",
+   "w": {
+    "b": "Maymunlar faqat banan haqidagi hazilda tilga olingan, salat unsuri emas.",
+    "c": "Rangli qalamlar matnda yo'q va ovqat emas.",
+    "d": "Sariq rang salat tarkibi emas; sariq ovqatlar boshqa abzasda aytilgan."
+   }
+  },
+  "3": {
+   "s": "Blueberries and grapes will keep your body well.",
+   "k": "blueberries, grapes, body well",
+   "e": "Ko'k rangli mevalar tanani sog'lom saqlaydi.",
+   "w": {
+    "a": "Mevalar to'q qiladi deyilmagan.",
+    "b": "Ular kasal qilmaydi, aksincha.",
+    "c": "Ular tanani ko'k qilmaydi, ular ko'k rangli mevalar."
+   }
+  },
+  "4": {
+   "s": "Every day, your plate can be full of color.",
+   "k": "every day, plate, full of color",
+   "e": "Har kuni tarelkangiz rangga to'la bo'lishi mumkin.",
+   "w": {
+    "b": "Maymunlar tarelkada emas, banan haqida hazil.",
+    "c": "Shirinlik haqida matnda gap yo'q.",
+    "d": "Tort haqida matnda gap yo'q."
+   }
+  }
+ },
+ "d86": {
+  "1": {
+   "s": "It is important to talk about your problems.",
+   "k": "talk about, problems, important",
+   "e": "Muammolar haqida gapirish kerak.",
+   "w": {
+    "a": "Ichingizda saqlash kasal qilishi mumkin.",
+    "c": "Kasal bo'lish natija, maqsad emas.",
+    "d": "Yomon uxlash ichda saqlash oqibati, tavsiya emas."
+   }
+  },
+  "2": {
+   "s": "Some people keep their feelings inside.",
+   "k": "keep their feelings inside, sad, mad",
+   "e": "Bu yerda inside his-tuyg'ularni o'zida saqlash, ya'ni tanasi va miyasi ichida.",
+   "w": {
+    "a": "Uy ichida degani bu yerda mos emas.",
+    "b": "Sinfxonada degani mos emas.",
+    "d": "Muzlatgichda degani mos emas."
+   }
+  },
+  "3": {
+   "s": "When you talk about a problem, people can help you to work it out.",
+   "k": "talk about, people can help, work it out",
+   "e": "Muammo haqida gapirsangiz, odamlar uni hal qilishga yordam beradi.",
+   "w": {
+    "b": "Kulish matnda yo'q, oxirida o'zingiz kula olasiz.",
+    "c": "Shifokor ukol qilishi haqida gap yo'q.",
+    "d": "Kasal bo'lish ichda saqlash oqibati."
+   }
+  },
+  "4": {
+   "s": "Bad things happen to everyone.",
+   "k": "bad things, happen, everyone",
+   "e": "Yomon narsalar hammaning boshiga tushadi.",
+   "w": {
+    "a": "Faqat ukalar emas, hammaga.",
+    "b": "Faqat shifokorlar emas, hammaga.",
+    "c": "Faqat o'qituvchilar emas, hammaga."
+   }
+  }
+ },
+ "d89": {
+  "1": {
+   "s": "She also gave them kernels so that they could plant their own corn.",
+   "k": "kernels, plant, corn",
+   "e": "Qo'shnilar kernels'ni ekib makkajo'xori o'stiradi, demak kernels urug'lardir.",
+   "w": {
+    "a": "Shamol changni tashiydi, kernels shamol emas.",
+    "c": "Fermerlar odamlar, kernels esa ekiladigan narsa.",
+    "d": "Tort haqida matnda gap yo'q."
+   }
+  },
+  "2": {
+   "s": "Corn has a powder called pollen.",
+   "k": "powder called pollen, grow well",
+   "e": "Makkajo'xorining pollen deb ataladigan changi bor, u yaxshi o'sishiga yordam beradi.",
+   "w": {
+    "a": "Kernels ekiladigan urug'lar, chang emas.",
+    "b": "Stalks (poyalar) o'simlikning qismi, chang emas.",
+    "d": "Shamol changni tashiydi, lekin o'zi chang emas."
+   }
+  },
+  "3": {
+   "s": "Pollen travels on the wind.",
+   "k": "pollen, travels, wind",
+   "e": "Chang shamol bilan uchib yuradi.",
+   "w": {
+    "b": "Qayiq haqida matnda gap yo'q.",
+    "c": "Tuproq orqali tarqalishi aytilmagan.",
+    "d": "Belkurak haqida matnda gap yo'q."
+   }
+  },
+  "4": {
+   "s": "If my neighbors grow good corn, their pollen will travel on the wind to my corn. It will make my corn better.",
+   "k": "neighbors grow good corn, pollen, make my corn better",
+   "e": "Fran urug' beradi, chunki qo'shnilarning yaxshi makkajo'xorisi uning makkajo'xorisini ham yaxshilaydi.",
+   "w": {
+    "a": "Fran mehribon va saxovatli, yomon emas.",
+    "b": "Fran aqlli reja qilgan, ahmoqlik emas.",
+    "c": "Urug'lar yomon deyilmagan, aksincha yaxshi."
+   }
+  }
+ },
+ "d90": {
+  "1": {
+   "s": "“She is such a kind woman!” they cried.",
+   "k": "kind woman, town, cried",
+   "e": "Odamlar uni \"kind\" (mehribon) deb atashadi, ya'ni mehribon bo'lgani uchun sevishadi.",
+   "w": {
+    "a": "U yaxshi baliqchi, lekin sevgi sababi sifatida mehribonlik aytilgan.",
+    "b": "Qayig'ining bo'lishi sevgi sababi emas.",
+    "d": "U yordamga muhtoj bo'lgani uchun sevilmagan, ular keyin unga yordam beradi."
+   }
+  },
+  "2": {
+   "s": "The waves grew rough.",
+   "k": "waves, rough, storm",
+   "e": "To'lqinlar \"rough\" bo'ldi, ya'ni notekis va bo'ronli (choppy).",
+   "w": {
+    "a": "Mean (yomon, badjahl) to'lqin haqida mos kelmaydi.",
+    "c": "Sandpaper (zumpara) bu gapda mantiqsiz.",
+    "d": "Bully (zo'ravon) to'lqinga mos emas."
+   }
+  },
+  "3": {
+   "s": "He would help this woman who was so good to her friends.",
+   "k": "ocean spirit, help, good to her friends",
+   "e": "Ruh unga yordam berdi, chunki u do'stlariga yaxshilik qilgan.",
+   "w": {
+    "a": "Ruhning baliq yoqtirishi haqida gap yo'q.",
+    "b": "Qayig'i bo'lishi yordam sababi emas.",
+    "c": "Sho'rva keyin odamlar tomonidan beriladi, ruhning sababi emas."
+   }
+  },
+  "4": {
+   "s": "Then, they wrapped her in their own coats and fed her bowls of soup.",
+   "k": "wrapped her, coats, bowls of soup",
+   "e": "Odamlar unga o'z paltolarini o'radi va sho'rva berdi.",
+   "w": {
+    "a": "Yangi qayiq haqida matnda gap yo'q.",
+    "b": "Palto berilmaydi, ular uni o'rab qo'yadi; savolning javobi sho'rva.",
+    "d": "Baliqni Laura odamlarga olib kelardi, unga baliq berilmaydi."
+   }
+  }
+ },
+ "d91": {
+  "1": {
+   "s": "Her mother and father built a little log house from trees that had fallen down.",
+   "k": "built, log house, fallen down",
+   "e": "Ota-onasi uyni yiqilgan daraxtlardan qurgan.",
+   "w": {
+    "a": "Quyonlar bilan u o'ynaydi, uy ulardan qurilmaydi.",
+    "b": "Eman daraxtidan pari chiqadi, uy uning yog'ochidan qurilmagan.",
+    "d": "Parilar haqida gap faqat keyinroq, uy ulardan emas."
+   }
+  },
+  "2": {
+   "s": "“I wish I had a friend,” she said.",
+   "k": "lonely, wish I had a friend",
+   "e": "Julie do'sti yo'qligi uchun yolg'iz edi.",
+   "w": {
+    "a": "U quyonlar bilan o'ynardi, ularni sog'inmaydi.",
+    "c": "Daraxtlar gapirishi keyinroq, uni yolg'izlikdan qutqaradi.",
+    "d": "Yog'och uyda yashashi yolg'izlik sababi sifatida aytilmagan."
+   }
+  },
+  "3": {
+   "s": "Because you are so kind, the trees will talk to you.",
+   "k": "fairy, trees will talk to you",
+   "e": "Pari daraxtlar Julie bilan gaplashishini va u ularni eshitishini aytadi.",
+   "w": {
+    "b": "Daraxtlar yig'lashi haqida matnda gap yo'q.",
+    "c": "Faqat daraxtlar gapiradi, kiyiklar emas.",
+    "d": "Uchish haqida matnda gap yo'q."
+   }
+  },
+  "4": {
+   "s": "She learned their names. She learned how to care for them.",
+   "k": "learned their names, care for them",
+   "e": "Julie daraxtlarning ismlarini va ularga g'amxo'rlik qilishni o'rganadi.",
+   "w": {
+    "a": "Daraxtlar uni urmaydi, ular do'st bo'ladi.",
+    "b": "Daraxtlar uni yoqtirmaydi deyilmagan, aksincha ular do'st bo'ladi.",
+    "c": "Yolg'iz bo'lgan Julie, daraxtlar emas."
+   }
+  }
+ },
+ "d92": {
+  "1": {
+   "s": "He shared his food with the animals and birds around him.",
+   "k": "shared his food, animals and birds",
+   "e": "Chol ovqatini hayvonlar va qushlar bilan baham ko'rardi.",
+   "w": {
+    "a": "Cholning puli yo'q edi.",
+    "c": "Uyi haqida matnda gap yo'q.",
+    "d": "Yotog'ini ulashishi haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "I will starve.",
+   "k": "afraid, starve, winter",
+   "e": "U ochlikdan o'lishdan qo'rqadi, \"starve\" shu degani.",
+   "w": {
+    "a": "U yig'laydi, lekin qo'rqqani yig'lash emas, ochlik.",
+    "b": "Baham ko'rish uning qo'rquvi emas, odati.",
+    "d": "U kulmaydi, qayg'uradi."
+   }
+  },
+  "3": {
+   "s": "The squirrels brought nuts from hiding places in the trees.",
+   "k": "squirrels, nuts, hiding places",
+   "e": "Olmaxonlar yong'oqlarni daraxtlardagi yashirin joylardan olib keladi.",
+   "w": {
+    "b": "Quritilgan rezavorlarni qushlar yerdan olib keladi.",
+    "c": "Qo'ziqorinlar yo'qolgani aytilgan, olmaxonlar yashirmaydi.",
+    "d": "Qoqi o'tlari ham yo'qolgan."
+   }
+  },
+  "4": {
+   "s": "He shared his food with the animals and birds around him.",
+   "k": "shared his food, friend, needs your help",
+   "e": "Chol ularga ovqat ulashgani uchun ular unga yordam beradi.",
+   "w": {
+    "a": "Chol mehribon, badjahl emas.",
+    "c": "Pari ularga yordam so'radi, lekin asl sabab cholning yaxshiligi.",
+    "d": "Ular cholni yoqtiradi, yoqtirmaydi deyish xato."
+   }
+  }
+ },
+ "d93": {
+  "1": {
+   "s": "He looked in the garden for a lady that was good and kind.",
+   "k": "wanted a wife, good and kind",
+   "e": "Shahzoda yaxshi va mehribon xotin qidirgan.",
+   "w": {
+    "a": "Go'zallik haqida matnda gap yo'q.",
+    "b": "U yomon xotin istamagan, aksincha.",
+    "d": "Boylik haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "Birds brought them nuts and berries.",
+   "k": "birds, brought, berries",
+   "e": "Qushlar ularga yong'oq va rezavor olib keldi.",
+   "w": {
+    "a": "Uzukni qushlar emas, o'rgimchaklar yasaydi.",
+    "b": "O'rgimchak to'ri uzuk materiali, qushlar keltirmagan.",
+    "c": "Arfani Daisy chalardi, qushlar keltirmaydi."
+   }
+  },
+  "3": {
+   "s": "“Stop!” she cried. “We don’t have a ring.”",
+   "k": "Stop, don’t have a ring",
+   "e": "Daisy uzuk yo'qligini eslab \"Stop!\" dedi.",
+   "w": {
+    "b": "Gap arfa haqida emas, uzuk haqida.",
+    "c": "Barglar dumalashi uni bezovta qilmagan.",
+    "d": "U haqiqiy olmos so'ramagan, faqat uzuk."
+   }
+  },
+  "4": {
+   "s": "The spiders whispered to each other. They spun a ring of fine, strong silk.",
+   "k": "spiders, spun a ring, silk",
+   "e": "O'rgimchaklar ipakdan uzuk yasaydi.",
+   "w": {
+    "b": "Chumolilar uzukni yetkazib beradi, yasamaydi.",
+    "c": "Qushlar yong'oq va rezavor olib keladi.",
+    "d": "Shahzoda uzukni faqat taqadi."
+   }
+  }
+ },
+ "d94": {
+  "1": {
+   "s": "“People will think we’re weak if the princess can lift more than we can,” they said.",
+   "k": "think we’re weak, can lift more than we can",
+   "e": "Bolalar malika ulardan kuchliroq bo'lgani uchun xafa.",
+   "w": {
+    "a": "Ot ko'tarishi uning kuchini ko'rsatadi, lekin asl sabab ularning zaif ko'rinishi.",
+    "b": "Malika kulmagan, bolalar kulgan.",
+    "c": "Muammo qiz bo'lgani emas, kuchliroq bo'lgani."
+   }
+  },
+  "2": {
+   "s": "One day, she walked on the road with her horse and saw an awful sight.",
+   "k": "awful sight, two boys, fallen tree",
+   "e": "Bu yerda sight \"manzara, ko'rinish\" degani.",
+   "w": {
+    "a": "Eye (ko'z) a'zo, manzara emas.",
+    "c": "Glasses (ko'zoynak) mos emas.",
+    "d": "See (ko'rmoq) fe'l, sight esa ot."
+   }
+  },
+  "3": {
+   "s": "The boys had tied a rope around the tree and weighted it down with a big rock.",
+   "k": "tied a rope, weighted it down, big rock",
+   "e": "Bolalar daraxtni arqon va tosh bilan bosib qo'ygan edi.",
+   "w": {
+    "b": "U zaif emas, kuchli.",
+    "c": "U qo'rqmagan, daraxtni ko'tarmoqchi bo'ldi.",
+    "d": "Jim turishi sabab emas, oqibat."
+   }
+  },
+  "4": {
+   "s": "She knew that she was strong.",
+   "k": "she knew, strong, mattered",
+   "e": "Malika o'z kuchini biladi va isbotlashga muhtoj emas.",
+   "w": {
+    "a": "Hiylani malika emas, bolalar qilgan.",
+    "b": "U maqtanmaydi, hech narsa demaydi.",
+    "d": "U bolalarga yomon munosabatda emas, jim qoladi."
+   }
+  }
+ },
+ "d95": {
+  "1": {
+   "s": "On his trips, he forgot to pack food. So he got very hungry.",
+   "k": "forgot to pack food, hungry",
+   "e": "U safarlarda ovqat olishni unutgani uchun och qoladi.",
+   "w": {
+    "a": "Safarga chiqishning o'zi sabab emas, ovqat unutilishi sabab.",
+    "c": "Pishloqni yaxshi ko'rishi haqida gap yo'q.",
+    "d": "Yerni boshqarishi ochlik sababi emas."
+   }
+  },
+  "2": {
+   "s": "King Cheese reached for his sword. It turned into cheese.",
+   "k": "sword, turned into cheese",
+   "e": "Qilich pishloqqa aylanadi.",
+   "w": {
+    "a": "Pari paydo bo'ladi, qilich pariga aylanmaydi.",
+    "b": "Sichqon qilichga emas, eshikka bog'liq.",
+    "d": "Qilich shohni kesmaydi."
+   }
+  },
+  "3": {
+   "s": "“Help! Help!” cried the king. But everything he touched turned to cheese.",
+   "k": "cried the king, everything, turned to cheese",
+   "e": "Shoh yordam so'raydi, chunki tegsa hamma narsa pishloqqa aylanadi.",
+   "w": {
+    "b": "Ochligi alohida muammo, yordam so'rashi boshqa sabab bilan.",
+    "c": "Pari ko'rinishi uni qo'rqitmagan, u undan tilak qilgan.",
+    "d": "Safarga ovqat olishi yaxshi narsa, yordam so'rash sababi emas."
+   }
+  },
+  "4": {
+   "s": "“I’m sorry! I will always pack food before a trip!” he said.",
+   "k": "always pack food before a trip",
+   "e": "Xabar: oldindan tayyorlan, safardan oldin ovqat ol.",
+   "w": {
+    "b": "Pishloq yeyish haqida xabar yo'q.",
+    "c": "Parilardan ehtiyot bo'lish matnda aytilmagan.",
+    "d": "Yordam so'rash asosiy xabar emas."
+   }
+  }
+ },
+ "d96": {
+  "1": {
+   "s": "Paul Bunyan had arms the size of tree trunks. His chest was as big as a house.",
+   "k": "arms the size of tree trunks, chest as big as a house",
+   "e": "Paulning qo'llari va ko'kragi juda katta, u katta va kuchli.",
+   "w": {
+    "a": "U kichkina emas, juda katta.",
+    "b": "U juda ko'p yeydi, ya'ni juda och bo'ladi.",
+    "c": "U zaif emas, butun shaharni ko'tara oladi."
+   }
+  },
+  "2": {
+   "s": "He picked up the whole town and moved it to the top of a mountain.",
+   "k": "picked up, whole town, moved it",
+   "e": "Paul shaharni ko'tarib tog' cho'qqisiga ko'chiradi.",
+   "w": {
+    "a": "U shaharni daryoga tashlamaydi, qutqaradi.",
+    "b": "Kechki ovqatni shaharliklar pishiradi, Paul emas.",
+    "d": "U shaharni daryo bo'ylab tashlamaydi."
+   }
+  },
+  "3": {
+   "s": "They wanted to cook Paul dinner to thank him.",
+   "k": "cook Paul dinner, thank him",
+   "e": "Ular unga minnatdorchilik bildirmoqchi.",
+   "w": {
+    "b": "Ular uni jazolamoqchi emas, minnatdor.",
+    "c": "Ular uni och qoldirmoqchi emas, to'ydirmoqchi.",
+    "d": "Ular qo'rqmagan, xursand edi."
+   }
+  },
+  "4": {
+   "s": "When Paul walked up, the tables were so heavy with food that they broke.",
+   "k": "tables, so heavy with food, broke",
+   "e": "Stollar ovqatdan juda og'ir bo'lib, sinadi.",
+   "w": {
+    "b": "O'tloqda turgani sabab emas.",
+    "c": "Toshqin avvalroq bo'lgan, stollarga aloqasi yo'q.",
+    "d": "Paul stolga o'tirmaydi, yerga o'tiradi."
+   }
+  }
+ },
+ "d97": {
+  "1": {
+   "s": "He always threw them on the floor.",
+   "k": "did not like to eat his peas, threw them, floor",
+   "e": "Piter no'xatni doim polga tashlaydi.",
+   "w": {
+    "a": "U no'xatni kartoshka bilan yemaydi, tupurib tashlaydi.",
+    "b": "Milkshake ichadi, lekin odatda no'xatni tashlaydi.",
+    "c": "No'xatni sho'rvaga yashirgan Qirolicha, Piter emas."
+   }
+  },
+  "2": {
+   "s": "“Eat your peas, son,” the King said. “I am tired of stepping on them.”",
+   "k": "King, tired of stepping on them",
+   "e": "Shoh polda no'xatni bosishdan charchagan, shuning uchun yeyishni so'raydi.",
+   "w": {
+    "b": "\"Kuchli o'sish\" matnda aytilmagan; Qirolicha sog'lom bo'lish haqida gapiradi.",
+    "c": "Matn aksini aytadi: no'xat sog'lom bo'lishga yordam beradi.",
+    "d": "Yaxshi fikrni Qirolicha o'ylab topadi, Shohning sababi emas."
+   }
+  },
+  "3": {
+   "s": "She put peas in a blender.",
+   "k": "green, put peas in a blender",
+   "e": "Qirolicha blenderga no'xat soldi, shuning uchun kokteyl yashil.",
+   "w": {
+    "a": "Kartoshka yashil emas.",
+    "b": "Buni Shoh emas, Qirolicha qilgan.",
+    "d": "O'simlik idishda no'xat yashirilgan, kokteylda emas."
+   }
+  },
+  "4": {
+   "s": "He tasted it. “That is good!” He drank the whole thing.",
+   "k": "tasted, That is good, drank",
+   "e": "Piter kokteylni tatib ko'rib, yoqtiradi.",
+   "w": {
+    "a": "U yomon ko'rmaydi, hammasini ichadi.",
+    "b": "O'simlikka no'xatni yashirgan edi, kokteylni emas.",
+    "d": "U kokteylni polga tashlamaydi, ichib bitiradi."
+   }
+  }
+ },
+ "d98": {
+  "1": {
+   "s": "He loved to play with fire, and he was not safe.",
+   "k": "play with fire, not safe",
+   "e": "Odamlar Vulkandan olov bilan o'ynagani uchun qo'rqardi.",
+   "w": {
+    "a": "Kal bo'lishi keyin sodir bo'ladi, qo'rquv oldin edi.",
+    "c": "Qoshlarining kuyishi keyin bo'ladi.",
+    "d": "Ko'lda o'ynashi oxirida, shunda hamma qo'rqmay qo'yadi."
+   }
+  },
+  "2": {
+   "s": "He leaned in too close to the candle. His hair caught on fire.",
+   "k": "candle, hair caught on fire",
+   "e": "Vulkanning sochi sham olovidan yonadi.",
+   "w": {
+    "a": "Uyni u yoqmaydi, akalari faqat qo'rqardi.",
+    "b": "Akalarini yoqmaydi.",
+    "c": "Suvni akalari sepadi, opalari emas."
+   }
+  },
+  "3": {
+   "s": "Even his eyebrows burned.",
+   "k": "eyebrows, burned",
+   "e": "Qoshlari yonib ketdi.",
+   "w": {
+    "a": "Qoshlari ho'l bo'lmagan, yongan.",
+    "c": "Sham mumi barmog'iga tekkan, qoshiga emas.",
+    "d": "Qoshlari suzib ketmaydi, yonadi."
+   }
+  },
+  "4": {
+   "s": "From then on, he only played in the lake where there was no fire.",
+   "k": "only played in the lake, no fire",
+   "e": "Ko'lda olov yo'q, shuning uchun u xavfsiz o'ynaydi.",
+   "w": {
+    "a": "U endi olovni yoqtirmaydi, uni tashlagan.",
+    "b": "Kal bo'lishi ko'lda o'ynash sababi emas.",
+    "d": "Opalari ko'lda bo'lishi haqida gap yo'q."
+   }
+  }
+ },
+ "d99": {
+  "1": {
+   "s": "Davy Crockett had a very cold head.",
+   "k": "cold head, hat, warm",
+   "e": "Davining boshi juda sovqotadi.",
+   "w": {
+    "a": "Boshi issiq emas, sovuq.",
+    "b": "Davining qanoti yo'q, qanot qushda bor.",
+    "c": "Uxlagan Raccoon, Davi emas."
+   }
+  },
+  "2": {
+   "s": "Your claws are too sharp.",
+   "k": "claws, sharp, Cat",
+   "e": "Davi mushukka \"tirnoqlaring o'tkir\" deydi.",
+   "w": {
+    "a": "Qushning patlari bor, tirnoqlari haqida gap yo'q.",
+    "c": "Davi odam, hayvon emas.",
+    "d": "Raccoon yumshoq va issiq deyiladi."
+   }
+  },
+  "3": {
+   "s": "“Who is that?” he asked the animals. “That’s Raccoon,” they said.",
+   "k": "round bundle of fur, Raccoon",
+   "e": "Yumaloq mo'yna bo'lagi bu Raccoon, ya'ni yenot.",
+   "w": {
+    "a": "Mushuk tirnoqli, \"bundle of fur\" deyilmaydi.",
+    "c": "Davi odam, uni yumaloq mo'ynali deb atamaydi.",
+    "d": "Qush patli, mo'ynali emas."
+   }
+  },
+  "4": {
+   "s": "“Soft and warm,” Davy said. “I have found the perfect hat.”",
+   "k": "soft and warm, perfect hat",
+   "e": "Raccoon yumshoq va issiq, shuning uchun mukammal shapka.",
+   "w": {
+    "b": "O'tkir tirnoqlar Mushukda, shapkani yomonlashtiradi.",
+    "c": "Pat Qushda, Raccoonda emas.",
+    "d": "Raccoon uxlab yotgan, uyg'oq bo'lishi sabab emas."
+   }
+  }
+ },
+ "d100": {
+  "1": {
+   "s": "It always rode on her shoulder and called “Whoo, whoo!” in her ear.",
+   "k": "rode on her shoulder",
+   "e": "Boyo'g'li doim Afinaning yelkasida yuradi.",
+   "w": {
+    "a": "Mashina haqida matnda gap yo'q.",
+    "b": "Zevs bilan emas, Afinaning yelkasida.",
+    "d": "Daraxtda faqat bir kun topiladi, odatda yelkasida."
+   }
+  },
+  "2": {
+   "s": "“Sorry. Go ask my wife, Hera.”",
+   "k": "Zeus, my wife, Hera",
+   "e": "Zevs o'z xotinini Hera deb atadi.",
+   "w": {
+    "b": "Mrs. Zeus ism emas, savolga Hera javob.",
+    "c": "Boyo'g'li Afinaniki, Zevsning xotini emas.",
+    "d": "Afina Zevsga savol bergan, xotini emas."
+   }
+  },
+  "3": {
+   "s": "There in a tree sat her owl. Next to him sat another owl.",
+   "k": "another owl, Next to him",
+   "e": "Afinaning boyo'g'li yonida boshqa boyo'g'li bor.",
+   "w": {
+    "a": "Hera bog'da, boyo'g'li bilan emas.",
+    "b": "Zevs saroyda qolgan.",
+    "d": "Boyo'g'li yolg'iz emas."
+   }
+  },
+  "4": {
+   "s": "“It’s a good thing I have two shoulders,” she said.",
+   "k": "two shoulders, another owl",
+   "e": "Ikkita boyo'g'li bor, ikkita yelka ularni ko'tara oladi.",
+   "w": {
+    "b": "Saroyga borish yelkaga bog'liq emas.",
+    "c": "Afina adashmagan, ular topilgan.",
+    "d": "U daraxtda emas, o'rmonda boyo'g'lini topdi."
+   }
+  }
+ },
+ "d101": {
+  "1": {
+   "s": "They wanted to make a new home near the sea.",
+   "k": "wanted to make a new home",
+   "e": "Ular dengiz yonida yangi uy qurmoqchi.",
+   "w": {
+    "a": "Ular Bigfootni qidirmagan, tasodifan uchratadi.",
+    "b": "Mollining oyog'i katta emas, kichik.",
+    "c": "Sayr qilishni yoqtirishi haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "“My feet are small,” she said.",
+   "k": "My feet are small",
+   "e": "Molli o'z oyoqlari kichik ekanini aytadi.",
+   "w": {
+    "a": "Brentning oyoqlari haqida matnda gap yo'q.",
+    "c": "Bigfootning oyog'i katta.",
+    "d": "Hamma emas, faqat Molli kichik deydi."
+   }
+  },
+  "3": {
+   "s": "They saw large footprints that led to the forest.",
+   "k": "large footprints, forest",
+   "e": "Ular o'rmonga olib boruvchi katta izlarni ko'radi.",
+   "w": {
+    "a": "Izlar kichik emas, katta.",
+    "b": "Rezavorlar haqida matnda gap yo'q.",
+    "d": "Arvohlar haqida gap yo'q."
+   }
+  },
+  "4": {
+   "s": "Their voices scared Bigfoot so much that they never saw him again.",
+   "k": "voices scared Bigfoot",
+   "e": "Ularning ovozi Bigfootni qo'rqitgani uchun u yo'q bo'ladi.",
+   "w": {
+    "b": "Dengizni yoqtirmasligi haqida matnda gap yo'q.",
+    "c": "Katta oyog'i yo'qolish sababi emas.",
+    "d": "U yomon emas, qo'rqib ketadi."
+   }
+  }
+ },
+ "d102": {
+  "1": {
+   "s": "Annie Oakley was excellent at rope tricks.",
+   "k": "excellent at rope tricks",
+   "e": "Anni arqon hiylalarida juda usta edi.",
+   "w": {
+    "a": "Daraxtga chiqishi haqida gap yo'q, mushuk chiqadi.",
+    "b": "Mushuk quvish uning mahorati emas.",
+    "d": "Mushuk hiylalari emas, arqon hiylalari."
+   }
+  },
+  "2": {
+   "s": "So Wild Bill found Annie a cat. It was a big brown cat, and it was wild.",
+   "k": "big brown cat",
+   "e": "Bill unga katta jigarrang mushuk topib beradi.",
+   "w": {
+    "b": "Daraxtni topmaydi, mushuk daraxtga chiqadi.",
+    "c": "Arqon Anining o'zida bor.",
+    "d": "Dollar garov uchun, topilgan narsa emas."
+   }
+  },
+  "3": {
+   "s": "She threw it again. The cat ran off and chased a butterfly.",
+   "k": "threw, chased a butterfly",
+   "e": "Anni arqonni tashlaganda mushuk kapalakni quvib ketadi.",
+   "w": {
+    "a": "Daraxtga chiqish avvalroq bo'lgan, arqon tashlanganda emas.",
+    "c": "Mushuk Billni tirnamaydi.",
+    "d": "Mushuk Anning oldiga keyinroq o'zi keladi."
+   }
+  },
+  "4": {
+   "s": "I’ll use your dollar to buy cat food!",
+   "k": "dollar, buy cat food",
+   "e": "Anni dollarga mushuk ovqati sotib oladi.",
+   "w": {
+    "a": "Yangi mushuk sotib olmaydi, mushuk allaqachon uniki.",
+    "b": "Yangi arqon haqida gap yo'q.",
+    "c": "Bill uchun ovqat emas, mushuk uchun."
+   }
+  }
+ },
+ "d103": {
+  "1": {
+   "s": "But when he leaned down to tie his shoes, the rabbits ate the cabbage.",
+   "k": "cabbage, rabbits ate",
+   "e": "Quyonlar karamni yeb qo'yadi.",
+   "w": {
+    "a": "Opasi karamni emas, kartoshkani pishiradi.",
+    "b": "Basketbol to'pini qiz otadi, karamni emas.",
+    "c": "Ko'zni kartoshka ochadi, karam emas."
+   }
+  },
+  "2": {
+   "s": "But a tall girl took the basketball and tossed it through a hoop.",
+   "k": "tall girl, basketball, hoop",
+   "e": "Basketbol to'pini baland bo'yli qiz halqaga otadi.",
+   "w": {
+    "a": "Otliq to'pni tashlamaydi, unga bosh sifatida qo'yadi.",
+    "c": "Opasi kartoshka qo'yadi, to'p otmaydi.",
+    "d": "Matnda baland bo'yli bola emas, qiz."
+   }
+  },
+  "3": {
+   "s": "Then he spotted something under the bed. “My head!” he cried.",
+   "k": "spotted, under the bed, My head",
+   "e": "Boshi karavot ostida topiladi.",
+   "w": {
+    "b": "Pechda kartoshka pishiriladi, bosh emas.",
+    "c": "Dalada bosh haqida gap yo'q.",
+    "d": "Basketbol maydonida to'p bor, bosh emas."
+   }
+  },
+  "4": {
+   "s": "He put his head back on his neck, and his sister cooked the potato for his dinner.",
+   "k": "cooked the potato, dinner",
+   "e": "Opasi kartoshkani kechki ovqatga pishiradi.",
+   "w": {
+    "a": "Ot haqida matnda gap yo'q.",
+    "c": "Karamni quyonlar yegan.",
+    "d": "Basketbol to'pi ovqat emas."
+   }
+  }
+ },
+ "d104": {
+  "1": {
+   "s": "He had long, bony fingers, and he had a big nose and big ears. “You’re ugly!” the other kids cried.",
+   "k": "big nose, big ears, ugly",
+   "e": "Bolalar uning katta burni va quloqlari uchun masxara qiladi.",
+   "w": {
+    "a": "Prezident bo'lishi keyin sodir bo'ladi.",
+    "c": "Ko'p o'qishi uni masxara sababi emas.",
+    "d": "Uylanishi keyin bo'ladi."
+   }
+  },
+  "2": {
+   "s": "As he grew older, Abe read book after book. He learned about the world.",
+   "k": "read book after book, learned",
+   "e": "Abe katta bo'lgan sari kitob o'qib, dunyoni o'rganib, aqlli bo'ldi.",
+   "w": {
+    "a": "U xunuk bo'lib qolmagan.",
+    "b": "Xafa bo'lishi bolaligida edi, katta bo'lganda emas.",
+    "d": "U ahmoq emas, aksincha aqlli."
+   }
+  },
+  "3": {
+   "s": "People liked his big nose and ears. Artists wanted to sculpt his face out of clay.",
+   "k": "Artists wanted to sculpt, loved",
+   "e": "Rassomlar uni yaxshi ko'rgani uchun haykal yasamoqchi bo'lgan.",
+   "w": {
+    "b": "Xunuk bo'lgani uchun emas, odamlar uning burniga yoqtirgan.",
+    "c": "U yomon emas, mehribon edi.",
+    "d": "Kitob o'qishi rassomlarning sababi emas."
+   }
+  },
+  "4": {
+   "s": "He was a good and kind man.",
+   "k": "good and kind man, loved",
+   "e": "Hikoya mehribon va yaxshi odamni hamma sevishini ko'rsatadi.",
+   "w": {
+    "a": "Odamlar katta burunni yoqtirishi asosiy xabar emas, mehribonlik bosh gap.",
+    "b": "Xunuk odamlar taslim bo'lishi kerakligi matnda aytilmagan.",
+    "c": "San'at haqida xabar yo'q, asosiy gap mehribonlik."
+   }
+  }
+ }
+}

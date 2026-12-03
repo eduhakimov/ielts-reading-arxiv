@@ -556,8 +556,8 @@ function reasons(t, q, i, given) {
   if (!g) return { why: 'Javob yozilmagan.', trap: null, look: "IELTS'da noto'g'ri javob uchun ball ayirilmaydi: hech qachon bo'sh qoldirmang." };
   if (type === 'mcq') {
     const qt = norm(q.qt), right = norm(q.a), trapS = t.px && q.o[g] ? evidence(t.px, q.o[g]) : '';
-    return { why: "To'g'ri variant: " + right.toUpperCase() + ') ' + (q.o[right] || ''),
-      trap: trapS && trapS !== q.s ? 'Siz tanlagan variantdagi so\'zlar matnning boshqa joyida uchraydi: "' + trapS + '" Lekin savol buni so\'ramayapti.' : "Siz tanlagan variant matnda tasdiqlanmaydi.",
+    return { why: "To'g'ri variant: " + right.toUpperCase() + ') ' + String(q.o[right] || '').replace(/\.$/, '') + (q.e ? '. ' + q.e : ''),
+      trap: q.w && q.w[g] ? q.w[g] : trapS && trapS !== q.s ? 'Siz tanlagan variantdagi so\'zlar matnning boshqa joyida uchraydi: "' + trapS + '" Lekin savol buni so\'ramayapti.' : "Siz tanlagan variant matnda tasdiqlanmaydi.",
       look: mcqLook(qt) };
   }
   const other = t.q.findIndex((x, j) => j !== i && x.a && correct(g, x.a));
@@ -596,7 +596,7 @@ function proof(t, q, i, given, help, block) {
   const right = type === 'mcq' ? a.toUpperCase() + ') ' + (q.o[a] || '') : q.a || '';
   const judge = { 'true': "Matn bu da'voni tasdiqlaydi: ma'no bir xil, so'zlar boshqacha bo'lishi mumkin.", 'false': "Matn bu da'voga zid fikr aytadi. Aynan shu ziddiyatni ko'rdingiz.", 'not given': "Matnda bu da'voni tasdiqlaydigan ham, rad etadigan ham gap yo'q. Taxminga berilmadingiz." };
   const isJ = type === 'tfng' || type === 'ynng', jk = a === 'yes' ? 'true' : a === 'no' ? 'false' : a;
-  const why = isJ ? judge[jk] || "Javob topshiriqdagi shaklga va matnga mos." : type === 'mcq' ? "To'rt variantdan faqat shu biri savol so'ragan narsaga matndan javob beradi."
+  const why = isJ ? judge[jk] || "Javob topshiriqdagi shaklga va matnga mos." : type === 'mcq' ? q.e || "To'rt variantdan faqat shu biri savol so'ragan narsaga matndan javob beradi."
     : type === 'head' ? "Tanlangan sarlavha bitta tafsilotni emas, butun abzasning asosiy g'oyasini qamraydi." : type === 'letter' ? "Tanlangan variant matndagi dalilga ma'no jihatidan mos keladi."
       : "So'z bo'sh joyga ham ma'no, ham grammatika bo'yicha mos va matndagi shaklda yozilgan.";
   block("Nega to'g'ri", el('div', null, el('p', null, 'Sizning javob: ' + (type === 'mcq' ? right : given || right)), el('p', null, why)), 'good');
@@ -617,8 +617,9 @@ function proof(t, q, i, given, help, block) {
   if (seen.length) block("Matnda nimaga e'tibor berildi", el('div', null, seen), 'good');
   if (type === 'mcq' && t.px) {
     const body = new Set(toks(t.px));
-    block('Qolgan variantlar nega emas (avtomatik solishtirish)', el('div', null, Object.keys(q.o).sort().filter(k => k !== a).map(k => {
+    block(q.w ? 'Qolgan variantlar nega emas' : 'Qolgan variantlar nega emas (avtomatik solishtirish)', el('div', null, Object.keys(q.o).sort().filter(k => k !== a).map(k => {
       const w = weigh(q.o[k]), hit = w.length ? w.filter(x => body.has(x)).length / w.length : 0;
+      if (q.w && q.w[k]) return el('p', null, el('b', null, k.toUpperCase() + ') '), q.o[k] + ' — ' + q.w[k]);
       return el('p', null, el('b', null, k.toUpperCase() + ') '), q.o[k] + (hit >= .6 ? " \u2014 so'zlari matnda uchraydi, lekin savolga javob bo'lmaydi (chalg'ituvchi)." : " \u2014 matnda tasdiqlanmaydi."));
     })));
   }
@@ -638,10 +639,10 @@ function analysis(t, q, i, given, wrong, help) {
     const ww = wrongWords(q, given);
     if (ww.length) block("Shu savoldagi so'zlar tarjimasi", el('div', null, ww.map(x => wordRow(x.w, FULL, false, x.role))));
   } else proof(t, q, i, given || '', help, block);
-  if (q.s) block(q.o ? "Matndan avtomatik topilgan eng yaqin gap (yashil: to'g'ri variant)" : "Dalil gap (sariq: kalit so'z, yashil: javob, qizil: sizni chalg'itgan so'z)", rich(q.s, help, [[ansList(q), 'a'], [wrong && given && !isJudge(q.a) ? [norm(given)] : [], 'x'], [keyList(q), '']]));
+  if (q.s) block(q.o && q.k ? "Dalil gap (yashil: to'g'ri variant, sariq: kalit so'z)" : q.o ? "Matndan avtomatik topilgan eng yaqin gap (yashil: to'g'ri variant)" : "Dalil gap (sariq: kalit so'z, yashil: javob, qizil: sizni chalg'itgan so'z)", rich(q.s, help, [[ansList(q), 'a'], [wrong && given && !isJudge(q.a) ? [norm(given)] : [], 'x'], [keyList(q), '']]));
   if (q.k) block("Savoldan matnga olib boradigan kalit so'zlar", rich(q.k, help));
   if (q.kl) block('Matndagi joyi', rich(q.kl, help));
-  if (q.e) block('Izoh', rich(q.e, help));
+  if (q.e && !(q.o && q.w)) block('Izoh', rich(q.e, help));
   return box;
 }
 const SKIP = new Set('the and for with from that this was were are has have had not but its their they them which who what when where into than then also'.split(' '));

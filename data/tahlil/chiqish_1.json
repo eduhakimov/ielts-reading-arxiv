@@ -1,0 +1,1304 @@
+{
+ "d9": {
+  "1": {
+   "s": "Then, they swoop down and grab their prey.",
+   "k": "swoop down, grab their prey, sharp eyes",
+   "e": "Boyo'g'li o'ljasini ko'rib, uni ushlash uchun havodan pastga tushadi. Demak swoop - uchib tushmoq.",
+   "w": {
+    "a": "Boyo'g'li yugurmaydi, u uchadi.",
+    "c": "Sakrash (skip) haqida matnda gap yo'q.",
+    "d": "Skate - muz ustida sirpanish, boyo'g'liga mos emas."
+   }
+  },
+  "2": {
+   "s": "Great-horned owls have sharp eyes and ears.",
+   "k": "sharp eyes and ears, see and hear",
+   "e": "Matnda boyo'g'lining ko'zi va qulog'i o'tkir deyilgan. Shuning uchun 'yaxshi ko'rmaydi' degan gap noto'g'ri.",
+   "w": {
+    "b": "Matnda ular ovoz chiqarmay uchishi aytilgan, bu to'g'ri gap.",
+    "c": "Ular ilon yeydi, bu matnda bor.",
+    "d": "Ularning jigarrang va qora patlari bor, bu ham to'g'ri."
+   }
+  },
+  "3": {
+   "s": "Their brown and black feathers make them hard to see in the daytime.",
+   "k": "brown and black, feathers",
+   "e": "Matnda patlari jigarrang va qora ekani aytilgan.",
+   "w": {
+    "a": "Oq rang haqida matnda gap yo'q.",
+    "b": "Ko'k va qizil ranglar tilga olinmagan.",
+    "c": "Jigarrang to'g'ri, lekin ikkinchi rang to'q sariq emas, qora."
+   }
+  },
+  "4": {
+   "s": "Great-horned owls eat mice, frogs, snakes, and small birds.",
+   "k": "eat, mice, frogs, snakes, small birds",
+   "e": "Ro'yxatda sichqon, baqa, ilon va kichik qushlar bor, ayiq yo'q. Demak ayiqni yemaydi.",
+   "w": {
+    "a": "Baqani yeydi, matnda bor.",
+    "b": "Ilonni yeydi, matnda bor.",
+    "c": "Kichik qushlarni yeydi, matnda bor."
+   }
+  }
+ },
+ "d10": {
+  "1": {
+   "s": "Cats learn about the weather from their whiskers.",
+   "k": "learn about the weather, whiskers",
+   "e": "Matnda aniq aytilgan: mushuk ob-havoni mo'ylovi orqali biladi.",
+   "w": {
+    "a": "Dum haqida bunday gap yo'q.",
+    "b": "Mo'yna matnda boshqa narsa uchun tilga olingan: toza va yumshoq bo'lishi.",
+    "d": "Tishlar ob-havoga aloqador emas."
+   }
+  },
+  "2": {
+   "s": "You can toss a catnip mouse and train your cat to bring it back to you.",
+   "k": "train your cat, catnip mouse, bring it back",
+   "e": "Matnda mushukni tashlangan o'yinchoqni qaytarib olib kelishga o'rgatish mumkinligi aytilgan.",
+   "w": {
+    "a": "Mushuk ovqat pishirmaydi, bu matnda yo'q.",
+    "c": "Sochni tarash haqida gap yo'q, aksincha mushukni tarashadi.",
+    "d": "Futbol o'ynash haqida gap yo'q."
+   }
+  },
+  "3": {
+   "s": "They keep themselves very clean.",
+   "k": "keep themselves very clean, fur",
+   "e": "Matnda mushuklar o'zini juda toza tutishi aytilgan. Ular mo'ynasini tili bilan yalab tozalaydi, bu mantiqli xulosa.",
+   "w": {
+    "a": "Mushuklar dush qabul qilmaydi.",
+    "b": "Okeanda suzish mushuklarga xos emas va matnda yo'q.",
+    "c": "Vannada cho'milish matnda aytilmagan."
+   }
+  },
+  "4": {
+   "s": "They are cold and hungry. You can adopt one from your local shelter.",
+   "k": "adopt, local shelter, do not have a home",
+   "e": "Uysiz mushuklarni shelter'dan olib asrab olish mumkin. Demak shelter - uysiz hayvonlar turadigan joy.",
+   "w": {
+    "b": "Teepee - chodir, mushuklarga boshpana emas.",
+    "c": "Itning uyi mushuklarga tegishli emas.",
+    "d": "Oddiy chodir haqida matnda gap yo'q."
+   }
+  }
+ },
+ "d11": {
+  "1": {
+   "s": "They eat bugs, berries, fruit, and scraps of food.",
+   "k": "eat bugs, berries, fruit, scraps of food",
+   "e": "Qarg'alar har xil ovqat yeydi: hasharot, rezavor, meva va qoldiqlar. Shuning uchun ular deyarli hamma joyda yashay oladi.",
+   "w": {
+    "a": "Qarg'alar chamadon ko'tarmaydi, bu hazil.",
+    "c": "Metroga minish matnda yo'q.",
+    "d": "Odamlarning to'shagini o'g'irlash haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "They even make tools out of twigs.",
+   "k": "make tools out of twigs",
+   "e": "Matnda qarg'alar novdalardan asbob yasashi aytilgan.",
+   "w": {
+    "a": "Mashina haydash haqida gap yo'q.",
+    "b": "Oyda yashashi mumkin emas, matnda ham yo'q.",
+    "d": "Matn aksincha, ular juda aqlli deydi."
+   }
+  },
+  "3": {
+   "s": "Some crows can learn to ring a bell when asked. Others can laugh on command.",
+   "k": "ring a bell when asked, laugh on command",
+   "e": "Matnda 'when asked' va 'on command' bir xil ma'noda ishlatilgan: so'ralganda qilmoq.",
+   "w": {
+    "b": "Majburlash (forced) matnda yo'q.",
+    "c": "Qamoq bilan bog'liq gap yo'q.",
+    "d": "'Pretty please' degan ibora matnda ishlatilmagan."
+   }
+  },
+  "4": {
+   "s": "They even make tools out of twigs.",
+   "k": "make tools, twigs, eat bugs",
+   "e": "Qarg'a hasharot yeydi va asbob yasay oladi. Asbob bilan daraxt yoriqlaridagi hasharotni olishi mumkin, bu mantiqli.",
+   "w": {
+    "a": "Qarg'aning mashinasi yo'q.",
+    "b": "Lavabo ta'mirlash qarg'aga mos emas.",
+    "c": "O'z kulgisini yozib olish uchun asbob kerak emas."
+   }
+  }
+ },
+ "d12": {
+  "1": {
+   "s": "The polar bear makes its home in the cold and icy Arctic.",
+   "k": "makes its home, cold and icy Arctic",
+   "e": "Matnda qutb ayig'i sovuq va muzli Arktikada yashashi aytilgan.",
+   "w": {
+    "a": "Quyoshli Florida matnda yo'q.",
+    "b": "Tropik o'rmonlar issiq, ayiq esa sovuqda yashaydi.",
+    "d": "Tinch okeani haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "Polar bears have thick blubber, or fat, that protects them from the cold. They also have a thick fur coat.",
+   "k": "thick blubber, thick fur coat, protects from the cold",
+   "e": "Qalin yog' qatlami va qalin mo'yna ayiqni sovuqdan saqlaydi.",
+   "w": {
+    "a": "Kamin haqida matnda gap yo'q.",
+    "c": "Paypoq kiyish matnda yo'q.",
+    "d": "Blubber ayiqning tanasidagi yog', uni ovqat sifatida yemaydi."
+   }
+  },
+  "3": {
+   "s": "The polar bear’s coat is white. This allows it to blend into the snow.",
+   "k": "coat is white, blend into the snow",
+   "e": "Ayiqning mo'ynasi oq, shuning uchun qorga qo'shilib ketadi.",
+   "w": {
+    "b": "Qutb ayig'i qora emas, oq.",
+    "c": "Jigarrang toshlar haqida gap yo'q.",
+    "d": "Matnda faqat oq deyilgan, oq va qora emas."
+   }
+  },
+  "4": {
+   "s": "They eat seals, walruses, small whales, and rodents.",
+   "k": "eat seals, walruses, rodents, berries",
+   "e": "Ro'yxatda salat yo'q: dengiz hayvonlari, kemiruvchilar va yozda rezavor bor. Salat yemaydi.",
+   "w": {
+    "a": "Matnda ular odamlarni ham yeyishi aytilgan.",
+    "b": "Morjni yeydi, ro'yxatda bor.",
+    "c": "Kemiruvchilarni yeydi, ro'yxatda bor."
+   }
+  }
+ },
+ "d13": {
+  "1": {
+   "s": "They will do tricks and even help in a crisis.",
+   "k": "help in a crisis, rescue people, save people from fires",
+   "e": "Keyingi gaplarda itlar odamlarni yong'indan qutqarishi aytilgan. Demak crisis - favqulodda holat.",
+   "w": {
+    "a": "To'kilgan sut kichik noqulaylik, it yordam beradigan jiddiy vaziyat emas.",
+    "c": "Oyoq barmog'ini urib olish jiddiy emas.",
+    "d": "Benzin tugab qolishi itlarga aloqador emas."
+   }
+  },
+  "2": {
+   "s": "Dogs are very nice. They make loyal friends.",
+   "k": "very nice, loyal friends",
+   "e": "Matnda itlar yaxshi va sodiq do'st bo'lishi aytilgan.",
+   "w": {
+    "a": "Matn aksini aytadi: itlar yaxshi.",
+    "b": "Matnda itlar odamlarni yaxshi ko'rishi aytilgan.",
+    "c": "Itlar dushman emas, do'st."
+   }
+  },
+  "3": {
+   "s": "Dogs can jump through hoops. They can roll over.",
+   "k": "tricks, shake hands, fetch a stick, jump through hoops",
+   "e": "Itlar qo'l siqish, halqadan sakrash va tayoq keltirishni qila oladi. Yuk mashinasini haydash matnda yo'q.",
+   "w": {
+    "a": "Qo'l siqishni o'rgatish mumkin deyilgan.",
+    "b": "Tayoqni olib kelishi aytilgan.",
+    "d": "Halqadan sakrashi aytilgan."
+   }
+  },
+  "4": {
+   "s": "Other dogs save people from fires. Police dogs help to fight crime.",
+   "k": "fight crime, save people, police dogs",
+   "e": "Politsiya itlari odamlarni xavfdan saqlaydi. Demak fight crime - jinoyatga qarshi kurashib, odamlarni xavfsiz tutmoq.",
+   "w": {
+    "a": "Qaroqchiga musht urish matnda yo'q.",
+    "b": "Jinoyatchini kaltaklash haqida gap yo'q.",
+    "c": "Zo'ravon xatti-harakat matnda aytilmagan."
+   }
+  }
+ },
+ "d14": {
+  "1": {
+   "s": "They can swim very fast after their prey. They eat fish and squid.",
+   "k": "swim after their prey, eat fish and squid",
+   "e": "Pingvin o'ljasini quvib, baliq va kalmar yeydi. Demak prey - ovqat bo'ladigan jonivor.",
+   "w": {
+    "a": "Qo'llarni birlashtirib o'tirish 'pray' so'ziga tegishli, 'prey' emas.",
+    "b": "Biror narsa so'rash ham 'pray' ma'nosi, 'prey' emas.",
+    "d": "Tuxum ovqat bo'lishi mumkin, lekin matnda o'lja baliq va kalmar."
+   }
+  },
+  "2": {
+   "s": "Even though they can’t fly, Emperor Penguins are amazing birds.",
+   "k": "amazing birds, can’t fly, dive and swim",
+   "e": "Matn pingvinlarni ajoyib qush deb maqtaydi. Shuning uchun 'Ajoyib imperator pingvini' eng mos nom.",
+   "w": {
+    "a": "Matn pingvinning uchmasligidan afsuslanmaydi.",
+    "c": "Pingvinlar Antarktidada, sovuqda yashaydi.",
+    "d": "Baliq faqat bir tafsilot, asosiy g'oya emas."
+   }
+  },
+  "3": {
+   "s": "Males care for the eggs.",
+   "k": "Males care for the eggs",
+   "e": "Tuxumlarga erkak pingvinlar qaraydi.",
+   "w": {
+    "a": "Kalmar ovqat, u tuxumga qaramaydi.",
+    "b": "Urg'ochilar ovqat izlashga ketadi.",
+    "c": "Tuxumlarga qaraydigan bor: erkaklar."
+   }
+  },
+  "4": {
+   "s": "Females leave to find food. Later, they come back to feed the new babies.",
+   "k": "Females, come back, feed the new babies",
+   "e": "Urg'ochilar qaytib kelib bolalarini boqadi, bu matnda aytilgan fakt.",
+   "w": {
+    "b": "Erkaklar bolalarini tashlab ketmaydi, tuxumga qaraydi.",
+    "c": "Urg'ochilar bolalarini yoqtirmaydi degan gap yo'q.",
+    "d": "Pingvinlar uchmaydi, matnda aytilgan."
+   }
+  }
+ },
+ "d15": {
+  "1": {
+   "s": "You can say its name like this—“Heela.”",
+   "k": "say its name, Heela",
+   "e": "Matnda nomi 'Heela' deb o'qilishi aytilgan.",
+   "w": {
+    "a": "Gee-la matnda ko'rsatilmagan.",
+    "c": "Guy-la matnda ko'rsatilmagan.",
+    "d": "Hilla matnda ko'rsatilmagan."
+   }
+  },
+  "2": {
+   "s": "This lizard has poison in its teeth.",
+   "k": "scary, poison in its teeth, bites people",
+   "e": "Uning tishlarida zahar bor va odamlarni tishlaydi. Shuning uchun u qo'rqinchli.",
+   "w": {
+    "a": "Cho'lda yashashi uni qo'rqinchli qilmaydi.",
+    "b": "Tuxum yeyishi qo'rqinchli emas.",
+    "c": "Sekin yurishi xavf tug'dirmaydi."
+   }
+  },
+  "3": {
+   "s": "This lizard has poison in its teeth.",
+   "k": "poison, teeth",
+   "e": "Zahar tishlarida ekani aniq yozilgan.",
+   "w": {
+    "b": "Dum haqida bunday gap yo'q.",
+    "c": "Ko'zlar haqida gap yo'q.",
+    "d": "Panjalar haqida gap yo'q, zahar tishda."
+   }
+  },
+  "4": {
+   "s": "It can hold on tight to a leg or arm with its teeth. Be careful!",
+   "k": "bites people, hold on tight, Be careful",
+   "e": "U odamni tishlab, qattiq ushlab oladi, shuning uchun ehtiyot bo'lish kerak.",
+   "w": {
+    "a": "Matnda u sekin yuradi deyilgan.",
+    "b": "Kemiruvchilarni yeyishi xavf sababi emas.",
+    "d": "Rangi chiroyli, xavf sababi emas."
+   }
+  }
+ },
+ "d16": {
+  "1": {
+   "s": "It can have between 80 and 400 legs!",
+   "k": "between 80 and 400 legs",
+   "e": "Oyoqlar soni 80 dan 400 gacha bo'lishi mumkin. Variantlar ichida faqat 90 shu oraliqda.",
+   "w": {
+    "a": "40 80 dan kam.",
+    "c": "600 400 dan ko'p.",
+    "d": "10 80 dan ancha kam."
+   }
+  },
+  "2": {
+   "s": "They wave their legs and push underground head first.",
+   "k": "wave their legs, push underground head first, dig long tunnels",
+   "e": "Ular oyoqlarini silkitib, boshlari bilan yer ostiga itarilib kiradi. Demak oyoq va bosh bilan qazadi.",
+   "w": {
+    "a": "Kurak haqida matnda gap yo'q.",
+    "b": "Jag'lar ovqatni qirish uchun, tunnel uchun emas.",
+    "d": "Qoshiq haqida gap yo'q."
+   }
+  },
+  "3": {
+   "s": "They wet the food and scrape at it with their jaws.",
+   "k": "scrape, food, jaws",
+   "e": "Ular ovqatni namlab, jag'lari bilan g'ajib yeydi. Demak scrape - g'ajimoq.",
+   "w": {
+    "b": "Tizzani shilish boshqa ma'no, bu yerga mos emas.",
+    "c": "Shoxni o'ymaklash ham boshqa ma'no.",
+    "d": "Muammoga duch kelish ham boshqa ma'no."
+   }
+  },
+  "4": {
+   "s": "Never step on a millipede. It has places to go and tunnels to dig!",
+   "k": "Never step on, places to go, tunnels to dig",
+   "e": "Matnning oxirida sabab aytilgan: uning boradigan joylari va qazish kerak bo'lgan tunnellari bor.",
+   "w": {
+    "a": "Chumolini kuydirishi to'g'ri, lekin matnda bu sabab sifatida berilmagan.",
+    "b": "Oyoqlari ko'p, lekin bu sabab emas.",
+    "d": "To'p bo'lib o'ralishi himoya usuli, sabab emas."
+   }
+  }
+ },
+ "d17": {
+  "1": {
+   "s": "Recently, scientists have found at least one male bird in an Arkansas swamp.",
+   "k": "scientists have found, male bird, Arkansas swamp",
+   "e": "Olimlar botqoqda kamida bitta erkak qushni topgan. Demak bittasi topilgan.",
+   "w": {
+    "a": "Qush deyarli ikki fut uzunlikda, mayda emas.",
+    "b": "Odamlar yo'qolgan deb o'ylagan, lekin keyin topilgan.",
+    "c": "Tarvuz haqida matnda gap yo'q."
+   }
+  },
+  "2": {
+   "s": "The ivory-billed woodpecker uses its bill to find food. It peels the bark off trees to uncover bugs.",
+   "k": "uses its bill, peels the bark, white bill",
+   "e": "Bill - qush tumshug'i. Qush u bilan daraxt po'stlog'ini archib, hasharot topadi.",
+   "w": {
+    "a": "Dollar - bill so'zining boshqa ma'nosi, bu yerga mos emas.",
+    "b": "Qonun ham boshqa ma'no.",
+    "d": "Pochta xabari ham boshqa ma'no."
+   }
+  },
+  "3": {
+   "s": "The ivory-billed woodpecker uses its bill to find food. It peels the bark off trees to uncover bugs.",
+   "k": "uses its bill, find food, uncover bugs",
+   "e": "Qush tumshug'i bilan daraxt po'stlog'ini archib, hasharotlarni topadi.",
+   "w": {
+    "b": "Qumda chuqur qazish matnda yo'q.",
+    "c": "Sharlarni yorish matnda yo'q.",
+    "d": "Hasharotlar bilan gaplashmaydi."
+   }
+  },
+  "4": {
+   "s": "They also cut down trees. These trees were home to the ivory-billed woodpecker.",
+   "k": "cut down trees, home, disappeared",
+   "e": "Odamlar daraxtlarni kesdi, bu daraxtlar qushning uyi edi. Qushlar uyini yo'qotdi.",
+   "w": {
+    "a": "Italiyaga ko'chib ketishi matnda yo'q.",
+    "b": "Kasal bo'lgani haqida gap yo'q.",
+    "d": "Botqoqda adashmagan, aksincha u yerdan topilgan."
+   }
+  }
+ },
+ "d18": {
+  "1": {
+   "s": "The peregrine falcon is the fastest animal on the earth.",
+   "k": "fastest animal, dive at over 200 miles per hour",
+   "e": "Matnning boshida bu falkon yerdagi eng tez hayvon deyilgan. Demak u tezligi bilan mashhur.",
+   "w": {
+    "a": "Yonoqdagi chiziq faqat tafsilot, mashhur bo'lish sababi emas.",
+    "c": "Tabassum haqida gap yo'q.",
+    "d": "In qurish asosiy mashhurlik emas."
+   }
+  },
+  "2": {
+   "s": "When it sees a bird, it goes into a dive. This is called a stoop.",
+   "k": "goes into a dive, called a stoop",
+   "e": "Matnda dive (sho'ng'ib tushish) stoop deb atalgan.",
+   "w": {
+    "a": "O'tiradigan narsa - stoop so'zining boshqa ma'nosi, bu yerga mos emas.",
+    "b": "Duck (o'rdak) falkon o'ljasi, dive degani emas.",
+    "d": "Egilib biror narsa olish boshqa ma'no."
+   }
+  },
+  "3": {
+   "s": "Most young peregrine falcons die in their first year. Animals steal baby chicks and eggs.",
+   "k": "die in their first year, steal baby chicks and eggs",
+   "e": "Hayvonlar jo'jalar va tuxumlarni o'g'irlaydi, shuning uchun ko'pchiligi birinchi yilda nobud bo'ladi.",
+   "w": {
+    "b": "Toshlarga urilish haqida gap yo'q.",
+    "c": "To'tilar falkonning o'ljasi, ular falkonni yemaydi.",
+    "d": "Ko'priklarda yashash ularni o'ldirmaydi, bu falkonlarga yordam."
+   }
+  },
+  "4": {
+   "s": "They make nests on high bridges and skyscrapers.",
+   "k": "nests, high bridges, skyscrapers",
+   "e": "Falkonlar baland ko'priklar va osmono'par binolarda in quradi.",
+   "w": {
+    "a": "Avtobus matnda yo'q.",
+    "b": "Kema haqida gap yo'q.",
+    "c": "Olma daraxti haqida gap yo'q."
+   }
+  }
+ },
+ "d19": {
+  "1": {
+   "s": "What animal likes to eat ants? An anteater, of course!",
+   "k": "likes to eat ants, anteater",
+   "e": "Nomi ant (chumoli) va eater (yeyuvchi) so'zlaridan tuzilgan. Chunki u chumoli yeydi.",
+   "w": {
+    "b": "Chumoli bilan o'ynash haqida gap yo'q.",
+    "c": "Chumolilar uni yemaydi, aksincha.",
+    "d": "Chumolilarning daraxtga chiqishi haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "They like hot weather.",
+   "k": "like hot weather, South America",
+   "e": "Matnda ular issiq ob-havoni yaxshi ko'rishi aytilgan.",
+   "w": {
+    "a": "Ularning o'tkir tirnoqlari bor.",
+    "c": "Ular Janubiy Amerikada yashaydi, Shimoliy emas.",
+    "d": "Chumolini tili bilan oladi, dumi bilan emas."
+   }
+  },
+  "3": {
+   "s": "Anteaters have sharp claws. They can climb trees.",
+   "k": "sharp claws, climb trees",
+   "e": "Tirnoqlari o'tkir va ular daraxtga chiqa oladi. Demak daraxtga tirnoqlari bilan chiqadi.",
+   "w": {
+    "a": "Dumi haqida bunday gap yo'q.",
+    "b": "Til ovqat olish uchun, chiqish uchun emas.",
+    "c": "Chumolilar daraxtga chiqishga yordam bermaydi."
+   }
+  },
+  "4": {
+   "s": "Small anteaters are the size of a rat.",
+   "k": "Small anteaters, size of a rat",
+   "e": "Matnda eng kichik chumolixo'rlar kalamush kattaligida.",
+   "w": {
+    "b": "Odam kattaligi bo'lishi mumkin emas.",
+    "c": "Kit juda ulkan, matnda yo'q.",
+    "d": "Sigir ham juda katta, matnda yo'q."
+   }
+  }
+ },
+ "d20": {
+  "1": {
+   "s": "They can be green, gray, and brown.",
+   "k": "can be green, gray, brown, red",
+   "e": "Matnda ranglar orasida yashil bor.",
+   "w": {
+    "a": "Ular badbo'y hid chiqaradi.",
+    "b": "Binafsha rang tilga olinmagan.",
+    "d": "Mazali ekani haqida matnda gap yo'q."
+   }
+  },
+  "2": {
+   "s": "Stinkbugs smell. This bad odor protects them from enemies.",
+   "k": "smell, bad odor, stink",
+   "e": "Matnda smell yomon hid chiqarish ma'nosida, ya'ni stink.",
+   "w": {
+    "a": "Sniff hidlash ma'nosi, bu yerda esa hid chiqarish.",
+    "b": "Snort ham boshqa harakat.",
+    "c": "Inhale nafas olish."
+   }
+  },
+  "3": {
+   "s": "This bad odor protects them from enemies.",
+   "k": "bad odor, protects them from enemies",
+   "e": "Yomon hid ularni dushmanlardan himoya qiladi.",
+   "w": {
+    "a": "O'simliklardan himoya qilish haqida gap yo'q.",
+    "c": "Bargdan himoya haqida gap yo'q.",
+    "d": "Sharbat ularning ovqati, dushman emas."
+   }
+  },
+  "4": {
+   "s": "There are 5,000 kinds of stinkbugs.",
+   "k": "5,000 kinds",
+   "e": "Matnda 5,000 tur borligi aytilgan, bu fakt.",
+   "w": {
+    "b": "Ikki tur emas, 5,000 tur.",
+    "c": "Fil yeyish matnda yo'q.",
+    "d": "Ular yaxshi hidlanmaydi, badbo'y."
+   }
+  }
+ },
+ "d21": {
+  "1": {
+   "s": "The Giant Panda is a beautiful bear. It is also rare.",
+   "k": "beautiful bear, also rare, Very few",
+   "e": "Matnda panda noyob, ya'ni kam uchraydigan hayvon ekani aytilgan.",
+   "w": {
+    "a": "Pandaning panjalari bor, qo'li haqida gap yo'q.",
+    "b": "Ko'zlari ustida qora dog' bor, oq emas.",
+    "d": "Yovvoyi tabiatda ular juda kam, ko'p emas."
+   }
+  },
+  "2": {
+   "s": "Giant Pandas eat bamboo plants.",
+   "k": "eat bamboo plants",
+   "e": "Matnda panda bambuk o'simligini yeyishi aytilgan.",
+   "w": {
+    "a": "Tako matnda yo'q.",
+    "c": "Pitsa matnda yo'q.",
+    "d": "Tuxum yeydi, lekin 'tuxumli salat' haqida gap yo'q."
+   }
+  },
+  "3": {
+   "s": "They don’t have many babies.",
+   "k": "don’t have many babies, Very few",
+   "e": "Pandalar kam bola tug'adi, shuning uchun ularning soni oz.",
+   "w": {
+    "b": "Janjallashish haqida matnda gap yo'q.",
+    "c": "Bambuk yeyish ularning kamligiga sabab emas.",
+    "d": "Besh barmoqli panja sabab emas, bu faqat tafsilot."
+   }
+  },
+  "4": {
+   "s": "All over, groups try to save this beautiful bear.",
+   "k": "groups try to save, rare, beautiful bear",
+   "e": "Odamlar pandani qutqarish, ya'ni himoya qilish uchun harakat qiladi. Demak save - himoya qilmoq.",
+   "w": {
+    "a": "Bank boshqa ma'no.",
+    "b": "Keep - saqlab qolmoq, lekin bu yerda gap himoya qilish haqida.",
+    "c": "Store - zaxira yoki do'kon, bu yerga mos emas."
+   }
+  }
+ },
+ "d22": {
+  "1": {
+   "s": "The female black widow is black and shiny. She has a red spot.",
+   "k": "female, black and shiny, red spot",
+   "e": "Qizil dog' urg'ochi o'rgimchakda bor.",
+   "w": {
+    "a": "Matnda urg'ochilar uzoq yashaydi, erkaklar emas.",
+    "c": "Erkagida qizil emas, sariq dog' bor.",
+    "d": "Urg'ochilar uzoq yashaydi, shuning uchun bu gap noto'g'ri."
+   }
+  },
+  "2": {
+   "s": "They catch insects in their webs.",
+   "k": "catch insects, webs",
+   "e": "O'rgimchak hasharotlarni to'rida tutadi.",
+   "w": {
+    "a": "Baliq ovlash haqida matnda gap yo'q.",
+    "b": "Qo'l cho'zish haqida gap yo'q.",
+    "c": "Beysbol qo'lqopi matnda yo'q."
+   }
+  },
+  "3": {
+   "s": "The bite of a black widow can hurt people. Some get very sick.",
+   "k": "bite, hurt people, get very sick",
+   "e": "Chaqishi odamni kasal qilishi mumkin.",
+   "w": {
+    "b": "Qora rangga kirish haqida matnda gap yo'q.",
+    "c": "Hasharot yeyish o'rgimchakning ishi, odamniki emas.",
+    "d": "To'r to'qish ham o'rgimchakning ishi."
+   }
+  },
+  "4": {
+   "s": "If you see a red spot on a black spider, be careful!",
+   "k": "see a red spot, be careful",
+   "e": "Qora o'rgimchak xavfli, shuning uchun undan uzoqlashgan ma'qul.",
+   "w": {
+    "b": "Uni qo'lga olish xavfli.",
+    "c": "Yeyish matnda yo'q, bu ham mantiqsiz.",
+    "d": "Barmoq bilan tegish xavfli, matn ehtiyot bo'lishni aytadi."
+   }
+  }
+ },
+ "d23": {
+  "1": {
+   "s": "The giraffe is famous for its long neck.",
+   "k": "famous for, long neck",
+   "e": "Matnning birinchi gapi: jirafa uzun bo'yni bilan mashhur.",
+   "w": {
+    "a": "Uzun burun haqida gap yo'q.",
+    "b": "Bo'yni uzun, qisqa emas.",
+    "c": "Dumi haqida gap yo'q."
+   }
+  },
+  "2": {
+   "s": "It uses its tongue to clean bugs off its face.",
+   "k": "tongue, clean bugs off its face",
+   "e": "Jirafa tili bilan yuzidagi hasharotlarni tozalaydi.",
+   "w": {
+    "a": "Chumoli yeyish chumolixo'rga tegishli.",
+    "c": "Dumni tozalash haqida gap yo'q.",
+    "d": "Tez yugurish tilga bog'liq emas."
+   }
+  },
+  "3": {
+   "s": "They kick with strong legs.",
+   "k": "kick with strong legs",
+   "e": "Jirafa kuchli oyoqlari bilan tepib, dushmanga zarar yetkazadi.",
+   "w": {
+    "a": "Dushmanni yalash zarar emas, til yuzni tozalaydi.",
+    "b": "Qochib ketish dushmanga zarar yetkazmaydi.",
+    "c": "Daraxtga chiqish haqida matnda gap yo'q."
+   }
+  },
+  "4": {
+   "s": "You can see giraffes in the zoo.",
+   "k": "see giraffes, in the zoo",
+   "e": "Jirafani hayvonot bog'ida ko'rish mumkin.",
+   "w": {
+    "b": "Texas matnda yo'q, faqat Afrika tilga olingan.",
+    "c": "Savdo markazi matnda yo'q.",
+    "d": "To'shak haqida matnda gap yo'q."
+   }
+  }
+ },
+ "d24": {
+  "1": {
+   "s": "The ocean is made up of salt water.",
+   "k": "made up of salt water",
+   "e": "Okean sho'r suvdan iborat.",
+   "w": {
+    "a": "Akulalar okeanda yashaydi, lekin okean ulardan iborat emas.",
+    "c": "Qayiqlar okean tarkibiga kirmaydi.",
+    "d": "O'simliklar ham okeanda yashaydi, tarkibi emas."
+   }
+  },
+  "2": {
+   "s": "Sharks swim through the water. Whales and seals live in the ocean, too.",
+   "k": "live in the ocean, sharks, whales, seals",
+   "e": "Akula, kit va muhr okeanda yashaydi, yo'lbars haqida gap yo'q.",
+   "w": {
+    "a": "Akula okeanda yashaydi, matnda bor.",
+    "b": "Kit okeanda yashaydi, matnda bor.",
+    "d": "Baliq okeanda yashaydi, matnda bor."
+   }
+  },
+  "3": {
+   "s": "The ocean gives us fish for food.",
+   "k": "gives us fish for food, need the ocean",
+   "e": "Okean bizga baliq, ya'ni ovqat beradi.",
+   "w": {
+    "b": "Chiroyli ekani matnda sabab sifatida berilmagan.",
+    "c": "Sovuqligi haqida gap yo'q.",
+    "d": "Kattaligi sabab sifatida aytilmagan."
+   }
+  },
+  "4": {
+   "s": "You can help to keep the beach clean when you visit.",
+   "k": "help, keep the beach clean",
+   "e": "Matnda okeanga yordam berish uchun plyajni toza tutish kerakligi aytilgan.",
+   "w": {
+    "a": "Serfing o'yin-kulgi, yordam emas.",
+    "b": "Suzish ham yordam emas.",
+    "c": "Baliq ovlash ham yordam emas."
+   }
+  }
+ },
+ "d25": {
+  "1": {
+   "s": "A mountain is a very tall hill.",
+   "k": "very tall hill",
+   "e": "Matnning birinchi gapi: tog' juda baland tepalik.",
+   "w": {
+    "a": "Ayiq tog'da yashaydi, tog' ayiq emas.",
+    "b": "Daraxt tog'da o'sadi, tog' daraxt emas.",
+    "d": "O'simlik ham tog'da o'sadi, tog' o'simlik emas."
+   }
+  },
+  "2": {
+   "s": "People climb to its top. It is very cold.",
+   "k": "Mount Everest, climb to its top, very cold",
+   "e": "Everest juda sovuq, shuning uchun qor kostyumi (issiq kiyim) kerak.",
+   "w": {
+    "a": "Suzish kostyumi sovuq joyga mos emas.",
+    "b": "Ayiq kiyim emas, matnda ham yo'q.",
+    "c": "Sandal sovuqda yaramaydi."
+   }
+  },
+  "3": {
+   "s": "The highest mountain in the U.S. is in Alaska.",
+   "k": "highest mountain in the U.S., Alaska",
+   "e": "AQShdagi eng baland tog' Alyaskada joylashgan.",
+   "w": {
+    "a": "Nepal - Everest turgan davlat, AQSh emas.",
+    "c": "Nyu-York matnda yo'q.",
+    "d": "Kaliforniya matnda yo'q."
+   }
+  },
+  "4": {
+   "s": "Bears and birds live there. So do trees and plants.",
+   "k": "Bears and birds, trees and plants, live there",
+   "e": "Tog'da ayiq, qush, daraxt va o'simlik yashaydi, kit haqida gap yo'q.",
+   "w": {
+    "b": "Qushlar tog'da yashaydi.",
+    "c": "Daraxtlar tog'da o'sadi.",
+    "d": "Ayiqlar tog'da yashaydi."
+   }
+  }
+ },
+ "d26": {
+  "1": {
+   "s": "Trees have a few parts. They have a trunk.",
+   "k": "a trunk, branches, roots, woody plant",
+   "e": "Daraxtning qismlari: trunk, shoxlar va ildiz. Trunk - daraxtning yog'ochli tanasi.",
+   "w": {
+    "a": "Suitcase - trunk so'zining boshqa ma'nosi, bu yerga mos emas.",
+    "b": "Filning xartumi ham trunk deyiladi, lekin bu matnga mos emas.",
+    "d": "Sandiq ham boshqa ma'no."
+   }
+  },
+  "2": {
+   "s": "Some trees have needles. These trees are called evergreens.",
+   "k": "needles, called evergreens",
+   "e": "Ninali daraxtlar evergreen, ya'ni doim yashil daraxt deyiladi.",
+   "w": {
+    "b": "Trunk daraxtning tanasi, ninali daraxtlar nomi emas.",
+    "c": "Yog'och umumiy so'z, matnda bunday nom berilmagan.",
+    "d": "Elm bargli daraxt, ninali emas."
+   }
+  },
+  "3": {
+   "s": "Some of these are elm, maple, ash, and apple. These leaves turn red and yellow in the fall.",
+   "k": "maple, turn red and yellow, in the fall",
+   "e": "Maple bargli daraxt, uning barglari kuzda qizil va sariq bo'ladi.",
+   "w": {
+    "a": "Ko'k rang matnda yo'q.",
+    "c": "Binafsha rang matnda yo'q.",
+    "d": "Qora rang matnda yo'q."
+   }
+  },
+  "4": {
+   "s": "They give us air. They also give us shade. Some trees give us fruit.",
+   "k": "give us air, shade, fruit",
+   "e": "Daraxtlar bizga havo, soya va meva beradi, it bermaydi.",
+   "w": {
+    "a": "Daraxtlar meva beradi.",
+    "b": "Daraxtlar soya beradi.",
+    "c": "Daraxtlar havo beradi."
+   }
+  }
+ },
+ "d27": {
+  "1": {
+   "s": "They also bring water to lakes.",
+   "k": "bring water, lakes, oceans",
+   "e": "Daryolar suvni okeanlarga va ko'llarga olib boradi.",
+   "w": {
+    "b": "Daryolar suvni tog'lardan olib keladi, tog'larga emas.",
+    "c": "Toshqin ba'zan bo'ladi, lekin daryo suvni toshqinga olib bormaydi.",
+    "d": "Axlat daryoning muammosi, u yerga suv olib borilmaydi."
+   }
+  },
+  "2": {
+   "s": "Snow falls on mountains. Then it melts. The water runs down the mountain.",
+   "k": "Snow, melts, runs down the mountain",
+   "e": "Qor erigach, suv tog'dan pastga oqadi.",
+   "w": {
+    "a": "Toshqin boshqa sabab bilan bo'ladi, qor erishi bilan emas.",
+    "b": "Suvni ifloslantirish odamlar ishi, qor erishi emas.",
+    "d": "Hayvonlarga zarar odamlar tufayli, qor tufayli emas."
+   }
+  },
+  "3": {
+   "s": "The longest river in the world is the Nile. It is in Africa.",
+   "k": "longest river, the Nile, Africa",
+   "e": "Eng uzun daryo Nil Afrikada.",
+   "w": {
+    "a": "Tog'lar daryoning boshlanish joyi, eng uzun daryo emas.",
+    "b": "Kaliforniya matnda yo'q.",
+    "c": "Okean daryo oqib boradigan joy."
+   }
+  },
+  "4": {
+   "s": "You can help to keep it clean. Pick up trash in the river.",
+   "k": "keep it clean, Pick up trash",
+   "e": "Daryoni toza tutish uchun axlatni yig'ib olish kerak.",
+   "w": {
+    "a": "Hayvonlarni yig'ish yordam emas.",
+    "c": "Suvni yig'ish mantiqsiz, matnda yo'q.",
+    "d": "Qayiqlarni yig'ish yordam emas."
+   }
+  }
+ },
+ "d28": {
+  "1": {
+   "s": "Yes, but it can be very hot.",
+   "k": "very hot, very cold",
+   "e": "Matnda cho'l juda issiq bo'lishi mumkinligi aytilgan.",
+   "w": {
+    "a": "Ba'zi cho'llarga yomg'ir kam tushadi.",
+    "c": "Xunuk ekani haqida matnda gap yo'q.",
+    "d": "Ho'l - cho'lga mos kelmaydi."
+   }
+  },
+  "2": {
+   "s": "Others are covered in frozen snow. These deserts are called tundra.",
+   "k": "covered in frozen snow, tundra",
+   "e": "Tundra muzlagan qor bilan qoplangan cho'l.",
+   "w": {
+    "a": "Toshli cho'llar bor, lekin ular tundra emas.",
+    "b": "Qumli cho'llar bor, lekin ular ham tundra emas.",
+    "c": "Barglar haqida matnda gap yo'q."
+   }
+  },
+  "3": {
+   "s": "Birds live in holes in the cactus.",
+   "k": "Birds live, holes in the cactus",
+   "e": "Kaktusdagi teshiklarda qushlar yashaydi.",
+   "w": {
+    "b": "Qor tundra haqida gapda bor, kaktus haqida emas.",
+    "c": "Suv kaktusning ildiz va barglarida saqlanadi, unda yashamaydi.",
+    "d": "Tundra cho'l turi, unda yashovchi emas."
+   }
+  },
+  "4": {
+   "s": "They store water in their roots and leaves.",
+   "k": "store water, roots and leaves",
+   "e": "O'simliklar suvni ildiz va barglarida saqlaydi. Demak store - saqlab qo'ymoq.",
+   "w": {
+    "a": "Do'kon store so'zining boshqa ma'nosi.",
+    "b": "Bozor ham boshqa ma'no.",
+    "c": "Oziq-ovqat ham boshqa ma'no."
+   }
+  }
+ },
+ "d29": {
+  "1": {
+   "s": "How are a bog, a marsh, and a swamp the same? They are all wetlands.",
+   "k": "bog, marsh, swamp, all wetlands",
+   "e": "Botqoq, qamishzor va ko'lmak - hammasi wetland. Okean esa bunday emas.",
+   "w": {
+    "a": "Bog - wetlandning bir turi.",
+    "b": "Marsh ham wetlandning bir turi.",
+    "d": "Swamp ham wetlandning bir turi."
+   }
+  },
+  "2": {
+   "s": "A wetland is land that is very wet at least some of the time.",
+   "k": "very wet, at least some of the time",
+   "e": "Wetland hamma vaqt emas, hech bo'lmasa ba'zan nam bo'ladi.",
+   "w": {
+    "a": "Doim ho'l bo'lishi shart emas.",
+    "c": "Hech qachon ho'l bo'lmasa, u wetland emas.",
+    "d": "Matnda faqat bahorda deyilmagan."
+   }
+  },
+  "3": {
+   "s": "A yellow fly lives in bogs in England. This fly is called the “hairy canary.”",
+   "k": "yellow fly, hairy canary",
+   "e": "Hairy canary - Angliyadagi botqoqlarda yashaydigan sariq pashsha.",
+   "w": {
+    "a": "Timsoh Floridadagi botqoqda yashaydi, hairy canary emas.",
+    "b": "Wetland - yashash joyi, hairy canary emas.",
+    "c": "Yovvoyi o'tlar ham wetlandda o'sadi, lekin bu nom emas."
+   }
+  },
+  "4": {
+   "s": "Wild grass and birds and bugs live in wetlands. We must keep their homes safe.",
+   "k": "keep their homes safe, save the wetlands",
+   "e": "Wetlandda o'simlik va hayvonlar yashaydi. Ularning uyini xavfsiz saqlash uchun himoya qilamiz.",
+   "w": {
+    "b": "Matn yo'l qurmaslikka chaqiradi.",
+    "c": "Matn uy qurmaslikka chaqiradi.",
+    "d": "Ichimlik suvi haqida matnda gap yo'q."
+   }
+  }
+ },
+ "d30": {
+  "1": {
+   "s": "Most fresh water on Earth is in glaciers.",
+   "k": "Most fresh water, in glaciers",
+   "e": "Yerdagi chuchuk suvning ko'p qismi muzliklarda.",
+   "w": {
+    "a": "Okeanlar sho'r suvdan iborat, chuchuk emas.",
+    "b": "Ko'llar matnda tilga olinmagan.",
+    "c": "Daryolar matnda chuchuk suv manbai deyilmagan."
+   }
+  },
+  "2": {
+   "s": "Others cover big areas of continents.",
+   "k": "Others cover big areas",
+   "e": "Muzliklar kontinentlarning katta maydonini qoplaydi. Demak cover - qoplamoq.",
+   "w": {
+    "b": "Ko'rpa cover so'zining boshqa ma'nosi.",
+    "c": "Adyol ham boshqa ma'no.",
+    "d": "Qo'llarni boshga qo'yish ham boshqa ma'no."
+   }
+  },
+  "3": {
+   "s": "The middle part is mixed snow and ice. The bottom part is ice.",
+   "k": "top part is snow, middle mixed snow and ice, bottom is ice",
+   "e": "Muzlikning yuqorisi qor, o'rtasi aralash, pastki qismi muz. Demak qor va muzdan iborat.",
+   "w": {
+    "a": "Qum matnda tilga olinmagan.",
+    "c": "Qor burgalari va muz qurtlari muzlikda yashaydi, tarkibi emas.",
+    "d": "Daryolar va tog'lar tarkib emas."
+   }
+  },
+  "4": {
+   "s": "You need special boots. You also need a rope and an ice axe.",
+   "k": "special boots, rope, ice axe",
+   "e": "Muzlikda yurish uchun maxsus etik va muz boltasi kerak.",
+   "w": {
+    "a": "Shippak muzga yaramaydi.",
+    "c": "Qor burgalari hayvon, kerakli narsa emas.",
+    "d": "Sol muzda kerak emas, matnda ham yo'q."
+   }
+  }
+ },
+ "d31": {
+  "1": {
+   "s": "Rainforests give us air. They give us plants and animals and medicine.",
+   "k": "give us air, plants, medicine",
+   "e": "Yomg'ir o'rmonlari havo, o'simlik va dori beradi, burger bermaydi.",
+   "w": {
+    "a": "Ular o'simlik beradi.",
+    "b": "Ular dori beradi.",
+    "c": "Bambuk o'simlik, ba'zi yomg'ir o'rmonlarida o'sadi."
+   }
+  },
+  "2": {
+   "s": "Wild pigs live in rainforests.",
+   "k": "Wild pigs live, snakes, bugs, birds",
+   "e": "Yomg'ir o'rmonida yovvoyi cho'chqa yashaydi.",
+   "w": {
+    "a": "Kitlar okeanda yashaydi.",
+    "c": "Akulalar okeanda yashaydi.",
+    "d": "Muz qurtlari muzliklarda yashaydi."
+   }
+  },
+  "3": {
+   "s": "People make pills out of tree bark and plants in the rainforest.",
+   "k": "pills, tree bark, plants",
+   "e": "Tabletkalar daraxt bark'idan yasaladi. Demak bark - daraxt qobig'i.",
+   "w": {
+    "a": "It vovullashi bark so'zining boshqa ma'nosi.",
+    "b": "Tizzani shilish bu yerga mos emas.",
+    "d": "Woof ham itning ovozi."
+   }
+  },
+  "4": {
+   "s": "They give us plants and animals and medicine.",
+   "k": "give us, medicine, pills",
+   "e": "Rainforest bizga dori beradi, qor, muz va qum esa yo'q.",
+   "w": {
+    "b": "Qor yomg'ir o'rmonida yo'q.",
+    "c": "Muz yomg'ir o'rmonida yo'q.",
+    "d": "Qum yomg'ir o'rmonidan olinmaydi."
+   }
+  }
+ },
+ "d33": {
+  "1": {
+   "s": "It is one of the largest canyons in the world.",
+   "k": "one of the largest canyons, Grand",
+   "e": "Grand Canyon eng katta kanyonlardan biri, demak grand - katta.",
+   "w": {
+    "a": "Kichik - teskari ma'no.",
+    "b": "Mitti - teskari ma'no.",
+    "d": "Xunuk matnda yo'q, matn uni chiroyli deydi."
+   }
+  },
+  "2": {
+   "s": "There are cliffs on each side.",
+   "k": "cliffs on each side",
+   "e": "Kanyonning har ikki tomonida jarliklar bor.",
+   "w": {
+    "b": "Daryo ba'zan oqadi, lekin tomonlarda emas.",
+    "c": "Tog'lar tilga olinmagan.",
+    "d": "Poyezd kanyonni ko'rish uchun."
+   }
+  },
+  "3": {
+   "s": "Long ago, people used to live in caves above canyons.",
+   "k": "people used to live in caves",
+   "e": "Ilgari odamlar kanyon tepasidagi g'orlarda yashagan.",
+   "w": {
+    "a": "Xachirlar sayohat uchun, g'orda yashamagan.",
+    "b": "Raftlar suvda suzish uchun.",
+    "c": "Boyo'g'lilar kanyonda yashaydi, g'orda emas."
+   }
+  },
+  "4": {
+   "s": "You can ride a mule down to the bottom of it.",
+   "k": "ride a mule, bottom",
+   "e": "Kanyon tubigacha xachirda minib tushish mumkin.",
+   "w": {
+    "a": "Poyezdda kanyonni ko'rish mumkin, tubiga tushilmaydi.",
+    "c": "Daryoda raft qilinadi.",
+    "d": "Quyon kanyonda yashaydi, unga minilmaydi."
+   }
+  }
+ },
+ "d34": {
+  "1": {
+   "s": "The surface of the earth has plates. These plates bump into each other.",
+   "k": "plates, surface of the earth, bump into each other",
+   "e": "Plates - yer yuzasidagi toshli plitalar, ular bir-biriga uriladi.",
+   "w": {
+    "a": "Idishlar zilziladan keyin tushib sinadi, bu plita emas.",
+    "c": "Kosalar matnda yo'q.",
+    "d": "Pol silkinadi, lekin bu plita emas."
+   }
+  },
+  "2": {
+   "s": "These plates bump into each other. Then, there is an earthquake.",
+   "k": "plates bump into each other, earthquake",
+   "e": "Zilzila yer plitalari bir-biriga urilganda sodir bo'ladi.",
+   "w": {
+    "a": "Idishlar sinishi zilzilaning oqibati, sababi emas.",
+    "b": "Uylar qulashi oqibat.",
+    "c": "Poldagi silkinish ham oqibat."
+   }
+  },
+  "3": {
+   "s": "When you feel one, get under a table or desk.",
+   "k": "get under a table or desk",
+   "e": "Zilzilada stol yoki parta ostiga kirish kerak.",
+   "w": {
+    "b": "Daraxt ostida xavfli, matnda yo'q.",
+    "c": "Uy ostiga kirib bo'lmaydi.",
+    "d": "Pol ostiga kirib bo'lmaydi."
+   }
+  },
+  "4": {
+   "s": "Stay calm. Soon, the shaking will stop.",
+   "k": "Stay calm, shaking will stop",
+   "e": "Matnda tinch turish kerakligi aytilgan.",
+   "w": {
+    "a": "Tashqariga chiqish matnda yo'q.",
+    "b": "Yig'lash matnda yo'q.",
+    "d": "Bir-biriga urilish yer plitalariga tegishli, odamlarga emas."
+   }
+  }
+ },
+ "d35": {
+  "1": {
+   "s": "Have you ever seen a cloud that spins? This is a tornado.",
+   "k": "cloud that spins, tornado",
+   "e": "Matnda tornado aylanadigan bulut deb ta'riflangan.",
+   "w": {
+    "a": "Bulut raqs tushmaydi, matnda aytilmagan.",
+    "b": "Bulut yugurmaydi, matnda aytilmagan.",
+    "d": "Yerga uriladi, lekin ta'rifi aylanishdir."
+   }
+  },
+  "2": {
+   "s": "It can blow 300 miles per hour.",
+   "k": "300 miles per hour",
+   "e": "Shamol soatiga 300 milgacha esadi.",
+   "w": {
+    "b": "30 mil juda kam.",
+    "c": "3,000 mil juda ko'p.",
+    "d": "3 mil juda kam."
+   }
+  },
+  "3": {
+   "s": "Most tornadoes happen during spring and summer.",
+   "k": "spring and summer",
+   "e": "Tornadolarning ko'pi bahor va yozda bo'ladi.",
+   "w": {
+    "a": "Qish matnda tilga olinmagan.",
+    "b": "Faqat bahor emas, bahor va yoz.",
+    "c": "Kuz matnda tilga olinmagan."
+   }
+  },
+  "4": {
+   "s": "If a tornado comes to town, go to the safest place you can with an adult.",
+   "k": "safest place, with an adult",
+   "e": "Tornado paytida eng xavfsiz joyga borish kerak.",
+   "w": {
+    "a": "Daraxt xavfli.",
+    "c": "O'yin maydonchasi ochiq, xavfli.",
+    "d": "Chodir tornadoga chidamaydi."
+   }
+  }
+ },
+ "d36": {
+  "1": {
+   "s": "Hurricanes spin around an eye. It is the center.",
+   "k": "spin around an eye, It is the center",
+   "e": "Dovulning eye - uning markazi, u tinch va sokin.",
+   "w": {
+    "a": "Biror narsaga qarash eye so'zining boshqa ma'nosi.",
+    "b": "Yuzdagi ko'z ham boshqa ma'no.",
+    "c": "Dovulning o'zi emas, faqat markazi."
+   }
+  },
+  "2": {
+   "s": "It gets heat and energy from warm water in the ocean.",
+   "k": "heat and energy, warm water in the ocean",
+   "e": "Dovul okeandagi iliq suvdan issiqlik va energiya oladi.",
+   "w": {
+    "a": "Uylar dovulga energiya bermaydi.",
+    "c": "Energiya bo'rondan olinmaydi, bu aylanma gap.",
+    "d": "Ko'z dovulning markazi, energiya manbai emas."
+   }
+  },
+  "3": {
+   "s": "Hurricanes bring a lot of rain and big waves.",
+   "k": "a lot of rain, big waves",
+   "e": "Dovul ko'p yomg'ir va katta to'lqinlar olib keladi.",
+   "w": {
+    "a": "Zilzila matnda tilga olinmagan.",
+    "b": "Tornado matnda tilga olinmagan.",
+    "d": "Daraxtlarni qulatadi, lekin katta daraxt olib kelmaydi."
+   }
+  },
+  "4": {
+   "s": "Stay inside if there is a hurricane. Stay away from glass.",
+   "k": "Stay inside, away from glass",
+   "e": "Dovul paytida uyda qolib, oynadan uzoqda turish kerak.",
+   "w": {
+    "b": "Tashqarida xavfli.",
+    "c": "Serfing xavfli.",
+    "d": "Deraza oyna, undan uzoq turish kerak."
+   }
+  }
+ },
+ "d37": {
+  "1": {
+   "s": "Earthquakes and volcanoes can happen under the sea. They cause a tsunami.",
+   "k": "Earthquakes, volcanoes, cause a tsunami",
+   "e": "Zilzila va vulqonlar dengiz ostida sodir bo'lsa, sunami boshlanadi.",
+   "w": {
+    "a": "Tornado matnda sunami sababi emas.",
+    "b": "Toshlar matnda sabab emas.",
+    "d": "Olov matnda sabab emas."
+   }
+  },
+  "2": {
+   "s": "A tsunami is not just one wave. It is many waves.",
+   "k": "not just one wave, many waves, very big",
+   "e": "Sunami bitta emas, ko'plab katta to'lqinlardan iborat.",
+   "w": {
+    "a": "Bitta kichik to'lqin emas.",
+    "b": "Bitta katta to'lqin emas.",
+    "d": "To'lqinlar kichik emas, juda katta."
+   }
+  },
+  "3": {
+   "s": "Then, ocean waves get very big.",
+   "k": "ocean waves, tsunami, many waves",
+   "e": "Wave bu yerda okeandagi to'lqin, ya'ni suv harakati.",
+   "w": {
+    "b": "Xayrlashish uchun qo'l silkitish boshqa ma'no.",
+    "c": "Egri chiziq ham boshqa ma'no.",
+    "d": "Serfing taxtasi to'lqin emas."
+   }
+  },
+  "4": {
+   "s": "If there is an earthquake, wait until it is safe. Then, move to high ground.",
+   "k": "earthquake, wait, move to high ground",
+   "e": "Sunami xavfida baland joyga ko'chish kerak.",
+   "w": {
+    "a": "Serfing xavfli, matn buni istamaydi.",
+    "b": "Suzish xavfli.",
+    "c": "Suvda suzib yurish xavfli."
+   }
+  }
+ },
+ "d38": {
+  "1": {
+   "s": "Cold and strong wind makes a blizzard.",
+   "k": "Cold and strong wind, blizzard",
+   "e": "Bo'ron sovuq va kuchli shamoldan hosil bo'ladi.",
+   "w": {
+    "a": "Yomg'ir matnda tilga olinmagan.",
+    "b": "To'lqinlar dengizga tegishli, qor bo'roniga emas.",
+    "d": "To'lqinlar qor bo'roniga aloqador emas."
+   }
+  },
+  "2": {
+   "s": "In a blizzard, go home. Stay inside and stay warm.",
+   "k": "stay warm, cold, snow cave",
+   "e": "Qor bo'ronida issiq turish kerak. Shim, kurtka va shapka issiq kiyim.",
+   "w": {
+    "b": "Shim va futbolka yetarli issiq emas.",
+    "c": "Futbolka sovuqdan saqlamaydi.",
+    "d": "Cho'milish kiyimi sovuqda yaramaydi."
+   }
+  },
+  "3": {
+   "s": "Make sure you have a flashlight and a radio with a battery.",
+   "k": "flashlight, radio with a battery",
+   "e": "Bo'ron paytida elektr o'chishi mumkin, shuning uchun chiroq kerak.",
+   "w": {
+    "b": "Snoubord matnda yo'q.",
+    "c": "Chana matnda yo'q.",
+    "d": "Qor to'pi matnda yo'q."
+   }
+  },
+  "4": {
+   "s": "Never eat snow in a blizzard. It will make you even colder!",
+   "k": "Never eat snow, even colder",
+   "e": "Qor yesangiz, sovuqroq bo'lasiz.",
+   "w": {
+    "a": "Isinmaysiz, aksincha sovuqlashasiz.",
+    "b": "Ochlik haqida matnda gap yo'q.",
+    "d": "Uyqu haqida matnda gap yo'q."
+   }
+  }
+ },
+ "d39": {
+  "1": {
+   "s": "Earth follows a big circle around the sun. It takes Earth a year to go all the way around the sun.",
+   "k": "circle around the sun, a year, revolves",
+   "e": "Yer Quyosh atrofida katta doira bo'ylab yuradi.",
+   "w": {
+    "a": "Oy Yer atrofida aylanadi, Yer Oy atrofida emas.",
+    "c": "Yer o'z atrofida emas, Quyosh atrofida aylanishi so'ralgan.",
+    "d": "Ertalab vaqt, aylanish markazi emas."
+   }
+  },
+  "2": {
+   "s": "It takes Earth one day—twenty-four hours—to spin once on its axis.",
+   "k": "one day, twenty-four hours",
+   "e": "Yer o'z o'qi atrofida bir marta aylanishi 24 soat, ya'ni bir kun.",
+   "w": {
+    "a": "Oy 30 kun atrofida, matnda yo'q.",
+    "b": "Yil 365 kun, 24 soat emas.",
+    "d": "Hafta 7 kun."
+   }
+  },
+  "3": {
+   "s": "The sun is bright, so we don’t always see the moon in the day.",
+   "k": "sun is bright, don’t always see the moon",
+   "e": "Quyosh juda yorqin, shuning uchun kunduzi Oy ko'rinmasligi mumkin.",
+   "w": {
+    "a": "Yer yorqin emas, Quyosh yorqin.",
+    "b": "Oy uyatchan emas, bu hazil.",
+    "c": "Sovuq haqida matnda gap yo'q."
+   }
+  },
+  "4": {
+   "s": "It takes Earth a year to go all the way around the sun. It is a long trip of 365 days!",
+   "k": "a year, 365 days",
+   "e": "Yer Quyosh atrofini 365 kunda aylanib chiqadi.",
+   "w": {
+    "a": "Bir kunda Yer o'z o'qi atrofida aylanadi.",
+    "b": "2 yil matnda yo'q.",
+    "d": "24 soat - bir kun, Yerning o'z o'qi atrofida aylanishi."
+   }
+  }
+ },
+ "d40": {
+  "1": {
+   "s": "The word fossil means “dug up.”",
+   "k": "The word fossil means, dug up",
+   "e": "Matnda fossil so'zi 'qazib olingan' degan ma'noni bildirishi aytilgan.",
+   "w": {
+    "a": "Dig it matnda bunday ma'no bermaydi.",
+    "b": "Dinozavr alohida so'z.",
+    "d": "Land - yer, fossil so'zi ma'nosi emas."
+   }
+  },
+  "2": {
+   "s": "People dig up rocks. They hope to find clues to our past.",
+   "k": "dig up rocks, clues to our past",
+   "e": "Odamlar o'tmishimiz haqida ma'lumot topish uchun toshlarni qazishadi.",
+   "w": {
+    "b": "Bir-biriga urish haqida matnda gap yo'q.",
+    "c": "Dinozavrni urish matnda yo'q.",
+    "d": "Oltin haqida matnda gap yo'q."
+   }
+  },
+  "3": {
+   "s": "But they left their bones and shapes behind.",
+   "k": "left their bones, shapes behind, dinosaurs",
+   "e": "Dinozavrlar suyaklari va izlarini qoldirgan.",
+   "w": {
+    "a": "Bolalar haqida gap yo'q.",
+    "c": "Qum haqida gap yo'q.",
+    "d": "O'simliklar dinozavrlar qoldirgani emas."
+   }
+  },
+  "4": {
+   "s": "Do you want a fossil? Go digging!",
+   "k": "want a fossil, Go digging",
+   "e": "Fossil kerak bo'lsa, qazib toping.",
+   "w": {
+    "b": "O'g'irlash matnda yo'q.",
+    "c": "Fossilni yasab bo'lmaydi, u tabiiy hosil bo'ladi.",
+    "d": "O'simlikni ko'mish fossil olish usuli emas."
+   }
+  }
+ }
+}
