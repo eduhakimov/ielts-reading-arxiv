@@ -206,6 +206,20 @@ details.box{min-width:0}details.box>summary{overflow-wrap:anywhere}
 .bank{position:sticky;top:0;z-index:3;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:5px;padding:8px 0;background:var(--card)}.bank button{display:flex;gap:7px;align-items:center;text-align:left;padding:6px 9px;border-radius:10px;font-size:13px;line-height:1.25}.bank b{flex:none;width:20px;height:20px;display:grid;place-content:center;border-radius:6px;background:color-mix(in srgb,var(--tr2) 20%,transparent);color:var(--tr2);font-size:11px}.bank button.used{opacity:.45}
 @media(max-width:919px){.bank{position:static}}
 .wcard .diag{margin:8px 0}.wcard .qt .num{vertical-align:1px}
+/* testlar ro'yxati: har bo'lim alohida, har test o'z kartasida */
+.bar1+.states{margin-top:14px}.states+.chips{margin-top:12px;row-gap:8px}
+.secs,.secs.wide{columns:auto;display:grid;gap:34px;margin-top:26px}
+.secs .sbox{background:none;border:0;box-shadow:none;padding:0;margin:0;overflow:visible;break-inside:auto}
+.secs .sbox header{padding:0 2px 12px;margin-bottom:14px}.secs .sbox header h2{font-size:17px}.secs .sbox h3{margin:18px 2px 10px;font-size:13px}
+.secs .rows,.secs.wide .rows{columns:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:12px}
+.secs .rw{grid-template-columns:38px minmax(0,1fr) auto;gap:14px;min-height:76px;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.secs .rw:hover{background:var(--card2);border-color:var(--acc)}
+.secs .rw>b{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--bg2);text-align:center;padding:0}
+.secs .rw>span{display:grid;gap:3px;font-size:15px;font-weight:700;line-height:1.35;white-space:normal}
+.secs .rw i{font-style:normal;font-size:12px;font-weight:600;color:var(--dim);text-align:left}.secs .rw i:empty{display:none}
+.secs .rw.live i{color:var(--acct)}.secs .rw.part i{color:var(--no)}.secs .rw.fin i{color:var(--ok)}
+.secs .rw .pic{width:62px;height:52px;aspect-ratio:auto!important}.secs .rw .pic svg{width:62px;height:52px}
+.secs .sbox>button{margin:14px 0 0;justify-self:start}
 </style></head><body><header class="site"><button type="button" class="logo" id="logo"><i>BH</i>Reading</button><nav id="tabs"></nav><div class="hdr"><button type="button" class="qbtn" id="qid" aria-label="Qidirish"></button><button type="button" class="ib" id="rang" aria-label="Rang tanlash"></button><button type="button" class="ib" id="tema" aria-label="Yorug' yoki qorong'i rejim"></button></div></header><main id="app"></main><div id="pop" class="pop" hidden></div><div id="tool" class="tool" hidden></div><div id="toast" hidden></div>
 <script id="data" type="application/json">__DATA__</script>
 <script id="dict" type="application/json">__LUGAT__</script>
@@ -751,8 +765,9 @@ function book(bk) {
   const row = t => {
     const a = att(t.id), live = a && a.run === 'on', c = a && score(t, a);
     return el('button', { class: 'rw' + (a ? live ? ' live' : c.ok < t.q.length ? ' part' : ' fin' : ''), title: t.t, onclick: () => go('t' + t.id) },
-      el('b', null, String(t.no || t.id)), el('span', null, t.t),
-      el('i', null, live ? answered(a) + '/' + t.q.length : a ? c.ok + '/' + t.q.length : !t.q.length ? 'matn' : t.full ? "to'liq" : ''));
+      el('b', null, String(t.no || t.id)),
+      el('span', null, t.t, el('i', null, live ? 'davom etmoqda \u00b7 ' + answered(a) + '/' + t.q.length : a ? 'natija ' + c.ok + '/' + t.q.length : !t.q.length ? 'matn' : t.full ? "to'liq matn" : '')),
+      t.im ? picture(t, 'lazy') : '');
   };
   function group(g, name, r, limit) {
     const fin = r.filter(t => att(t.id) && att(t.id).run === 'done').length, open = !limit || more[g] || r.length <= limit + 2, shown = open ? r : r.slice(0, limit);
