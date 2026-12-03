@@ -155,10 +155,26 @@ body.work{overflow:hidden}body.work main{max-width:none;padding:0;margin:0}body.
 h2.sec.tight{margin:18px 0 0}
 .wcard .q{position:relative}.wcard .q h3{padding-right:40px}.wcard .q .flagb{position:absolute;right:8px;top:8px;width:30px;height:30px}.wcard .q .flagb svg{width:15px;height:15px}.wcard .q .flagb.on svg{fill:currentColor}
 .wcard .q>.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(86px,1fr));gap:6px}.wcard .q>.chips button{padding:10px 4px;border-radius:var(--r2);font-size:14px}
+.states{display:flex;flex-wrap:nowrap;overflow-x:auto;max-width:100%;width:max-content;scrollbar-width:none}.states button{flex:none;display:flex;gap:7px;align-items:center}.states small{font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;background:color-mix(in srgb,var(--dim) 18%,transparent)}.states .on small{background:color-mix(in srgb,var(--bg) 25%,transparent)}
+.states+.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:6px}.states+.chips button{flex:none}
+.secs{columns:300px;column-gap:12px;margin-top:10px}.secs.wide{columns:auto}
+.sbox{break-inside:avoid;background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:6px;margin-bottom:12px}
+.sbox header{position:relative;display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:8px 8px 9px;border-bottom:1px solid var(--line);margin-bottom:4px}.sbox header h2{margin:0;font-size:14px}.sbox header small{color:var(--dim);font-size:12px;white-space:nowrap}.sbox header u{position:absolute;left:0;bottom:-1px;height:2px;background:var(--acc)}
+.sbox h3{margin:10px 8px 2px;font-size:12px;color:var(--dim)}.secs.wide .rows{columns:280px;column-gap:10px}.sbox>button{margin:4px 6px 4px}
+.rw{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:8px;align-items:center;width:100%;text-align:left;border:0;background:transparent;border-radius:9px;padding:6px 8px;break-inside:avoid;font-weight:500}.rw:hover{background:var(--bg2)}
+.rw b{font:700 11.5px var(--fd);color:var(--dim);text-align:right}.rw span{font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rw i{font-style:normal;font-size:11.5px;font-weight:700;color:var(--dim)}
+.rw.live{background:color-mix(in srgb,var(--acc) 10%,transparent)}.rw.live b,.rw.live i{color:var(--acct)}.rw.fin b,.rw.fin i{color:var(--ok)}.rw.part b,.rw.part i{color:var(--no)}
+@media(max-width:560px){.rw{padding:10px 8px}.rw span{white-space:normal}}
+.stepper{display:inline-flex;align-items:center;gap:2px;padding:4px;margin-top:10px;background:var(--bg2);border-radius:var(--r2)}.stepper[hidden]{display:none}
+.stepper button{width:34px;height:34px;padding:0;border:0;display:grid;place-content:center;border-radius:calc(var(--r2) - 4px);background:var(--card);font-size:18px;line-height:1}
+.stepper label{display:flex;align-items:baseline;gap:4px;padding:0 8px;cursor:text}.stepper input{width:3.2ch;border:0;background:transparent;padding:0;text-align:right;font:700 16px var(--fd);outline:0}.stepper span{font-size:12.5px;color:var(--dim)}.stepper:focus-within{box-shadow:0 0 0 2px var(--acc)}
+*{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--dim) 35%,transparent) transparent}
 pre.asl{white-space:pre-wrap;font:13.5px/1.55 var(--fb);margin:10px 0 0;overflow-wrap:anywhere}
 details.box{min-width:0}details.box>summary{overflow-wrap:anywhere}
 @media(max-width:919px){.ws .wq{display:flex;overflow-y:auto}.ws .wq .wqs,.ws .wq .wcard,.ws .wq.sheet .wcard,.ws .wq.sheet.all .wcard{flex:none;max-height:none;overflow:visible}.ws .wq .wcard{order:-1;border-top:0;border-bottom:1px solid var(--line)}.ws .wq .wfoot{position:sticky;bottom:0;margin-top:auto;background:var(--card)}}
-@media(max-width:720px){.qbtn span,.qbtn kbd{display:none}.qbtn{width:36px;padding:0;justify-content:center;border-radius:50%}.site .tema{margin:0}}
+@media(max-width:920px){.qbtn span,.qbtn kbd{display:none}.qbtn{width:36px;padding:0;justify-content:center;border-radius:50%}}
+@media(min-width:721px) and (max-width:820px){#tabs button{padding-left:9px;padding-right:9px;font-size:12.5px}}
+@media(max-width:720px){.site .tema{margin:0}}
 </style></head><body><header class="site"><button type="button" class="logo" id="logo"><i>BH</i>Reading</button><nav id="tabs"></nav><div class="hdr"><button type="button" class="qbtn" id="qid" aria-label="Qidirish"></button><button type="button" class="ib" id="rang" aria-label="Rang tanlash"></button><button type="button" class="ib" id="tema" aria-label="Yorug' yoki qorong'i rejim"></button></div></header><main id="app"></main><div id="pop" class="pop" hidden></div><div id="tool" class="tool" hidden></div><div id="toast" hidden></div>
 <script id="data" type="application/json">__DATA__</script>
 <script id="dict" type="application/json">__LUGAT__</script>
@@ -600,32 +616,49 @@ function book(bk) {
     const s = att(t.id), c = s && score(t, s);
     return (ftype === 'all' || key(t) === ftype) && (fmode === 'all' || (fmode === 'new' && !s) || (fmode === 'on' && s && s.run === 'on') || (fmode === 'done' && s && s.run === 'done') || (fmode === 'wrong' && c && c.ok < c.done));
   });
+  const row = t => {
+    const a = att(t.id), live = a && a.run === 'on', c = a && score(t, a);
+    return el('button', { class: 'rw' + (a ? live ? ' live' : c.ok < t.q.length ? ' part' : ' fin' : ''), title: t.t, onclick: () => go('t' + t.id) },
+      el('b', null, String(t.no || t.id)), el('span', null, t.t),
+      el('i', null, live ? answered(a) + '/' + t.q.length : a ? c.ok + '/' + t.q.length : !t.q.length ? 'matn' : t.full ? "to'liq" : ''));
+  };
+  function group(g, name, r, limit) {
+    const fin = r.filter(t => att(t.id) && att(t.id).run === 'done').length, open = !limit || more[g] || r.length <= limit + 2, shown = open ? r : r.slice(0, limit);
+    const subs = !bk.key && open && r[0].sec ? [...new Set(r.map(t => t.sec))] : null;
+    return el('section', { class: 'sbox' }, el('header', null, el('h2', null, name), el('small', null, fin ? fin + ' / ' + r.length : r.length + ' ta'), el('u', { style: 'width:' + fin / r.length * 100 + '%' })),
+      subs ? subs.map(x => el('div', null, el('h3', null, x), el('div', { class: 'rows' }, r.filter(t => t.sec === x).map(row)))) : el('div', { class: 'rows' }, shown.map(row)),
+      limit && r.length > limit + 2 ? btn(more[g] ? "Yig'ish" : 'Yana ' + (r.length - limit) + ' ta', () => { more[g] = !more[g]; fill(); }, 'sm') : '');
+  }
   function fill() {
     list.textContent = '';
-    const rows = pool();
+    const rows = pool(), plain = ftype === 'all' && !filter && fmode === 'all';
     if (!rows.length) { list.append(el('p', { class: 't', style: 'margin-top:16px' }, 'Mos test topilmadi.')); return; }
+    const box = el('div', { class: 'secs' + (bk.key ? '' : ' wide') });
     const full = rows.filter(t => t.full);
-    if (full.length && ftype === 'all' && !filter && fmode === 'all') list.append(el('h2', { class: 'sec' }, "To'liq testlar: matn va savollar bilan", el('small', null, full.length + ' ta')), el('div', { class: 'list' }, full.map(item)));
-    parts.forEach(([g, name], pi) => {
-      const r = rows.filter(t => key(t) === g); if (!r.length) return;
-      const all = more[g] || ftype === g || !!filter || fmode !== 'all';
-      list.append(el('h2', { class: 'sec' }, bk.key ? name : (pi + 1) + '-qism: ' + name, el('small', null, r.length + ' ta')));
-      if (all && r[0].sec && !bk.key) [...new Set(r.map(t => t.sec))].forEach(sec => list.append(el('h3', { class: 'sub' }, sec), el('div', { class: 'list' }, r.filter(t => t.sec === sec).map(item))));
-      else list.append(el('div', { class: 'list' }, (all ? r : r.slice(0, 6)).map(item)));
-      if (r.length > 6 && ftype !== g && !filter && fmode === 'all') list.append(el('div', { class: 'row', style: 'margin-top:8px' }, btn(more[g] ? "Yig'ish" : 'Yana ' + (r.length - 6) + ' ta', () => { more[g] = !more[g]; fill(); }, 'sm')));
+    if (full.length && plain) box.append(group('full', "To'liq testlar: matn va savollar", full, 0));
+    parts.forEach(([g, name]) => {
+      const r = rows.filter(t => key(t) === g);
+      if (r.length) box.append(group(g, name, r, bk.key || ftype === g || filter || fmode !== 'all' ? 0 : 12));
     });
+    list.append(box);
+  }
+  const STATES = [['all', 'Barchasi'], ['new', 'Yangi'], ['on', 'Davom etayotgan'], ['done', 'Yakunlangan'], ['wrong', 'Xatosi bor']];
+  const states = el('div', { class: 'seg states', role: 'group', 'aria-label': 'Holat' });
+  const inState = (t, v) => { const a = att(t.id), c = a && score(t, a); return v === 'all' || (v === 'new' && !a) || (v === 'on' && a && a.run === 'on') || (v === 'done' && a && a.run === 'done') || (v === 'wrong' && c && c.ok < c.done); };
+  function drawStates() {
+    states.textContent = '';
+    STATES.forEach(([v, n]) => states.append(el('button', { type: 'button', class: fmode === v ? 'on' : '', 'aria-pressed': String(fmode === v), onclick: () => { fmode = v; drawStates(); fill(); } }, n, el('small', null, String(mine.filter(t => inState(t, v)).length)))));
   }
   function drawChips() {
     tchips.textContent = '';
-    tchips.append(btn('Barchasi', () => { ftype = 'all'; drawChips(); fill(); }, ftype === 'all' ? 'on' : ''));
-    parts.forEach(([g, name], pi) => tchips.append(btn((pi + 1) + '. ' + name, () => { ftype = g; drawChips(); fill(); }, ftype === g ? 'on' : '')));
+    tchips.append(btn('Hamma bo\'lim', () => { ftype = 'all'; drawChips(); fill(); }, ftype === 'all' ? 'on' : ''));
+    parts.forEach(([g, name]) => tchips.append(btn(name, () => { ftype = g; drawChips(); fill(); }, ftype === g ? 'on' : '')));
   }
   head(bk.name);
-  app.append(el('div', { class: 'row grow' }, el('input', { type: 'search', placeholder: 'Raqam yoki mavzu', value: filter, oninput: e => { filter = e.target.value; fill(); } }),
-      el('select', { 'aria-label': 'Holat', onchange: e => { fmode = e.target.value; fill(); } }, [['all', 'Barcha holat'], ['new', 'Yangi'], ['on', 'Davom etayotgan'], ['done', 'Yakunlangan'], ['wrong', 'Xatosi bor']].map(([v, n]) => el('option', { value: v, selected: fmode === v ? '' : null }, n))),
+  app.append(el('div', { class: 'row grow bar1' }, el('input', { type: 'search', placeholder: 'Raqam yoki mavzu', value: filter, oninput: e => { filter = e.target.value; fill(); } }),
       btn('Tasodifiy', () => rnd(pool())), bk.id === 'ielts' ? btn('Asl matn', () => go('asl')) : ''),
-    tchips, list);
-  drawChips(); fill();
+    states, tchips, list);
+  drawStates(); drawChips(); fill();
 }
 function gallery() {
   head('Rasmlar');
@@ -670,7 +703,11 @@ function intro(t) {
   o.cus = o.lvl === -2 ? 1 : 0;
   const plan = el('p', { class: 't', style: 'margin:6px 0 0;grid-column:1/-1' });
   const modes = el('div', { class: 'modes' }), timeSeg = el('div', { class: 'seg' }), sumEl = el('small'), wrongRow = el('div', { class: 'srow' });
-  const custom = el('input', { type: 'number', min: 1, max: 180, placeholder: 'daqiqa', style: 'width:110px', oninput: e => { o.lvl = -2; o.time = Math.max(0, Math.min(180, Math.round(+e.target.value) || 0)); draw(); } });
+  const setMin = v => { o.lvl = -2; o.time = Math.max(0, Math.min(180, Math.round(+v) || 0)); draw(); };
+  const custom = el('input', { type: 'text', inputmode: 'numeric', maxlength: 3, placeholder: '0', 'aria-label': 'Daqiqa', oninput: e => { e.target.value = e.target.value.replace(/\D/g, ''); setMin(e.target.value); },
+    onkeydown: e => { if (e.key === 'ArrowUp' || e.key === 'ArrowDown') { e.preventDefault(); setMin(Math.max(1, o.time + (e.key === 'ArrowUp' ? 1 : -1))); custom.value = o.time; } } });
+  const stepBtn = (sign, d, name) => el('button', { type: 'button', 'aria-label': name, onclick: () => { setMin(Math.max(1, o.time + d)); custom.value = o.time; } }, sign);
+  const stepper = el('div', { class: 'stepper' }, stepBtn('−', -1, 'Bir daqiqa kamaytirish'), el('label', null, custom, el('span', null, 'daq')), stepBtn('+', 1, "Bir daqiqa qo'shish"));
   const seg = (list, get, set) => { const d = el('div', { class: 'seg' }), r = () => { d.textContent = ''; list.forEach(([v, nm]) => d.append(btn(nm, () => { set(v); r(); draw(); }, get() === v ? 'on' : ''))); }; r(); return d; };
   const YN = [[true, 'Yoqilgan'], [false, "O'chirilgan"]];
   function draw() {
@@ -682,7 +719,7 @@ function intro(t) {
     if (o.mode !== 'exam') timeSeg.append(btn('Vaqtsiz', () => { o.time = 0; o.lvl = -1; o.cus = 0; draw(); }, !o.cus && !o.time ? 'on' : ''));
     PRE.forEach(([nm, m], i) => timeSeg.append(btn(nm + ' · ' + m + ' daq', () => { o.time = m; o.lvl = i; o.cus = 0; draw(); }, !o.cus && o.lvl === i ? 'on' : '')));
     timeSeg.append(btn("O'zim", () => { o.cus = 1; o.lvl = -2; draw(); custom.focus(); }, o.cus ? 'on' : ''));
-    custom.hidden = !o.cus; if (o.cus && document.activeElement !== custom) custom.value = o.time || '';
+    stepper.hidden = !o.cus; if (o.cus && document.activeElement !== custom) custom.value = o.time || '';
     wrongRow.hidden = o.mode === 'exam';
     const b = BUD[o.lvl >= 0 ? o.lvl : 1];
     plan.textContent = 'Reja' + (b.est ? ' (matn hajmi taxminiy)' : '') + ': matnni o‘qish ' + ms(b.read) + ' · savollarni o‘qish ' + ms(b.ques) + ' · javob tanlash ' + ms(b.pick);
@@ -704,7 +741,7 @@ function intro(t) {
       t.px || S.px[t.id] ? '' : el('p', { class: 'hint warn', style: 'margin:0' }, el('small', null, "Passage matni yo'q"), "Bu test arxivida faqat javob va izohlar bor. Matnni pastdagi “Passage matni” bo'limiga qo'ysangiz, savollar yonida o'qiysiz.")),
     el('details', { class: 'box' }, el('summary', null, "Qo'shimcha sozlamalar"),
       el('div', { style: 'margin-top:10px' },
-        el('div', { class: 'srow' }, el('b', null, 'Vaqt'), el('div', { class: 'row' }, timeSeg, custom)),
+        el('div', { class: 'srow' }, el('b', null, 'Vaqt'), el('div', { class: 'row' }, timeSeg, stepper)),
         el('div', { class: 'srow' }, el('b', null, 'Tarjima'), seg(YN, () => o.tr, v => { o.tr = v; })),
         el('div', { class: 'srow' }, el('b', null, 'Sinonimlar'), seg(YN, () => o.syn, v => { o.syn = v; drawWords(); })), wrongRow),
       el('p', { class: 't', style: 'margin:8px 0 0' }, "So'z yordami faqat hozir tanlanadi: test boshlangach o'zgarmaydi. Imtihonda vaqt tugashi bilan test yopiladi.")),

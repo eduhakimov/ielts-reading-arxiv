@@ -36,11 +36,19 @@ for i, page in enumerate(d):
     if not re.search(r"(?m)^Warm-Up \d+", text) or not re.search(r"(?i)story questions", text):
         continue
     lines = [l for l in text.split("\n") if l.strip() and not JUNK.search(l)]
+    page_blocks = page.get_text("blocks")
+    if re.match(r"(?i)story questions", one(lines[0])):      # matn qatlamida savollar sarlavhadan oldin kelgan sahifa
+        k = next(n for n, b in enumerate(page_blocks) if "Teacher Created" in b[4] or "Daily Warm-Ups" in b[4])
+        page_blocks = page_blocks[k:] + page_blocks[:k]
+        text = fix(chr(10).join(b[4] for b in page_blocks if b[6] == 0))
+        lines = [l for l in text.split(chr(10)) if l.strip() and not JUNK.search(l)]
     title = one(lines[0])
+    if title.isupper():
+        title = title.title()
     cat = re.search(r"(?m)^(Nonfiction|Fiction):\s*(.+)$", text)
     num = int(re.search(r"(?m)^Warm-Up (\d+)", text).group(1))
     # matn: sarlavha bilan "Warm-Up" orasidagi bloklar (har blok bitta abzas)
-    blocks = [b for b in page.get_text("blocks") if b[6] == 0]
+    blocks = [b for b in page_blocks if b[6] == 0]
     paras, on = [], False
     for b in blocks:
         t = "\n".join(l for l in fix(b[4]).split("\n") if l.strip() and not JUNK.search(l))
@@ -51,7 +59,7 @@ for i, page in enumerate(d):
         if not on:
             on = True
             rest = t.strip().split("\n", 1)
-            if one(rest[0]) == title:
+            if one(rest[0]).lower() == title.lower():
                 t = rest[1] if len(rest) > 1 else ""
         t = one(re.sub(r"(?<=\w)-\s*\n\s*", "-", t))
         if t:
