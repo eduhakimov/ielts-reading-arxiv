@@ -1,0 +1,91 @@
+===== 1-sahifa =====
+0 
+2
+TEST
+DEVELOPMENT OF THE LONDON 
+UNDERGROUND RAILWAY
+Question 7:
+Answer: FALSE
+Supporting sentence:	 The Metropolitan line, which opened on 10 January 1863, was the world’s first 
+underground railway.
+Keyword:	
+Metropolitan, line, opened, first underground railway
+Keyword location:	
+paragraph 1, lines 1-2
+Explanation:	
+The first two lines of paragraph 1 explains that the Metropolitan line, which was 
+inaugurated on January 10, 1863, was the world’s first underground railway. Nearly 
+40,000 passengers were transported on the inaugural day between Paddington 
+and Farringdon, with the trip taking about 18 minutes. The above lines defines 
+that the other countries had not built underground railways before the Metropolitan 
+line opened. So, the above sentence can be regarded as a FALSE one.
+Question 8:
+Answer: NOT GIVEN
+Explanation:	
+There isn’t any justified information that more people then expected travelled 
+on the first day on the Metropolitan line. So, we can clearly conclude the above 
+sentence to be an invalid one.
+Question 9:
+Answer: TRUE
+Supporting sentence:	 However, smoke and fumes remained a problem, even though ventilation shafts 
+were added to the tunnels.
+Keyword:	
+smoke and fumes, problem, ventilation shafts, tunnels
+Keyword location:	
+paragraph 2, lines 6-7
+Explanation:	
+Lines 6-7 of paragraph 2 states that the route used specially constructed locomotives 
+with water tanks in which steam could be condensed. Ventilation shafts were 
+constructed to the tunnels, but smoke and gases were still an issue. Therefore, 
+the above statement can be considered to be a TRUE one.
+Question 10:
+Answer: TRUE
+Supporting sentence:	 The ‘cut and cover’ method of construction was not an option in this part of the 
+capital.
+Keyword:	
+cut and cover, construction, option, capital
+Keyword location:	
+paragraph 3, line 4
+Explanation:	
+The fourth lines of paragraph 3 explains that the existing subterranean lines formed 
+a ring around the centre of London and expanded to the suburbs. However, it 
+did not cross the capital’s centre. In this area of the city, the “cut and cover” style 
+of building was not a possibility. The only other option was to drill well beneath 
+the surface. So, the above sentence is the TRUE one.
+
+===== 2-sahifa =====
+Question 11:
+Answer: FALSE
+Supporting sentence:	 The carriages were narrow and had tiny windows just below the roof
+Keyword:	
+carriages, narrow, tiny windows, roof
+Keyword location:	
+paragraph 4, lines 6-7
+Explanation:	
+The sixth to seventh lines of paragraph 4 implies that the trains comprised of 
+three carriages and were powered by electric engines. Because it was assumed 
+that passengers would not want to stare out at the tunnel walls, the carriages 
+were small with tiny windows just below the top. Thus, the above statement can 
+be regarded as a FALSE statement.
+Question 12:
+Answer: FALSE
+Supporting sentence:	 Although the City & South London Railway was a great technical achievement, 
+it did not make a profit.
+Keyword:	
+City & South London Railway, technical, achievement, profit
+Keyword location:	
+paragraph 4, lines 9-10
+Explanation:	
+The ninth to tenth lines of paragraph 4 explains that the City & South London 
+Railway was a wonderful technical feat, however it did not earn a profit. The 
+Central London Railway, sometimes known as the Tuppenny Tube, then started 
+running in 1900 utilising brand-new electric locomotives. So, The City & South 
+London Railway was not successful financially. Hence, the given statement can 
+be regarded as a FALSE one.
+Question 13:
+Answer: NOT GIVEN
+Explanation:	
+No information stating that the trains on the Tuppenny Tube always ran on 
+scheduled time has been given in the passage. Hence, the above sentence can 
+be regarded as an invalid one.
+

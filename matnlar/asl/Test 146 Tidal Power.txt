@@ -1,0 +1,60 @@
+===== 1-sahifa =====
+46 
+1
+TEST
+TIDAL POWER
+Question 23:
+Answer: maintenance
+Supporting Sentence:	 the towers will stick out of the water and be lit, warn shipping, and also be 
+designed to be lifted out of the water for maintenance and to clean seaweed 
+from the blades.
+Keyword:	
+tower
+Keyword Location:	
+Section 2, 6th line
+Explanation:	
+the tower used while generating energy from tidal currents generally stick out of 
+the water for many purposes like, it is usually lit to warn other ships from nearing 
+and the purpose of designing is in the way that they must be lifted out of water 
+for the maintenance and cleaning seaweeds from the blades. Hence the correct 
+answer is maintenance.
+Question 24:
+Answer: slow (turning)
+Supporting Sentence:	 Fish and other creatures are thought unlikely to be at risk from the relatively 
+slow-turning blades.
+Keyword:	
+risk
+Keyword Location:	
+Section 2, 4th line
+Explanation:	
+one of the fears that arise while generating energy from the tidal currents is that 
+the fish and other sea creatures may get harmed due to the rotating blades. But 
+these creatures and fish are less likely to be at risk due to the slow speed of 
+rotation of the wheels. Hence the correct answer is slowly turning.
+Question 25:
+Answer: low pressure
+Supporting Sentence:	 One technical difficulty is cavitation, where low pressure behind a turning blade 
+causes air bubbles.
+Keyword:	
+cavitation
+Keyword Location:	
+Section 4, 1st line
+Explanation:	
+generating energy with the help of tidal currents has manifold advantages since 
+it is a renewable source of energy but there is technical difficulty in it and that is 
+cavitation. Due to this cavitation, the low pressure generated behind the turning 
+blade creates an air bubble. Hence the current answer is low pressure.
+Question 26:
+Answer: cavitation
+Supporting Sentence:	 One technical difficulty is cavitation, where low pressure behind a turning blade 
+causes air bubbles.
+Keyword:	
+cavitation
+Keyword Location:	
+Section 4, 1st line
+Explanation:	
+generating energy with the help of tidal currents has manifold advantages since 
+it is a renewable source of energy but there is technical difficulty in it and that is 
+cavitation. Due to this cavitation, the low pressure generated behind the turning 
+blade creates an air bubble. Hence the current answer is cavitation.
+

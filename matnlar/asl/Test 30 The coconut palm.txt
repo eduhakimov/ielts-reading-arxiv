@@ -1,0 +1,73 @@
+===== 1-sahifa =====
+0 
+3
+TEST
+THE COCONUT PALM
+Question 9:
+Answer: False
+Supporting sentence:	 Literally cast onto desert island shores, with little more than sand to grow in and 
+exposed to the full glare of the tropical sun, coconut seeds are able to germinate 
+and root. The air pocket in the seed, created as the endosperm solidifies, protects 
+the embryo.
+Keywords:	
+coconut seeds, germinate
+Keyword Location:	
+3th paragraph, 3rd line
+Explanation:	
+It is clearly mentioned in the 3th paragraph that the coconut seeds need to be 
+exposed to the tropical sun to allow germination to take place. The statement 
+given completely contradicts this information, therefore it’s false.
+Question 10:
+Answer: False
+Supporting sentence:	 16th century trade and human migration patterns reveal that Arab traders and 
+European sailors are likely to have moved coconuts from South and Southeast 
+Asia to Africa and then across the Atlantic to the east coast of America.
+Keywords:	
+coconuts, transported, Asia, America, 16th century
+Keyword Location:	
+Last paragraph, 3rd line
+Explanation:	
+This statement given is false because the exact opposite is predicted in the 
+passage that Arab traders and sailors transported it from Asia to Africa and then 
+to America in the 16th century.
+Question 11:
+Answer: Not Given
+Supporting sentence:	 In America, there are close coconut relatives, but no evidence that coconuts are 
+indigenous.
+Keywords:	
+coconuts, America, coast, east and west coast
+Keyword Location:	
+Last paragraph, 2nd last line
+Explanation:	
+The only thing that is discussed in the passage is about the origin of the coconut, 
+whether it originated in the east or the west coast and the origin is problematic. 
+There is no information given or comparison made about the type of coconut 
+found in both the coasts.
+Question 12:
+Answer: True
+Supporting sentence:	 In Asia, there is a large degree of coconut diversity and evidence of millennia of 
+human use – but there are no relatives growing in the wild.
+Keywords:	
+coconuts, Asia, cultivated
+Keyword Location:	
+Last paragraph, 3rd last line
+Explanation:	
+It is explicitly mentioned in the passage that the variety of coconuts found in Asia 
+are diversified and none grows in the wild, which means that they are cultivated 
+and not naturally growing out of nowhere. Hence the statement is true.
+
+===== 2-sahifa =====
+Question 13:
+Answer: Not Given
+Supporting sentence:	 In America, there are close coconut relatives, but no evidence that coconuts are 
+indigenous. These problems have led to the intriguing suggestion that coconuts 
+originated on coral islands in the Pacific and were dispersed from there.
+Keywords:	
+coconuts, cultivated, different ways, America, the pacific
+Keyword Location:	
+Last paragraph, last few lines
+Explanation:	
+The only reason the Pacific is mentioned in the passage is to make a suggestion 
+about the origin of coconuts. Nothing can be said about the methods in which 
+they were cultivated in America and the Pacific.
+

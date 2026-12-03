@@ -1,0 +1,75 @@
+===== 1-sahifa =====
+74 
+1
+TEST
+ARTIFICIAL ARTIST
+Question 32:
+Answer: D
+Supporting Sentence:	 Researchers like Colton don’t believe it is right to measure machine creativity 
+directly to that of humans who ‘have had millennia to develop our skills
+Keywords:	
+machine, creativity
+Keyword Location:	
+para 5, lines 1-2
+Explanation:	
+this sentence from the paragraph means that Compare the artistic achievements 
+of man and machine
+Question 33:
+Answer: A
+Supporting Sentence:	 Audiences were moved to tears, … and condemned him for his deliberately 
+vague explanation of how the software worked
+Keywords:	
+Audiences, software
+Keyword Location:	
+Para 5, 6-8
+Explanation:	
+this can be explained as per the passage that Create works that can’t be distinguished 
+by a maker and a machine
+Question 34:
+Answer: E
+Supporting Sentence:	 Some, such as Wiggins, have blasted Cope’s work as pseudoscience, and 
+condemned him for his deliberately vague explanation of how the software worked
+Keywords:	
+pseudoscience, software
+Keyword Location:	
+Para 5, lines 8-10
+Explanation:	
+it condemned the work of pseudoscience which Reveal the details of this computer 
+program
+Question 35:
+Answer: C
+Supporting Sentence:	 Meanwhile, Douglas Hofstadter of Indiana University said EMI created replicas 
+which still rely completely on the original artist’s creative impulses
+Keywords:	
+replicas, creative impulses
+Keyword Location:	
+Para 5, ine 9-10
+Explanation:	
+this implies that Doughlas Hofstadter created works based entirely on the author’s 
+imagination
+Question 36:
+Answer: G
+Supporting Sentence:	 When audiences found out the truth they were often outraged with Cope, and 
+one music lover even tried to punch him
+
+===== 2-sahifa =====
+Keywords:	
+audiences, music
+Keyword Location:	
+Para 5, last lines
+Explanation:	
+the truth that the audiences found out was that they discovered that the work 
+was machine-generated
+Question 37:
+Answer: B
+Supporting Sentence:	 He asked both expert musicians and non-experts to assess six compositions. 
+The participants weren’t told beforehand whether the tunes were composed by 
+humans or computers
+Keywords:	
+musicians, compositions
+Keyword Location:	
+para 6, lines 3-5
+Explanation:	
+the participants were not told from before that find out if the work was created 
+by a person or a computer program.
+

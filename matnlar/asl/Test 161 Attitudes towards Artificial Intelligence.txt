@@ -1,0 +1,60 @@
+===== 1-sahifa =====
+61 
+1
+TEST
+ATTITUDES TOWARDS ARTIFICIAL INTELLIGENCE
+Question 36:
+Answer: No
+Supporting Sentence:	 people from a range of backgrounds were given various sci-fi films about AI to 
+watch and then asked questions about automation
+Keyword :	
+sci-fi films, watch, questions, background
+Keyword Location:	
+paragraph D, line 1-2
+Explanation:	
+According to paragraph D, a recent study involved showing several sci-fi movies 
+on AI to participants from a variety of backgrounds. After that, questions concerning 
+everyday automation followed. The participants’ perspectives were observed to 
+become polarised just by watching a movie portrayal of our technological future.
+Question 37:
+Answer: Not Given
+Explanation:	
+The passage doesn’t contain the relevant information regarding the statement.
+Question 38:
+Answer: Yes
+Supporting Sentence:	 refusing to accept the advantages offered by AI could place a large group of 
+people at a serious disadvantage.
+Keyword :	
+refusing, disadvantage, advantage, people
+Keyword Location:	
+paragraph D, last line
+Explanation:	
+As per paragraph D, as artificial intelligence (AI) is depicted more and more in 
+media and entertainment, this could cause a rift in society. Rift could be between 
+those who support AI and those who oppose it. More importantly, rejecting the 
+benefits that AI offers could severely disadvantage a significant number of people.
+Question 39:
+Answer: No
+Supporting Sentence:	 previous experience with AI can significantly improve people’s opinions about 
+the technology
+Keyword :	
+previous experience, improve opinion, people
+Keyword Location:	
+paragraph E, line 1
+Explanation:	
+Being familiar with AI beforehand can greatly enhance people’s perceptions of 
+the technology, according to paragraph E. Evidence also implies that you trust 
+other technology more the more you use them, including the internet.
+Question 40:
+Answer: Yes
+Supporting Sentence:	 people are given a degree of responsibility for how they are implemented, they 
+will be more willing to accept AI into their lives.
+Keyword:	
+responsibility, implemented, willing, to accept
+Keyword Location:	
+paragraph F, last lines
+Explanation:	
+The complex internal workings of AI systems are not necessary for understanding, 
+as stated in paragraph F. However, humans will be more open to incorporating 
+AI into their life if they are given some control over how it is done.
+

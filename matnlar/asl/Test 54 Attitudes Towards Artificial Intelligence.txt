@@ -1,0 +1,91 @@
+===== 1-sahifa =====
+4 
+5
+TEST
+ATTITUDES TOWARDS ARTIFICIAL INTELLIGENCE
+Question 27: Section A
+Answer: iii
+Supporting Sentence:	 police forces are using it to map when and where crime is likely to occur. Doctors 
+can use it to predict when a patient is most likely to have a heart attack or stroke. 
+Researchers are even trying to give AI imagination so it can plan for unexpected 
+consequences
+Keyword :	
+police forces, doctors, researchers, uses, trying
+Keyword Location:	
+paragraph A, first 4 lines
+Explanation:	
+The future can already be predicted by artificial intelligence, according to paragraph 
+A. It is being used by police forces to map potential crime hotspots and times. 
+It can be used by doctors to forecast a patient’s risk of having a heart attack or 
+stroke. In order for AI to prepare for unexpected outcomes, researchers are even 
+attempting to give it imagination.
+Question 28: Section B
+Answer: vi
+Supporting Sentence:	 telling them what they already knew, and these recommendations did not change 
+the actual treatment
+Keyword :	
+already know, recommendation, treatment, change
+Keyword Location:	
+paragraph B, line 8
+Explanation:	
+The supercomputer was merely confirming what they already knew, according 
+to paragraph B. These suggestions had no effect on how the condition was 
+handled. However, doctors would often decide that Watson lacked competence 
+if he produced a proposal that was at odds with the experts’ viewpoint.
+Question 29: Section C
+Answer: ii
+Supporting Sentence:	 Trust in other people is often based on our understanding of how others think 
+and having experience of their reliability
+Keyword :	
+trust, people, understanding, experience, reliability
+Keyword Location:	
+paragraph C, line 2-3
+Explanation:	
+According to paragraph C, we frequently rely our trust in other people on our 
+knowledge of how they think and our own experiences with their dependability. 
+This promotes a psychological sense of security. Contrarily, AI is a relatively new 
+and uncharted territory for most people.
+Question 30: Section D
+Answer: i
+Supporting Sentence:	 simply watching a cinematic vision of our technological future polarised the 
+participants’ attitudes. Optimists became more extreme in their enthusiasm for 
+AI and sceptics became even more guarded
+Keyword :	
+polarised, attitude, optimists, sceptics
+
+===== 2-sahifa =====
+Keyword Location:	
+paragraph D, line 4-6
+Explanation:	
+The participants’ perspectives were polarised, according to paragraph D, only 
+by witnessing a cinematic portrayal of our technological future. The enthusiasm 
+for AI among optimists grew more fervent. Even more circumspect were the 
+sceptics. This shows that people use pertinent information about AI to reinforce 
+their preexisting beliefs in a biassed way.
+Question 31: Section E
+Answer: vii
+Supporting Sentence:	 the more you use other technologies such as the internet, the more you trust 
+them
+Keyword :	
+use, technologies, internet, trust
+Keyword Location:	
+paragraph E, line 4
+Explanation:	
+Being familiar with AI beforehand can greatly enhance people’s perceptions of 
+the technology, according to paragraph E. Evidence also implies that you trust 
+other technology more the more you use them, including the internet. Learning 
+more about the algorithms that AI employs and the functions they perform may 
+be another approach.
+Question 32: Section F
+Answer: v
+Supporting Sentence:	 more satisfied with its decisions, more likely to believe it was superior and more 
+likely to use it in the future
+Keyword :	
+satisfied, superior, use, future
+Keyword Location:	
+paragraph F, line 4
+Explanation:	
+According to paragraph F, when given the option to modestly alter an algorithm, 
+consumers felt more confident in its judgements. They had a higher propensity 
+to regard it as superior and to apply it going forward.
+

@@ -1,0 +1,65 @@
+===== 1-sahifa =====
+02 
+1
+TEST
+WHEN EVOLUTION RUNS BACKWARDS
+Question 27:
+Answer: C
+Supporting sentence:	 Early 20th-century biologists came to a similar conclusion, though they qualified 
+it in terms of probability, stating that there is no reason why evolution cannot run 
+backward -it is just very unlikely.
+Keywords:	
+theory, Louis Dollo
+Keyword Location:	
+Paragraph 3, 3rd line
+Explanation:	
+This is the correct option because Dollo’s theory was re-modified in the 20th 
+century to reach the same conclusion, is what is given in the passage.
+Question 28:
+Answer: D
+Supporting sentence:	 Explorer Roy Chapman Andrews argued at the time that the whale must be a 
+throwback to a land-living ancestor.
+Keywords:	
+humpback whale, Vancouver Island
+Keyword Location:	
+Paragraph 4, 4th line
+Explanation:	
+This is the correct answer because some unusual lost traits were believed to 
+have resurfaced in humpback whales.
+Question 29:
+Answer: C
+Supporting sentence:	 If these silent genes are somehow switched back on, they argued, long-lost traits 
+could reappear.
+Keywords:	
+silent genes
+Keyword Location:	
+Paragraph 5, last line
+Explanation:	
+This is the correct answer because silent genes are those genes that can lead 
+to features and traits which have long disappeared or stayed dormant.
+Question 30:
+Answer: B
+Supporting sentence:	 As a possible example, the team pointed to the mole salamanders of Mexico 
+and California
+Keywords:	
+mole salamander
+Keyword Location:	
+Paragraph 6, 1st line
+Explanation:	
+This mole salamander was used to back Raff’s theory with an example.
+Question 31:
+Answer: A
+Supporting sentence:	 According to his analysis of the Bachia family tree, the toed species re-evolved 
+toes from toeless ancestors and, what is more, digit loss and gain have occurred 
+on more than one occasion over tens of millions of years.
+
+===== 2-sahifa =====
+Keywords:	
+Wagner’s claim
+Keyword Location:	
+Paragraph 8, last line
+Explanation:	
+This is the correct option because the research was able to find out that toed 
+species came from toeless ancestors i.e. a feature that appeared in the next 
+generation.
+

@@ -1,0 +1,45 @@
+===== 1-sahifa =====
+6 
+3
+TEST
+RESEARCH USING TWINS
+Question 1:
+Answer: False
+Supporting sentence:	 Any differences between them - one twin having younger looking skin, for example 
+- must be due to environmental factors such as less time spent in the sun.
+Keywords:	
+twins, differences, younger looking skin.
+Keyword Location:	
+1st paragraph, 3rd line.
+Explanation:	
+The difference in the appearance of the skin of two twins is not caused by 
+genetics, it is rather caused by environmental factors and their living conditions. 
+For instance, if one twin’s skin looks younger compared to the other twin, it may 
+be due to the other twin spending less time in the sun.
+Question 2:
+Answer: Not given
+Explanation:	
+In terms of the risk of developing certain illnesses, the writer only compares 
+identical twins with fraternal twins (at the end of paragraph 2), he does not make 
+a comparison between twins and non-twins.
+Question 3:
+Answer: Not given
+Explanation:	
+In this passage, the writer does not mention whether Bouchard advertised in 
+newspapers for twins who had been separated at birth or not. In paragraph 4, 
+we are only told that 137 sets of twins visited his laboratory.
+Question 4:
+Answer: True
+Supporting sentence:	 … nature and nurture are not the only elemental forces at work. According to 
+a recent field called epigenetics, there is a third factor also in play, one that in 
+some cases serves as a bridge between the environment and our genes..
+Keywords:	
+Epigenetic process, researchers, chemical reactions, third component.
+Keyword Location:	
+6th paragraph.
+Explanation:	
+In the previous paragraphs, genetic and environmental processes (nature and 
+nurture) have been explained. Now, in paragraph 6 this line means that the 
+epigenetic process works as a bridge between those two processes. It means 
+it is neither a genetic process nor an environmental process.
+

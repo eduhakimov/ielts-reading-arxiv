@@ -1,0 +1,43 @@
+===== 1-sahifa =====
+49 
+1
+TEST
+WHAT’S SO FUNNY
+Question 21:
+Answer: Problem-solving
+Supporting Sentence:	 His scans showed that at the beginning of a joke the listener’$ prefrontal cortex 
+lit up, particularly the right prefrontal believed to be critical for problem-solving.
+Keywords:	
+Right, prefrontal cortex, lights up, area, linked to
+Keywords location:	
+Paragraph 8, Line 3-4
+Explanation:	
+In paragraph 8, Goel used a brain scanner to show that the listener’s ‘prefrontal 
+cortex lit up’ at the start of a joke, particularly ‘the right prefrontal,’ which is thought 
+to be ‘critical for problem-solving.’
+Question 22:
+Answer: Temporal lobes
+Supporting Sentence:	 But there was also activity in the temporal lobes at the side of the head (consistent 
+with attempts to rouse stored knowledge) and in many other brain areas.
+Keywords:	
+become, active, too
+Keywords location:	
+Paragraph 8, Line 4-5
+Explanation:	
+Paragraph 8 points out that there was also ‘activity in the temporal lobes at the 
+side of the head and in many other brain areas when there were consistent 
+attempts to reuse stored knowledge.
+Question 23:
+Answer: evaluating information
+Supporting Sentence:	 Then when the punchline arrived, a new area sprang to life -the orbital prefrontal 
+cortex. This patch of brain tucked behind the orbits of the eyes is associated with 
+evaluating information.
+Keywords:	
+Orbital prefrontal cortex., activated, involved with
+Keywords location:	
+Paragraph 8, Line 6-8
+Explanation:	
+Paragraph 8 states that when the punchline arrived, a ‘new area sprang to life’ 
+-the ‘orbital prefrontal cortex. ‘This patch of the brain’ (orbital prefrontal cortex) 
+is ‘associated with evaluating information.
+

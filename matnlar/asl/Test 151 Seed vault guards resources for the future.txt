@@ -1,0 +1,82 @@
+===== 1-sahifa =====
+51 
+1
+TEST
+SEED VAULT GUARDS RESOURCES FOR THE FUTURE
+Question 1:
+Answer: Mirrors
+Supporting Sentence:	 A work of art will make the vault visible for miles with reflective sheets of steel 
+and mirrors which form an installation acting as a beacon.
+Explanation:	
+It is stated in the passage that the work of art will make the vault visible for miles 
+with Reflective sheets of steel & mirrors which form an installation acting as a 
+beacon.
+Keyword:	
+Steel sheets, vault, installation
+Keyword Location:	
+4th paragraph, 2nd line.
+Question 2:
+Answer: 93.3 Meters
+Supporting Sentence:	 At 93.3 metres in length, it connects the 26-metre long entrance building to the 
+three vaults
+Explanation:	
+The passage mentions that a long corridor at 93.3 meters in length, connects 
+the 26-meter-long entrance building to the three vaults, each of which extends 
+27 meters into the mountains.
+Keyword:	
+Long corridor, mountain, three vaults.
+Keyword location:	
+3rd paragraph. 2nd line.
+Question 3:
+Answer: Office
+Supporting Sentence:	 The oilier room is an office which can be heated to provide comfortable working 
+conditions for those who will make an inventory of the samples in and out of the 
+vault.
+Explanation:	
+The passage clearly mentions that the oiler room is an office which is heated 
+to provide comfortable working conditions who will make an inventory of the 
+samples in & out of the vault.
+Keyword:	
+Oiler room, inventory.
+Keyword location:	
+3rd paragraph, last line.
+Question 4:
+Answer: Electrical current
+Supporting Sentence:	 One is a transformer room to which only the power company officials have access 
+– this houses the equipment needed to transform the incoming electrical current 
+down to 220 volts.
+Explanation:	
+The passage mentions that there is a transformer room to which only power 
+company officials have access, this room houses the equipment needed to 
+transform the incoming Electrical current down to 220 volts.
+Keyword:	
+Transformer room, company officials.
+Keyword location:	
+3rd paragraph, 4th line.
+
+===== 2-sahifa =====
+Question 5:
+Answer: An Airlock
+Supporting Sentence:	 Anyone seeking access to the seeds has to pass through four locked doors: the 
+heavy steel entrance doors...
+Explanation:	
+The passage mentions that anyone seeking access to the seeds has to pass through 
+four locked doors: the heavy steel entrance doors, a second door approximately 
+90 metres down the tunnel and finally the two keyed doors separated by an 
+airlock, from which it is possible to proceed directly into the seed vaults
+Keyword:	
+Entrance doors, locked doors, seed vaults.
+Keyword location:	
+4th paragraph, 1st line
+Question 6:
+Answer: Moisture
+Supporting Sentence:	 The seeds are placed in scaled boxes and stored on shelves in the vaults.
+Explanation:	
+The passage mentions that the seeds are placed in scaled boxes and stored on 
+shelves in the vaults. The minimal moisture level and low temperature ensure 
+low metabolic activity.
+Keyword:	
+shelves, scaled boxes, temperature
+Keyword location:	
+2nd paragraph, 3rd line.
+

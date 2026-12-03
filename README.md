@@ -31,3 +31,13 @@ Qayta yig'ish tartibi: kitob_dwu.py, ajrat.py, lugat.py, qurish.py.
 - `python -I tools/rasm_dwu.py` kitob PDF ichidagi vektor rasmlarni `data/dwu_rasm.json` va `resurs-rasm.js` ga chiqaradi (resurs.html yonida turishi kerak, kerak bo'lganda yuklanadi). Keyin `tools/qurish.py`.
 - Dizayn asosiy sayt (eduhakimov.github.io) tokenlari bilan: Manrope/Unbounded, to'q sariq urg'u, yuqori menyu (telefonda pastki panel).
 - Imtihon rejimida nusxalash, qo'yish, o'ng tugma yopiq; oynadan chiqilsa matn to'siladi. Brauzer ekran tasvirini to'liq taqiqlay olmaydi.
+
+## To'liq testlar, asl matn va test oynasi
+
+- `tools/kitob_ielts.py` Thematic kitobi parchasidan 13 ta testning passage, savol varag'i, savol va diagrammalarini `data/ielts_matn.json` va `matnlar/ielts-toliq/` ga oladi. Test 186, 36-savol javobi arxivdagi yopishib qolgan izohdan tozalangan.
+- `tools/matn_asl.py` barcha PDF matnini tahrirlamasdan `matnlar/asl/` va `resurs-kitob.js` ga chiqaradi (saytda IELTS kitobi ichida "Asl matn"). 4 ta javob varaqasi skan, ularda matn yo'q.
+- Qayta yig'ish tartibi: kitob_dwu.py, ajrat.py, rasm_dwu.py, kitob_ielts.py, matn_asl.py, lugat.py, qurish.py.
+- `resurs.html`, `resurs-rasm.js`, `resurs-kitob.js` bitta papkada turishi kerak.
+- Test oynasi: matn va savol yonma-yon, qaydlar, palitra, vaqt taqsimoti (matn, savol, variant). Vaqt o'lchovi kursor/barmoq turgan sohaga qarab taxminiy.
+- Bosh sahifa: tugallanmagan testlar, Daily Warm-Up ikki kitob (Nonfiction, Fiction); tepada qidiruv ("/"), palitra va yorug'/qorong'i rejim (asosiy sayt bilan umumiy kalitlar); so'z oynasida yulduzcha va audio talaffuz.
+

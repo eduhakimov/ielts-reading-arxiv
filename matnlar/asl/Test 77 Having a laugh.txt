@@ -1,0 +1,73 @@
+===== 1-sahifa =====
+7 
+7
+TEST
+HAVING A LAUGH
+Question 32:
+Answer: F
+Supporting Sentence:	 The students then were randomly assigned to watch a video clip eliciting either 
+humour, contentment, or neutral feelings.
+Keyword:	
+humour, contentment, neutral feelings
+Keyword Location:	
+Para 2, lines 7-8
+Explanation:	
+In one study at Australian National University, randomly chosen groups of participants 
+were shown one of three videos. Each of them were designed to generate a 
+different kind of emotion.
+Question 33:
+Answer: H
+Supporting Sentence:	 Students who had watched the Mr. Bean video ended up spending significantly 
+more time working on the task, making twice as many predictions as the other 
+two groups
+Keyword:	
+Mr. Bean video
+Keyword Location:	
+Para 3, last lines
+Explanation:	
+When all participants were then given a deliberately frustrating task to do, it was 
+found that those who had watched the amusing video persisted with the task 
+for longer. They tried harder to accomplish the task than either of the other two 
+groups.
+Question 34:
+Answer: C
+Supporting Sentence:	 Again, participants who watched the humorous video spent significantly more 
+time working on this tedious task and completed more questions correctly than 
+did the students in either of the other groups
+Keyword:	
+participants, video, tedious task
+Keyword Location:	
+Para 4, last 3 lines
+Explanation:	
+A second study in which participants were asked to perform a particularly boring 
+task produced similar results.
+Question 35:
+Answer: D
+Supporting Sentence:	 Another study, conducted by David Cheng and Lu Wang of Australian National 
+University, was based on the hypothesis that humour might provide a respite 
+from tedious situations in the workplace. This ‘mental break’ might facilitate the 
+replenishment of mental resources.
+Keyword:	
+humour, tedious
+Keyword Location:	
+Para 2, lines 1-4
+Explanation:	
+According to researchers David Cheng and Lu Wang, these findings suggest 
+that humour not only reduces anxiety and helps build social connections
+
+===== 2-sahifa =====
+Question 36:
+Answer: E
+Supporting Sentence:	 This ‘mental break’ might facilitate the replenishment of mental resources. To 
+test this theory, the researchers recruited 74 business students, ostensibly for 
+an experiment on perception. First, the students performed a tedious task in 
+which they had to cross out every instance of the letter ‘e’ over two pages of 
+text. The students then were randomly assigned to watch a video clip eliciting 
+either humour, contentment, or neutral feelings.
+Keyword:	
+researchers, ostensibly, tedious task
+Keyword Location:	
+Para 6, lines 2-6
+Explanation:	
+it may also have a stimulating Effect on the body and mind.
+

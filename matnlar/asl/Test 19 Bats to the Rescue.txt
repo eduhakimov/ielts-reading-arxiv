@@ -1,0 +1,79 @@
+===== 1-sahifa =====
+9 
+1
+TEST
+BATS TO THE RESCUE
+Question 1:
+Answer: False
+Supporting Sentence:	 Much of this destruction is fuelled by the cultivation of the country’s main staple 
+crop: rice.
+Keywords:	
+fuelled, by the cultivation
+Keyword Location:	
+Paragraph 1, lines 3-4
+Explanation:	
+The first paragraph states that at a rate of 1% per year, Madagascar’s forests are 
+being turned into agricultural land. Rice cultivation, which is the main staple crop 
+in the nation, is a major contributor to this destruction. And a major contributing 
+factor to this destruction is the fact that insect pests are decimating a significant 
+portion of the food produced by the area’s subsistence farmers, forcing them 
+to clear forest to make room for new paddy fields. This implies that forests are 
+being destroyed mainly by the cultivation of rice. The given statement does not 
+correspond to the information in the first paragraph and therefore it is false.
+Question 2:
+Answer: False
+Supporting Sentence:	 In fact, some of the island’s insectivorous bats are currently thriving
+Keywords:	
+insectivorous bats, currently thriving
+Keyword Location:	
+Paragraph 1, line 7
+Explanation:	
+According to the first paragraph , not all species on the island are suffering as a 
+result of the destruction of the forests, which has resulted in catastrophic habitat 
+loss and biodiversity loss. In fact, some of the insectivorous bats on the island 
+are currently thriving, which has significant implications for both farmers and 
+environmentalists. This implies insectivorous bats are only thriving because of 
+their devastating habitat. They do not affect them. The given statement contradicts 
+and is therefore a false statement.
+Question 3:
+Answer: Not given
+Explanation:	
+In the second paragraph, the writer mentioned that Ricardo Rocha carried out 
+studies of bats, but there is no information that he carried out all these studies 
+in different part of the world.
+Question 4:
+Answer: True
+Supporting Sentence:	 Rocha found that several species of indigenous bats are taking advantage of 
+habitat modification
+Keywords:	
+indigenous bats, advantage, habitat modification
+Keyword Location:	
+Paragraph 4, lines 1-2
+Explanation:	
+The given statement is true as it can correspond to the supporting sentence. 
+The fourth paragraph states that Rocha discovered that several indigenous bat 
+species are utilizing habitat modification to hunt insects swarming above the 
+
+===== 2-sahifa =====
+nation’s rice fields. Rocha is a co-leader of an international team of scientists. 
+This implies that habitat modification only made the life of indigenous bats better.
+Question 5:
+Answer: Not given
+Explanation:	
+Different species of indigenous bats are mentioned in last two line of 4th paragraph 
+but the writer has not mentioned any information about common or uncommon 
+species.
+Question 6:
+Answer: True
+Supporting Sentence:	 We found that six species of bat are preying on rice pests, including the paddy 
+swarming caterpillar and grass webworm
+Keywords:	
+species of bat, preying on, rice pests, paddy swarming caterpillar, grass webworm
+Keyword Location:	
+Paragraph 5, lines 2-3
+Explanation:	
+The fifth paragraph states that a study revealed that bats feed on rice pests, that 
+includes the paddy swarming caterpillar and grass webworm. This does mean 
+that bats feed on paddy swarming caterpillars and grass webworms. Therefore 
+the given statement is true.
+

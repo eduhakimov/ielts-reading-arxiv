@@ -1,0 +1,29 @@
+===== 1-sahifa =====
+56 
+1
+TEST
+FRUITFUL DRINKING
+Question 6:
+Answer: sensor
+Supporting Sentence:	 At the heart of the system is an electronic sensor that clips onto a plant leafy 
+and measure its thickness to an accuracy of 1 micrometer.
+Keyword Location:	
+Paragraph 2, lines 1-2
+Question 7:
+Answer: thickness
+Supporting Sentence:	 At the heart of the system is an electronic sensor that clips onto a plant leafy 
+and measure its thickness to an accuracy of 1 micrometer.
+Keyword Location:	
+Paragraph 2, lines 1-2
+Question 8:
+Answer: computer
+Supporting Sentence:	 The moving plate is connected to a small computer that regulates the voltage in 
+an electronically circuit the plate moves causing a change in the voltage.
+Keyword Location:	
+Paragraph 3, lines 2-4
+Question 9:
+Answer: processor
+Supporting Sentence:	 This signal is fed to a processor that adjusts the plant’s water supply.
+Keyword Location:	
+Paragraph 3, last line
+

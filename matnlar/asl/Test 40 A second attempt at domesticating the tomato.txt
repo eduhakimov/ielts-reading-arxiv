@@ -1,0 +1,63 @@
+===== 1-sahifa =====
+0 
+4
+TEST
+A SECOND ATTEMPT AT 
+DOMESTICATING THE TOMATO
+Question 14:
+Answer: C
+Supporting Sentence:	 The team in China re-domesticated several strains of wild tomatoes with desirable 
+traits lost in domesticated tomatoes. In this way they managed to create a strain 
+resistant to a common disease called bacterial spot race, which can devastate 
+yields. They also created another strain that is more salt tolerant – and has higher 
+levels of vitamin C.
+Keyword :	
+Reference, type of tomato, resist dangerous infection
+Keyword Location:	
+Section C, last paragraph
+Question 15:
+Answer: B
+Supporting Sentence:	 But every time a single plant with a mutation is taken from a larger population for 
+breeding, much genetic diversity is lost. And sometimes the desirable mutations 
+come with less desirable traits. For instance, the tomato strains grown for 
+supermarkets have lost much of their flavour.
+Keyword :	
+Problems, focusing on, certain type of tomato
+Keyword Location:	
+Section B, 2nd paragraph
+Question 16:
+Answer: E
+Supporting Sentence:	 This approach could boost the use of many obscure plants, says Jonathan 
+Jones of the Sainsbury Lab in the UK. But it will be hard for new foods to grow 
+so popular with farmers and consumers that they become new staple crops, he 
+thinks. The three teams already have their eye on other plants that could be 
+‘catapulted into the mainstream’, including foxtail, oat-grass and cowpea. By 
+choosing wild plants that are drought or heat tolerant, says Gao, we could create 
+crops that will thrive even as the planet warms.
+Keyword :	
+Examples of plants, not cultivated, useful food sources
+Keyword Location:	
+Section E, 1st & 2nd paragraph
+Question 17:
+Answer: A
+Supporting Sentence:	 It took at least 3,000 years for humans to learn how to domesticate the wild tomato 
+and cultivate it for food. Now two separate teams in Brazil and China have done 
+it all over again in less than three years. And they have done it better in some 
+ways, as the re-domesticated tomatoes are more nutritious than the ones we 
+eat at present.
+Keyword :	
+comparison, early domestication, tomato, recent research
+Keyword Location:	
+paragraph A, 1st paragraph
+
+===== 2-sahifa =====
+Question 18:
+Answer: C
+Supporting Sentence:	 Kudla’s team made six changes altogether. For instance, they tripled the size 
+of fruit by editing a gene called FRUIT WEIGHT, and increased the number of 
+tomatoes per truss by editing another called MULTIFLORA.
+Keyword :	
+Personal reaction, flavour of tomato, genetically edited
+Keyword Location:	
+paragraph C, 1st three lines
+

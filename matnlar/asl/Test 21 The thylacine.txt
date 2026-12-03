@@ -1,0 +1,82 @@
+===== 1-sahifa =====
+1 
+2
+TEST
+THE THYLACINE
+Question 6:
+Answer: TRUE
+Supporting sentence:	 The dramatic decline of the thylacine in Tasmania, which began in the 1830s 
+and continued for a century, is generally attributed to the relentless efforts of 
+sheep farmers and bounty hunters** with shotguns. 
+Keyword:	
+number of thylacines, killed, 1830s
+Keyword location:	
+paragraph 2, lines 1-3
+Explanation:	
+They were killing by the farmers. That killing mission starts from 1830s.
+Question 7:
+Answer: FALSE
+Supporting sentence:	 There was only one successful attempt to breed a thylacine in captivity, at Melbourne 
+Zoo in 1899. 
+Keyword:	
+several thycalines, born, zoos, 1800s
+Keyword location:	
+paragraph 3, lines 1-2
+Explanation:	
+Only one thylacine was born in the zoo. Not several thyclacines were born in the 
+capacity.
+Question 8:
+Answer: NOT GIVEN
+Explanation:	
+Although John Gould’s prediction about thyclacine is discussed in paragraph 3 
+but there is no information about any biologist.
+Question 9:
+Answer: FALSE
+Supporting sentence:	 However, there seems to have been little public pressure to preserve the thylacine, 
+nor was much concern expressed by scientists at the decline of this species in 
+the decades that followed.
+Keyword:	
+early 1900s, scientists, worried, extinction
+Keyword location:	
+paragraph 4, lines 1-3
+Explanation:	
+“Nor was much concern expressed by scientist” means scientist were not much 
+concerned about the decline of the thylacine
+Question 10:
+Answer: NOT GIVEN
+Explanation:	
+There is no information whether Flynn’s proposal was proved impractical or not.
+Question 11:
+Answer: FALSE
+Supporting sentence:	 But it was not until 1929, with the species on the very edge of extinction, that 
+Tasmania’s Animals and Birds Protection Board passed a motion protecting 
+
+===== 2-sahifa =====
+thylacines only for the month of December, which was thought to be their prime 
+breeding season. 
+Keyword:	
+reasonable number of thylacines, existence, legislation, breeding session
+Keyword location:	
+paragraph 4, lines 5-8
+Explanation:	
+Thylacines were on the very edge of the extinction. That means thylacines were 
+less in number and were extinct.
+Question 12:
+Answer: TRUE
+Supporting sentence:	 The last known wild thylacine to be killed was shot by a farmer in the north-east 
+of Tasmania in 1930, leaving just captive specimens. Official protection of the 
+species by the Tasmanian government was introduced in July 1936, 59 days 
+before the last known individual died in Hobart Zoo on 7th September, 1936.
+Keyword:	
+1930 to 1936, living thylacines, captivity
+Keyword location:	
+paragraph 4, lines 8-12
+Explanation:	
+The last wild thylacine was killed in 1930 by a farmer. From then, thylacines were 
+in the zoo. The last thylacine died in a zoo in 1936.
+Question 13:
+Answer: NOT GIVEN
+Explanation:	
+In the last paragraph, there is only mention about searching of thylacine in the 
+past time, but no mention about present time attempt of searching thylacines.
+

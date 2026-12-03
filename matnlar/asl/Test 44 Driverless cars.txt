@@ -1,0 +1,71 @@
+===== 1-sahifa =====
+4 
+4
+TEST
+DRIVERLESS CARS
+Question 14:
+Answer: C
+Supporting Sentence:	 At present, the average car spends more than 90 percent of its life parked.
+Keywords:	
+average, car, percent, parked
+Keywords Location:	
+Paragraph C, 2-3 lines
+Explanation:	
+We notice a reference to the duration of a car’s inactivity in lines 2 and 3 of 
+paragraph C. According to this, an average car parks for more than 90% of its 
+lifetime. Therefore, C is the correct answer.
+Question 15:
+Answer: B
+Supporting Sentence:	 Another aim is to free the time people spend driving for other purposes.
+Keywords:	
+free time, purposes, aim
+Keywords Location:	
+Paragraph B, line 6
+Explanation:	
+Driverless cars have a number of benefits, as stated in paragraph B. Automation, 
+according to this, could aid to lower this frequency. The time individuals spend 
+driving should be freed up for other activities, as well. According to this, paragraph 
+B is the correct answer.
+Question 16:
+Answer: E
+Supporting Sentence:	 Specialised vehicles may then be available for exceptional journeys, such as 
+going on a family camping trip or helping a son or daughter move to university.
+Keywords:	
+specialised, exceptional, camping, university
+Keywords Location:	
+Paragraph E, last line
+Explanation:	
+The option of selecting the best vehicle for each journey is mentioned in paragraph 
+E. Specialized cars might then be offered for extraordinary excursions, according 
+to the statement. For instance, helping a son or daughter go to college or going 
+camping as a family. Therefore, E is the appropriate answer.
+Question 17:
+Answer: G
+Supporting Sentence:	 It’s clear that there are many challenges that need to be addressed. But, through 
+robust and targeted research, these can most probably be conquered within the 
+next 10 years.
+Keywords:	
+challenges, research, 10 years
+Keywords Location:	
+Paragraph G, line 1
+Explanation:	
+The length of time needed to resolve various issues is stated in paragraph G. It 
+indicates that there are numerous issues that must be resolved. However, these 
+can most likely be overcome within the next 10 years by thorough and focused 
+research. So, G is the appropriate answer.
+
+===== 2-sahifa =====
+Question 18:
+Answer: D
+Supporting Sentence:	 automated vehicles might reduce vehicle ownership by 43 percent, but that 
+vehicles’ average annual mileage double as a result
+Keywords:	
+definition, reflect, endeavour, pioneer
+Keywords Location:	
+paragraph D, line 7
+Explanation:	
+In paragraph D, it is suggested that the usage of autonomous cars might not 
+have any impact on the total number of vehicles produced. According to this, 43 
+percent less people may own cars as a result of automated vehicles. However, 
+as a result, that vehicles’ annual mileage has doubled.
+

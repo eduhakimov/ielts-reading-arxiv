@@ -1,0 +1,55 @@
+===== 1-sahifa =====
+89 
+1
+TEST
+WALKING WITH DINOSAURS
+Question 10:
+Answer: Moisture
+Supporting Sentence:	 to model a volume of mud and control the moisture content, consistency, and 
+other conditions to simulate the mud of prehistoric times
+Keyword:	
+moisture content, consistency
+Keyword Location:	
+Paragraph 3
+Explanation:	
+Falkingham evaluated the ancient mud using computer methods. To “model a 
+volume of mud and control moisture content, consistency,” he employed these 
+methods. These were employed to mimic the primordial mud.
+Question 11:
+Answer: Stress
+Supporting Sentence:	 This footprint can be chopped up and viewed from any angle and stress values 
+can be extracted and calculated from inside it.
+Keyword:	
+stress values
+Keyword Location:	
+Paragraph 3
+Explanation:	
+According to paragraph F in the passage, the stress values may be recovered 
+and calculated from inside this footprint, which can be divided up and viewed 
+from any angle.
+Question 12:
+Answer: ground
+Supporting Sentence:	 By running hundreds of these simulations simultaneously on supercomputers, 
+Falkingham can start to understand what types of footprint would be expected 
+if an animal moved in a certain way over a given kind of ground
+Keyword:	
+groud
+Keyword Location:	
+Paragraph 3
+Explanation:	
+The paragraph F in the passage describes that Falkingham may begin to comprehend 
+what kinds of footprint might be anticipated if an animal walked in a specific 
+way over a particular type of ground by running hundreds of these simulations 
+concurrently on supercomputers.
+Question 13:
+Answer: fossil tracks
+Supporting Sentence:	 Looking at the variation in the virtual tracks, researchers can make sense of 
+fossil tracks with greater confidence.
+Keyword:	
+fossil tracks
+Keyword Location:	
+Paragraph 3
+Explanation:	
+The passage explains that the researchers are better able to understand fossil 
+traces by observing the diversity in the virtual trails.
+

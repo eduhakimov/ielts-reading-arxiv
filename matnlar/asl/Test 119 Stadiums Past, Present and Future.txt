@@ -1,0 +1,59 @@
+===== 1-sahifa =====
+19 
+1
+TEST
+STADIUMS: PAST, PRESENT AND FUTURE
+Question 23:
+Answer: C
+Supporting Sentence:	 Many such stadiums are situated in suburban areas, designed for sporting use 
+only and surrounded by parking lots
+Keyword :	
+stadium, suburban, sporting, parking lots
+Keyword Location:	
+paragraph D, line 4-5
+Explanation:	
+Many of these stadiums are located in suburban regions, according to paragraph 
+D. They are bordered by parking areas and only intended for sporting usage. 
+They may not be as accessible to the general public as a result of these issues.
+Question 24:
+Answer: D
+Supporting Sentence:	 But some of the flexibility was lost at the beginning of the 20th century as stadiums 
+were developed using new products
+Keyword :	
+flexibility, stadiums, developed
+Keyword Location:	
+paragraph D, line 2-3
+Explanation:	
+According to paragraph D, some of the flexibility was lost towards the start of 
+the 20th century. As new materials like steel and reinforced concrete were used 
+in the construction of stadiums. Additionally, they were required to use strong 
+lights during nighttime bouts. Many of these stadiums, which are only intended 
+for sporting events, are located in suburban regions.
+Question 25:
+Answer: B
+Supporting Sentence:	 electricity supply network that uses digital communications technology
+Keyword :	
+electricity, network, digital, communications
+Keyword Location:	
+paragraph F, lines 1-3
+Explanation:	
+Paragraph F suggests that the concept that energy issues can be solved by 
+integrating interconnected buildings. It gave rise to the practise of stadiums 
+serving as power plants. It is accomplished using a smart grid, a network for 
+supplying electricity that makes use of digital communications technologies. Its 
+purpose is to identify and respond to local use changes. Hence, option B is the 
+first right choice for this question.
+Question 26:
+Answer: E
+Supporting Sentence:	 Stadiums are ideal for these purposes, because their canopies have a large 
+surface area for fitting photovoltaic
+Keyword :	
+stadiums, ideal, large surface, photovoltaic
+Keyword Location:	
+paragraph F, line 4-5
+Explanation:	
+Stadiums are the best locations for these uses, according to paragraph F. They 
+can accommodate many photovoltaic panels because of the vast surface area 
+of their canopies. Additionally, they are elevated high enough (more than four 
+metres) to utilise micro wind generators.
+

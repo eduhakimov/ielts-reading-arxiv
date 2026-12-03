@@ -1,0 +1,38 @@
+===== 1-sahifa =====
+47 
+1
+TEST
+A CHRONICLE OF TIMEKEEPING
+Question 9-10:
+Answer: anchor, Escape wheel, tooth
+Explanation:	
+According to paragraph G, several modifications to the original escapement were 
+made in England in 1670. The device, which had a lever-based design and was 
+shaped like a ship’s anchor, was then given the name “anchor escapement.” 
+Each escape wheel tooth is caught and released one at a time as the device is 
+struck by the bustle of the pendulum, enabling it to release a precise quantity. 
+Each tooth of the escape wheel is caught and released when the pendulum 
+strikes the object due to the motion.
+Supporting sentence:	 It was called the anchor escapement, which was a lever-based device shaped 
+like a ship’s anchor. The motion of a pendulum rocks this device so that it catches 
+and then releases each tooth of the escape wheel, in turn allowing it to turn a 
+precise amount.
+Keywords:	
+anchor escapement, lever-based device, ship’s anchor, catches releases each 
+tooth, releases each tooth, escape wheel
+Location in the passage:	Paragraph G
+Question 11-12:
+Answer: Long pendulum, second
+Explanation:	
+The anchor escapement, according to paragraph G, permitted the pendulum to 
+move in a very small arc. After that, this technology made it possible to use a 
+lengthy pendulum. The development of a new floor-standing case design was 
+prompted by the lengthy pendulum’s ability to whip once every second.
+Supporting sentence:	 Moreover, this invention allowed the use of a long pendulum which could beat 
+once a second and thus led to the development of a new floor-standing case 
+design, which became known as the grandfather clock.
+Keywords:	
+allowed the use of a long pendulum, long pendulum which could beat once a 
+second
+Location in the passage:	Paragraph G
+

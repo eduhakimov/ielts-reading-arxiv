@@ -1,0 +1,50 @@
+===== 1-sahifa =====
+18 
+1
+TEST
+VENUS IN TRANSIT
+Question 18:
+Answer: D
+Supporting Sentence:	 Johann Franz Encke, Director of the Berlin Observatory, finally determined a 
+value for the AU based on all these parallax measurements: 153,340,000 km. 
+Reasonably accurate for the time, that is quite close to today’s value
+Keyword:	
+calculated, a distance of the Sun, Earth, observations, Venus, degree, accuracy.
+Keyword Location:	
+Paragraph F line 2-5
+Explanation:	
+Fair degree of accuracy is equal to reasonable accuracy so, in the perspective, 
+AU is equal to the distance of the earth from the sun.
+Question 19:
+Answer: A
+Supporting Sentence:	 By timing the transit from two widely-separated locations, teams of astronomers 
+could calculate the parallax angle - the apparent difference in the position of an 
+astronomical body due to a difference in the observer’s position.
+Keywords:	
+distance, Sun, Earth, comparing observations, transit.
+Keyword Location:	
+Paragraph B line 5-9
+Explanation:	
+In paragraph B we found that Edmond Halley’s observation of the transit could 
+help to find out the distance between the earth and the sun.
+Question 20:
+Answer: B
+Supporting Sentence:	 Rolling ruled out any attempt at making accurate observations.
+Keyword:	
+time taken, planet, round, Sun, depends, distance, Sun.
+Keyword Location:	
+Paragraph D para 2 line 2-3
+Explanation:	
+Johannes Kepler realizes the timing of the orbit done by the planet around the 
+sun.
+Question 21:
+Answer: C
+Supporting Sentence:	 Rolling ruled out any attempt at making accurate observations.
+Keywords:	
+Venus, transit, calculations.
+Keyword Location:	
+Paragraph D para 2 line 2-3
+Explanation:	
+Johannes Kepler realizes the timing of the orbit done by the planet around the 
+sun.
+

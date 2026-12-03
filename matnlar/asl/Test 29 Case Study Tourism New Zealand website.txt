@@ -1,0 +1,69 @@
+===== 1-sahifa =====
+9 
+2
+TEST
+CASE STUDY: TOURISM NEW ZEALAND WEBSITE
+Question 8:
+Answer: FALSE
+Supporting Sentence:	 The website was set up to allow both individuals and travel organizations to 
+create itineraries and travel packages to suit their own needs and interests.
+Keywords:	
+the website, aimed, itineraries, travel packages
+Keyword Location:	
+Paragraph 3, lines 1-2
+Explanation:	
+The aim of the website was to allow individuals and travel organizations do their 
+work of their own, the website did not provide any ready-made itineraries and 
+travel packages. The statement clearly contradicts the text.
+Question 9:
+Answer: NOT GIVEN
+Explanation:	
+The answer is not found anywhere in the passage. The question is about starting 
+the search in the website. In paragraph 3 line 3, the author says, “…… visitors 
+can search for activities not solely by geographical locations, but also by the 
+particular nature of the activity.” However, nowhere it says anything about starting 
+the search.
+Question 10:
+Answer: FALSE
+Keywords:	
+26%, visitor satisfaction, accommodation
+Supporting Sentence:	 This is important as research shows that activities are the key driver of visitor 
+satisfaction, contributing 74% to visitor satisfaction, while transport and 
+accommodation account for the remaining 26%.
+Keyword Location:	
+Lines 4, 5 & 6 of paragraph no. 3.
+Explanation:	
+Here, the lines clearly contradict the question. Transportation and accommodation 
+account for 26%. Visitor satisfaction accounts for 74%. If only accommodation 
+accounted for 26%, we could write TRUE. 
+Question 11:
+Answer: TRUE
+Keywords:	
+like to, involved, local nature
+Supporting Sentence:	 It has also been found that visitors enjoy cultural activities most when they 
+are interactive, such as visiting a marae (meeting ground) to learn more about 
+traditional life.
+Keyword Location:	
+Lines 7-9 of paragraph 3.
+Explanation:	
+Visitors like to engage in local culture.
+Question 12:
+Answer: NOT GIVEN
+Explanation:	
+In paragraphs 6 & 7, there is no mention of staying in hotels. There is no comparison 
+between small and large hotels also.
+
+===== 2-sahifa =====
+Question 13:
+Answer: TRUE
+Keywords:	
+feel, unlikely, will return, after their visit
+Supporting Sentence:	 Because of the long-haul flight, most visitors stay for longer (average 20 days) 
+and want to see as much of the country as possible on what is often seen as a 
+once-in-a-lifetime visit.
+Keyword Location:	
+Lines 4-5 of paragraph 4.
+Explanation:	
+Here, the phrase ‘often seen as a once-in-a-lifetime visit’ means that there is a 
+very low possibility that the visit will happen again.
+

@@ -1,0 +1,116 @@
+===== 1-sahifa =====
+44 
+1
+TEST
+THE FALKIRK WHEEL
+Question 20:
+Answer: Gates
+Supporting Sentence:	 The water between the gates is then pumped out. A hydraulic clamp, which 
+prevents the arms of the Wheel moving while the gondola is docked, is removed, 
+allowing the Wheel to turn.
+Keyword:	
+Hydraulic steel, raised, a pair, shut out water
+Keyword Location:	
+Paragraph 2, Lines 3-4
+Explanation:	
+In lines 4-7 of paragraph 2,it is given that two hydraulic steel gates are raised, 
+so as to seal the gondola off from the water in the canal basin. Now here some 
+matches can be found with keywords such as: a pair of equals to two, lifted 
+equals to raised, shut out water equals to seal off from water. So the appropriate 
+answer for this is Gates.
+Question 21:
+Answer: Clamp
+Supporting Sentence:	 A hydraulic clamp, which prevents the arms of the Wheel moving while the gondola 
+is docked, is removed, allowing the Wheel to turn. In the central machine room 
+an array of ten hydraulic motors then begins to rotate the central axle. The axle 
+connects to the outer arms of the Wheel, which begin to rotate at a speed of 1/8 
+of a revolution per minute. As the wheel rotates, the gondolas are kept in the 
+upright position by a simple gearing system. Two eight-metre-wide cogs orbit a 
+fixed inner cog of the same width, connected by two smaller cogs travelling in 
+the opposite direction to the outer cogs - so ensuring that the gondolas always 
+remain level.
+Keyword:	
+Hydraulic clamp, removed, taken out, rotate
+Keyword Location:	
+Paragraph 2, Lines 5-7
+Explanation:	
+As it is stated in fourth sentence of paragraph 2, “A hydraulic clamp which prevents 
+the arm of the wheel moving while the gondola is docked ,is removed allowing 
+the wheel to turn .” There are some matches with keywords here: Taken out= 
+removed, rotate = turn.
+Question 22:
+Answer: Axle
+Supporting Sentence:	 Two eight-metre-wide cogs orbit a fixed inner cog of the same width, connected 
+by two smaller cogs travelling in the opposite direction to the outer cogs - so 
+ensuring that the gondolas always remain level. When the gondola reaches the 
+top, the boat passes straight onto the aqueduct situated 24 metres above the 
+canal basin.
+Keyword:	
+Hydraulic motors, rotate ,drive
+Keyword Location:	
+Paragraph 2, Lines 8-9
+Explanation:	
+As far as paragraph 2 is concerned, “ in the central machine room an array of 
+ten hydraulic motors then begins to rotate the central axle”. So it means that the 
+hydraulic motors drive , or control the axle by rotating it.
+
+===== 2-sahifa =====
+Question 23:
+Answer: Cogs
+Supporting Sentence:	 When the gondola reaches the top, the boat passes straight onto the aqueduct 
+situated 24 metres above the canal basin
+Keyword:	
+Gondolas, gearing system, different-sized,upright.
+Keyword Location:	
+Paragraph 2, Lines 11-12
+Explanation:	
+Again in paragraph 2,lines 16-21 say, “as the wheel rotates, the gondolas are 
+kept in the upright position by a simple gearing system. Two eight-metre-wide 
+cogs orbit a fixed inner cog of the same width connected by two smaller cogs….” 
+Here, the writer says that the writer illustrates the gearing system which comprises 
+many cogs of different sizes. So, the word in the blank is cogs.
+Question 24:
+Answer: Aqueduct
+Supporting Sentence:	 When the gondola reaches the top, the boat passes straight onto the aqueduct 
+situated 24 metres above the canal basin
+Keyword:	
+Passes straight, canal basin, moves directly onto
+Keyword Location:	
+Paragraph 2, Last 2 lines
+Explanation:	
+If we look closely at the end of paragraph 6, the author indicates, “when the 
+gondola reaches the top, the boat passes straight onto the aqueduct situated 
+24 metres above the canal basin.” here, Move onto=pass onto, Directly=straight
+Question 25:
+Answer: Wall
+Supporting Sentence:	 The Wheel could not be constructed to elevate boats over the full 35-meter 
+difference between the two canals, owing to the presence of the historically 
+important Antonine Wall, which was built by the Romans in the second century 
+AD. Boats travel under this wall via a tunnel, then through the locks, and finally 
+on to the Union Canal.
+Keyword:	
+Travel under, tunnel, beneath, Roman
+Keyword Location:	
+Paragraph 3, Last 2 lines
+Explanation:	
+Here at the end of the text we got the answer for this. in the last line of the last 
+paragraph, the writer says, “boats travel under this wall via a tunnel…”. Here 
+this wall indicates the wall which was built by Romans in the second century AD. 
+Additionally, here under means beneath.
+Question 26:
+Answer: Locks
+Supporting Sentence:	 The remaining 11 metres of lift needed to reach the Union Canal is achieved by 
+means of a pair of locks. The Wheel could not be constructed to elevate boats 
+over the full 35-metre difference between the two canals, owing to the presence 
+of the historically important Antonine Wall, which was built by the Romans in the 
+second century AD. Boats travel under this wall via a tunnel, then through the 
+locks, and finally on to the Union Canal.
+Keyword:	
+Lift, canal, raise, reach
+Keyword Location:	
+Last Paragraph
+Explanation:	
+The final paragraph begins with special information. “the remaining 11 metres 
+of lift needed to reach the union canal is achieved by a pair of locks.” So, here 
+it means that the locks actually lift or raise the boat.
+

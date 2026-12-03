@@ -111,12 +111,55 @@ details.box summary{cursor:pointer;font-weight:700;list-style:none}details.box s
 input[type=color]{width:46px;height:38px;padding:2px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);cursor:pointer}
 #toast{position:fixed;top:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px;z-index:20;box-shadow:0 10px 30px rgba(0,0,0,.3);animation:in .2s ease both}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.diag{width:100%;background:#fff;border-radius:var(--r2);padding:6px;cursor:zoom-in;margin-bottom:10px}.diag.big{position:fixed;inset:2vh 2vw;width:96vw;height:96vh;object-fit:contain;z-index:25;cursor:zoom-out}
+.bar{display:grid;grid-template-columns:minmax(110px,1fr) 2fr 46px;gap:10px;align-items:center;padding:6px 0;font-size:13.5px}.bar i{height:8px;border-radius:9px;background:var(--bg2);overflow:hidden}.bar u{display:block;height:100%;background:var(--g)}.bar b{text-align:right}
+.chips button.ok{border-color:var(--ok);background:var(--okbg);color:inherit}.chips button.no{border-color:var(--no);background:var(--nobg);color:inherit}
 .opts{display:grid;gap:8px;margin:8px 0}.opts button{display:flex;gap:12px;align-items:center;text-align:left;border-radius:var(--r2);width:100%;font-weight:500;font-size:16px;padding:10px 14px}
 .opts button b{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--card2);flex:none;font-size:14px}
 .opts button.on b{background:var(--g);color:var(--on)}.opts button.ok{border-color:var(--ok);background:var(--okbg);color:inherit}.opts button.no{border-color:var(--no);background:var(--nobg);color:inherit}
 .qt{font-size:17px;font-weight:650;margin:0 0 8px}
 h3.sub{margin:18px 0 0;color:var(--dim);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
-</style></head><body><header class="site"><button type="button" class="logo" id="logo"><i>BH</i>Reading</button><nav id="tabs"></nav><button type="button" class="tema" id="tema" aria-label="Mavzuni almashtirish"><svg viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button></header><main id="app"></main><div id="pop" class="pop" hidden></div><div id="tool" class="tool" hidden></div><div id="toast" hidden></div>
+body.work{overflow:hidden}body.work main{max-width:none;padding:0;margin:0}body.work main>*{animation:none}
+.ws{position:relative;display:flex;flex-direction:column;gap:8px;height:100vh;height:100dvh;padding:8px}
+.wbar{display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none;flex:none}.wbar>*{flex:none}.wbar button{padding:7px 12px;font-size:13px}
+.wbar h2{flex:1 1 0;min-width:0;margin:0 4px;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wbar .clock{padding:6px 12px;border:1px solid var(--line2);border-radius:var(--rb);background:var(--card);font-size:14px}
+.wbar .live{font-size:13px;font-weight:700;white-space:nowrap}.wbar .live b{color:var(--ok)}.wbar .live i{color:var(--no);font-style:normal;margin-left:8px}
+.wnav{display:flex;gap:4px;overflow-x:auto;flex:none;padding:2px;scrollbar-width:none}
+.wnav button{flex:1 0 34px;max-width:70px;padding:4px 0;font-size:12.5px;border-radius:8px}.wnav button.cur{box-shadow:0 0 0 2px var(--ink)}
+.wnav button.fill{background:color-mix(in srgb,var(--acc) 16%,var(--card));border-color:var(--acc);color:var(--acct)}.wnav button.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}.wnav button.no{background:var(--nobg);border-color:var(--no);color:var(--no)}.wnav button.f{border-style:dashed;border-color:var(--warn)}
+.wmain{flex:1;min-height:0;display:grid;gap:8px;grid-template-columns:minmax(0,var(--a,58fr)) minmax(0,var(--b,42fr))}.wmain.solo{grid-template-columns:minmax(0,780px);grid-template-rows:minmax(0,1fr);justify-content:center}
+.wp,.wq{min-height:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r2)}
+.wp{overflow:auto;padding:14px clamp(12px,2.4vw,30px);overscroll-behavior:contain}.wp .box{border:0;padding:0;margin:0;background:none}
+.wq{display:flex;flex-direction:column;overflow:hidden}
+.wqs{overflow:auto;flex:0 1 auto;padding:0 10px;overscroll-behavior:contain}.wq.sheet .wqs{flex:1 1 50%}
+.wqs .box{margin:8px 0;padding:10px 12px;border-radius:var(--r2)}.wqs .reader{font-size:calc(var(--fs) - 2px);line-height:1.65}.wqs input[type=search]{width:100%;margin:8px 0;padding:8px 12px}
+.wcard{overflow:auto;flex:1 1 auto;padding:0 10px;overscroll-behavior:contain}.wq.sheet .wcard{flex:0 1 auto;max-height:58%;border-top:1px solid var(--line)}.wq.sheet.all .wcard{flex:1 1 55%}
+.wcard .q{margin:8px 0;padding:12px;border-radius:var(--r2)}.wcard .q h3{margin-bottom:6px;font-size:11.5px}.wcard .qt{font-size:calc(var(--fs) - 1px);margin:0 0 6px;line-height:1.4}
+.wcard .opts{gap:6px;margin:6px 0}.wcard .opts button{padding:8px 10px;font-size:calc(var(--fs) - 2px)}.wcard .opts button b{width:26px;height:26px;font-size:12.5px}
+.wcard .q>.row{gap:6px}.wcard .q>.row button{padding:6px 11px;font-size:12.5px}.wcard .q>.row input{padding:8px 12px}
+.wfoot{display:flex;gap:8px;align-items:center;padding:8px 10px;border-top:1px solid var(--line);flex:none}.wfoot span{flex:1;text-align:center;font-size:12.5px;color:var(--dim)}.wfoot button{padding:8px 14px;font-size:13px}
+.ws.paused .wmain,.ws.paused .wnav{filter:blur(14px);pointer-events:none}.wpause{position:absolute;inset:0;display:grid;place-content:center;z-index:6}
+#note{position:fixed;left:10px;top:56px;z-index:12;width:min(320px,calc(100% - 20px));background:var(--card);border:1px solid var(--line2);border-radius:var(--r2);padding:10px;box-shadow:var(--sh)}#note .row{justify-content:space-between;margin-bottom:6px}#note textarea{min-height:180px;font-size:14px}
+.times{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:10px 0 0}.times div{background:var(--card2);border:1px solid var(--line);border-radius:var(--r2);padding:8px 10px}.times b{display:block;font:700 16px var(--fd)}.times small{color:var(--dim);font-size:12px;display:block;line-height:1.35}
+@media(max-width:919px){.ws{padding:5px;gap:5px}.wmain{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,var(--a,46fr)) minmax(0,var(--b,54fr))}.wbar h2{display:none}.wbar .clock{margin-right:auto}.wp{padding:10px 12px}.kb{display:none}}
+.hdr{display:flex;gap:8px;align-items:center;margin-left:auto}.site #tabs{margin-left:auto}
+.ib{width:36px;height:36px;padding:0;display:inline-grid;place-items:center;flex:none;border-radius:50%;line-height:1}.ib svg{width:18px;height:18px}.ib.on svg.star{fill:currentColor}
+.qbtn{display:inline-flex;gap:8px;align-items:center;padding:7px 12px;height:36px}.qbtn svg{width:16px;height:16px}.qbtn kbd{font:600 11px var(--fb);border:1px solid var(--line2);border-radius:6px;padding:0 6px;color:var(--dim)}
+.rang-p{position:fixed;z-index:50;display:grid;grid-template-columns:repeat(4,30px);gap:10px;padding:14px;border-radius:16px;border:1px solid var(--line2);background:var(--card);box-shadow:var(--sh)}.rang-p b{grid-column:1/-1;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}.rang-p button{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent;box-shadow:0 0 0 1px var(--line2);background:var(--c)}.rang-p button.on{border-color:var(--ink)}.rang-p .btn,.rang-p button.wide{grid-column:1/-1;width:auto;height:auto;border-radius:var(--rb);padding:7px 10px;background:var(--card);font-size:12.5px;box-shadow:none;border:1px solid var(--line2)}
+#find{position:fixed;inset:0;z-index:45;background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(8px);display:flex;justify-content:center;align-items:flex-start;padding:7vh 12px}#find>div{width:min(680px,100%);max-height:84vh;display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line2);border-radius:var(--r);padding:14px;box-shadow:var(--sh)}#find input{width:100%}#find .res2{overflow:auto;display:grid;gap:6px}#find .res2 button{text-align:left;border-radius:var(--r2);padding:9px 12px;font-weight:600;border-color:var(--line)}#find .res2 small{display:block;color:var(--dim);font-weight:500}
+.pop{width:min(400px,calc(100% - 20px));padding:12px 14px;border-radius:var(--r)}.pop p{margin:6px 0 0;font-size:15.5px}
+.ph{display:flex;gap:8px;align-items:center}.ph>div{flex:1;min-width:0}.ph b{font-size:19px;margin-right:6px}.ph .ib{width:32px;height:32px}.ph .ib svg{width:16px;height:16px}
+.vw .row{flex-wrap:nowrap}
+.lead{margin:12px 0 16px;gap:6px}.stats{display:flex;gap:6px;flex-wrap:wrap}.stats span{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:4px 10px;font-size:12.5px;color:var(--dim)}.stats b{color:var(--ink);margin-right:4px}
+h2.sec.tight{margin:18px 0 0}
+.wcard .q{position:relative}.wcard .q h3{padding-right:40px}.wcard .q .flagb{position:absolute;right:8px;top:8px;width:30px;height:30px}.wcard .q .flagb svg{width:15px;height:15px}.wcard .q .flagb.on svg{fill:currentColor}
+.wcard .q>.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(86px,1fr));gap:6px}.wcard .q>.chips button{padding:10px 4px;border-radius:var(--r2);font-size:14px}
+pre.asl{white-space:pre-wrap;font:13.5px/1.55 var(--fb);margin:10px 0 0;overflow-wrap:anywhere}
+details.box{min-width:0}details.box>summary{overflow-wrap:anywhere}
+@media(max-width:919px){.ws .wq{display:flex;overflow-y:auto}.ws .wq .wqs,.ws .wq .wcard,.ws .wq.sheet .wcard,.ws .wq.sheet.all .wcard{flex:none;max-height:none;overflow:visible}.ws .wq .wcard{order:-1;border-top:0;border-bottom:1px solid var(--line)}.ws .wq .wfoot{position:sticky;bottom:0;margin-top:auto;background:var(--card)}}
+@media(max-width:720px){.qbtn span,.qbtn kbd{display:none}.qbtn{width:36px;padding:0;justify-content:center;border-radius:50%}.site .tema{margin:0}}
+</style></head><body><header class="site"><button type="button" class="logo" id="logo"><i>BH</i>Reading</button><nav id="tabs"></nav><div class="hdr"><button type="button" class="qbtn" id="qid" aria-label="Qidirish"></button><button type="button" class="ib" id="rang" aria-label="Rang tanlash"></button><button type="button" class="ib" id="tema" aria-label="Yorug' yoki qorong'i rejim"></button></div></header><main id="app"></main><div id="pop" class="pop" hidden></div><div id="tool" class="tool" hidden></div><div id="toast" hidden></div>
 <script id="data" type="application/json">__DATA__</script>
 <script id="dict" type="application/json">__LUGAT__</script>
 <script>
@@ -137,8 +180,13 @@ function el(tag, attrs, ...kids) {
 const btn = (text, onclick, cls) => el('button', { type: 'button', onclick, class: cls }, text);
 
 /* ---------- ko'rinish: mavzu va ranglar ---------- */
-const PRESETS = { sayt: ['Sayt', '#ff5b1f', '#ff8b3d', '#ff6a2b', '#ff9a4d'], violet: ['Binafsha', '#7c3aed', '#db2777', '#a78bfa', '#f472b6'], ocean: ['Okean', '#2563eb', '#0891b2', '#60a5fa', '#22d3ee'], forest: ["O'rmon", '#059669', '#65a30d', '#34d399', '#a3e635'],
-  gold: ['Oltin', '#b45309', '#be123c', '#fbbf24', '#f97316'], mono: ['Sokin', '#334155', '#0f172a', '#cbd5e1', '#94a3b8'] };
+const PRESETS = { sayt: ['Olovrang', '#ff5b1f', '#ff8b3d', '#ff6a2b', '#ff9a4d'], kok: ["Ko'k", '#2563eb', '#3b82f6', '#3b82f6', '#60a5fa'], yashil: ['Yashil', '#059669', '#10b981', '#10b981', '#34d399'],
+  binafsha: ['Binafsha', '#7c3aed', '#8b5cf6', '#8b5cf6', '#a78bfa'], qizil: ['Qizil', '#dc2626', '#ef4444', '#ef4444', '#f87171'], oltin: ['Oltin', '#d97706', '#f59e0b', '#f59e0b', '#fbbf24'], pushti: ['Pushti', '#db2777', '#ec4899', '#ec4899', '#f472b6'], mono: ['Sokin', '#334155', '#0f172a', '#cbd5e1', '#94a3b8'] };
+/* asosiy saytda tanlangan mavzu va rang bu yerda ham amal qiladi */
+const saytdan = k => { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } };
+const saytga = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+if (S.theme == null && saytdan('eduhakimov.theme')) S.theme = saytdan('eduhakimov.theme');
+if (S.pre == null && PRESETS[saytdan('eduhakimov.rang')]) S.pre = saytdan('eduhakimov.rang');
 const mq = matchMedia('(prefers-color-scheme:dark)');
 const isDark = () => S.theme === 'dark' || (!S.theme && mq.matches);
 const lum = h => { const n = parseInt(h.slice(1), 16); return (.299 * (n >> 16) + .587 * (n >> 8 & 255) + .114 * (n & 255)) / 255; };
@@ -153,7 +201,48 @@ function applyTheme() {
   put('--im', S.imc === 'ink' ? 'var(--ink)' : /^#/.test(S.imc || '') ? S.imc : null);
 }
 mq.addEventListener('change', applyTheme); applyTheme();
-$('tema').onclick = () => { S.theme = isDark() ? 'light' : 'dark'; save(); applyTheme(); };
+const IC = {
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+  moon: '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
+  pal: '<path d="M12 3a9 9 0 1 0 0 18c1 0 1.6-.8 1.6-1.6 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.7-1.6 1.6-1.6H16a5 5 0 0 0 5-5c0-4-4-7.4-9-7.4z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="7.5" r="1"/>',
+  find: '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>',
+  sound: '<path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>',
+  star: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
+  x: '<path d="M6 6l12 12M18 6 6 18"/>',
+  flag: '<path d="M5 21V4M5 4h12l-2 4 2 4H5"/>'
+};
+const svg = k => '<svg class="' + k + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + IC[k] + '</svg>';
+function ico(k, name, onclick, cls) { const b = el('button', { type: 'button', class: 'ib ' + (cls || ''), 'aria-label': name, title: name, onclick }); b.innerHTML = svg(k); return b; }
+const temaIco = () => { $('tema').innerHTML = svg(isDark() ? 'sun' : 'moon'); };
+function flipTheme() { S.theme = isDark() ? 'light' : 'dark'; saytga('eduhakimov.theme', S.theme); save(); applyTheme(); temaIco(); }
+function palette(anchor) {
+  const old = $('rangp'); if (old) { old.remove(); return; }
+  const r = anchor.getBoundingClientRect(), box = el('div', { id: 'rangp', class: 'rang-p', style: 'top:' + (r.bottom + 8) + 'px;right:' + Math.max(8, innerWidth - r.right) + 'px' }, el('b', null, 'Rang'));
+  Object.entries(PRESETS).forEach(([k, v]) => box.append(el('button', { type: 'button', title: v[0], 'aria-label': v[0], class: !S.col && (S.pre || 'sayt') === k ? 'on' : '', style: '--c:' + v[1], onclick: () => { S.pre = k; delete S.col; saytga('eduhakimov.rang', k === 'sayt' ? '' : k); save(); applyTheme(); box.remove(); if (location.hash === '#soz') route(); } })));
+  box.append(el('button', { type: 'button', class: 'wide', onclick: () => { flipTheme(); box.remove(); } }, isDark() ? "Yorug' rejim" : "Qorong'i rejim"), el('button', { type: 'button', class: 'wide', onclick: () => { box.remove(); go('soz'); } }, 'Barcha sozlamalar'));
+  document.body.append(box);
+}
+addEventListener('pointerdown', e => { const b = $('rangp'); if (b && !b.contains(e.target) && !e.target.closest('[aria-label="Rang tanlash"]')) b.remove(); });
+/* qidiruv: test nomi va raqami, passage matni, lug'at */
+function search() {
+  if ($('find')) return;
+  const res = el('div', { class: 'res2' }), wrap = el('div', { id: 'find', onclick: e => { if (e.target === wrap) wrap.remove(); } });
+  const hit = (name, note, on) => res.append(el('button', { type: 'button', onclick: () => { wrap.remove(); on(); } }, name, el('small', null, note)));
+  const inp = el('input', { type: 'search', placeholder: "Test nomi, raqami, matndagi so'z yoki ibora", oninput: () => {
+    const x = inp.value.trim().toLowerCase(); res.textContent = '';
+    if (!x) { res.append(el('p', { class: 't' }, "Yozishni boshlang.")); return; }
+    if (find(x)) hit(find(x).w + ' · ' + (find(x).uz || ''), "Lug'at: tarjima, talaffuz, sinonimlar", () => showWord(x, FULL));
+    const name = D.filter(t => ((t.no || t.id) + ' ' + t.t + ' ' + (t.sec || '')).toLowerCase().includes(x));
+    name.slice(0, 20).forEach(t => hit(label(t), bookName(t), () => go('t' + t.id)));
+    if (x.length > 2) D.filter(t => t.px && !name.includes(t) && t.px.toLowerCase().includes(x)).slice(0, 15).forEach(t => { const k = t.px.toLowerCase().indexOf(x); hit(label(t), bookName(t) + ' · …' + t.px.slice(Math.max(0, k - 40), k + 60).replace(/\s+/g, ' ') + '…', () => go('t' + t.id)); });
+    if (!res.firstChild) res.append(el('p', { class: 't' }, 'Hech narsa topilmadi.'));
+  }, onkeydown: e => { if (e.key === 'Enter') { const b = res.querySelector('button'); if (b) b.click(); } } });
+  wrap.append(el('div', null, el('div', { class: 'row', style: 'flex-wrap:nowrap' }, inp, ico('x', 'Yopish', () => wrap.remove())), res));
+  document.body.append(wrap); inp.oninput(); inp.focus();
+}
+$('qid').innerHTML = svg('find') + '<span>Qidirish</span><kbd>/</kbd>'; $('rang').innerHTML = svg('pal'); temaIco(); mq.addEventListener('change', temaIco);
+$('qid').onclick = search; $('rang').onclick = e => palette(e.currentTarget); $('tema').onclick = flipTheme;
+addEventListener('keydown', e => { if (e.key === '/' && !guardOn && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) { e.preventDefault(); search(); } });
 $('logo').onclick = () => go('');
 
 /* ---------- javobni solishtirish ---------- */
@@ -189,6 +278,15 @@ function correct(given, answer) {
 
 /* ---------- savol turlari va guruhlar ---------- */
 const TYPES = { word: "So'z yozish", tfng: 'True / False / Not Given', ynng: 'Yes / No / Not Given', head: 'Sarlavha moslashtirish', letter: 'Harfli variant', mix: 'Aralash', none: 'Faqat matn', mcq: 'Variant tanlash' };
+const TIPS = {
+  word: ["Avval so'z chegarasini o'qing (ONE WORD ONLY va hokazo).", "Bo'sh joy atrofidan so'z turini taxmin qiling: ot, sifat yoki son.", "Javobni matndan aynan ko'chiring, shaklini o'zgartirmang."],
+  tfng: ["Avval da'voni o'qib, undagi kalit so'zlarning sinonimini taxmin qiling.", "FALSE faqat matn teskarisini aytsa; ma'lumot bo'lmasa NOT GIVEN.", "all, only, most, first kabi so'zlarni alohida tekshiring."],
+  ynng: ["Savol muallifning FIKRI haqida: fakt bilan fikrni ajrating.", "NO faqat muallif teskari fikr bildirsa.", "O'z bilimingizga emas, faqat matnga tayaning."],
+  head: ["Har abzasning birinchi va oxirgi gapini o'qib, asosiy fikrni bir jumlada ayting.", "Sarlavhadagi bitta so'z uchragani yetarli emas.", "Aniq abzaslardan boshlab, ishlatilgan variantlarni o'chiring."],
+  letter: ["Savoldagi ma'lumot turini aniqlang: sabab, misol, raqam, fikr.", "Abzaslar bo'ylab ko'z yugurtirib, parafrazani izlang.", "Bir harf bir necha marta ishlatilishi mumkinligini tekshiring."],
+  mcq: ["Variantlarni o'qishdan oldin savolga o'zingiz javob izlang.", "Matndagi so'zni aynan takrorlagan variant ko'pincha chalg'ituvchi.", "Har variantni yo'q qilish uchun matndan sabab toping."],
+  mix: ["Har savol guruhining ko'rsatmasini alohida o'qing.", "Oson va aniq joyi bor savollardan boshlang."]
+};
 const STOPW = new Set('the and for with from that this was were are has have had not but its their they them which who what when where into than then also does did you your can will'.split(' '));
 const stems = s => norm(s).split(/[^a-z']+/).filter(x => x.length > 2 && !STOPW.has(x)).map(x => x.replace(/(ing|ed|es|s)$/, ''));
 function evidence(text, query) {
@@ -224,19 +322,21 @@ function say(text) { if (!window.speechSynthesis) return; const u = new SpeechSy
 let toastT = 0;
 function toast(msg) { toastEl.textContent = msg; toastEl.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => { toastEl.hidden = true; }, 1800); }
 function starBtn(word) {
-  const b = btn('', () => { if (S.words[word]) delete S.words[word]; else S.words[word] = { box: 0 }; save(); paint(); toast(S.words[word] ? "So'zlarimga qo'shildi" : "So'zlarimdan olindi"); }, 'sm');
-  const paint = () => { b.textContent = S.words[word] ? 'Saqlangan' : 'Saqlash'; b.className = 'sm' + (S.words[word] ? ' on' : ''); };
+  const b = ico('star', 'Saqlash', () => { if (S.words[word]) delete S.words[word]; else S.words[word] = { box: 0 }; save(); paint(); toast(S.words[word] ? "So'zlarimga qo'shildi" : "So'zlarimdan olindi"); });
+  const paint = () => { b.className = 'ib' + (S.words[word] ? ' on' : ''); b.title = S.words[word] ? 'Saqlangan' : 'Saqlash'; b.setAttribute('aria-pressed', !!S.words[word]); };
   paint(); return b;
 }
+const soundBtn = w => ico('sound', 'Eshitish', () => say(w));
 function showWord(word, help) {
-  const r = find(word);
+  const r = find(word), w = r ? r.w : word;
   pop.textContent = ''; pop.hidden = false; tool.hidden = true;
-  const close = btn('Yopish', () => { pop.hidden = true; });
-  if (!r) { pop.append(el('p', null, '"' + word + "\" lug'atda topilmadi."), el('div', { class: 'row' }, btn('Talaffuz', () => say(word)), close)); return; }
-  pop.append(el('b', null, r.w), ' ', el('span', { class: 'ipa' }, r.ipa ? '/' + r.ipa + '/' : ''));
-  if (help.tr) pop.append(el('p', null, r.uz || "Tarjimasi lug'atda yo'q."));
-  if (help.syn) pop.append(el('p', null, el('span', { class: 't' }, 'Sinonimlar: '), r.syn.length ? r.syn.map((s, i) => [i ? ', ' : '', el('span', { class: 'w', onclick: () => showWord(s, help) }, s)]) : 'topilmadi'));
-  pop.append(el('div', { class: 'row' }, btn('Talaffuz', () => say(r.w)), starBtn(r.w), close));
+  pop.append(el('div', { class: 'ph' }, el('div', null, el('b', null, w), el('span', { class: 'ipa' }, r && r.ipa ? '/' + r.ipa + '/' : '')), soundBtn(w), r ? starBtn(w) : '', ico('x', 'Yopish', () => { pop.hidden = true; })));
+  if (!r) pop.append(el('p', null, "Bu so'z lug'atda topilmadi."));
+  else {
+    if (help.tr) pop.append(el('p', null, r.uz || "Tarjimasi lug'atda yo'q."));
+    if (help.syn) pop.append(el('p', null, el('span', { class: 't' }, 'Sinonimlar: '), r.syn.length ? r.syn.map((x, i) => [i ? ', ' : '', el('span', { class: 'w', onclick: () => showWord(x, help) }, x)]) : 'topilmadi'));
+  }
+  if (S.say !== 0) say(w);
 }
 const wordsIn = (s, help) => help && (help.tr || help.syn) ? s.split(/([A-Za-z][A-Za-z'’\-]*)/).map((p, i) => i % 2 && p.length > 2 ? el('span', { class: 'w', onclick: () => { if (getSelection().isCollapsed) showWord(p, help); } }, p) : p) : [s];
 function rich(text, help, marks) {
@@ -387,7 +487,7 @@ function wrongWords(q, given) {
 }
 
 /* ---------- holat, daraja, bezak ---------- */
-let timer = null, filter = '', fmode = 'all', ftype = 'all', more = {}, wmode = 'saved';
+let keyH = null, timer = null, filter = '', fmode = 'all', ftype = 'all', more = {}, wmode = 'saved';
 const att = id => S.t[id];
 function score(t, s) { const r = Object.values(s.res || {}); return { done: r.length, ok: r.filter(Boolean).length }; }
 const wrongList = () => D.flatMap(t => { const s = att(t.id); return s && s.run === 'done' ? t.q.map((q, i) => s.res[i] === false ? { t, q, i, s } : null).filter(Boolean) : []; });
@@ -448,41 +548,69 @@ const label = t => (t.no || t.id) + '. ' + t.t;
 function item(t) {
   const s = att(t.id), n = t.q.length || 1, live = s && s.run === 'on', p = !s ? 0 : (live ? answered(s) : score(t, s).ok) / n * 100;
   return el('button', { class: 'item' + (s ? live ? ' live' : ' fin' : ''), onclick: () => go('t' + t.id) }, el('b', null, String(t.no || t.id)), el('span', null, t.t),
-    el('i', null, !t.q.length ? 'matn' : !s ? t.q.length + ' savol' : live ? answered(s) + ' / ' + t.q.length : score(t, s).ok + ' / ' + t.q.length), el('u', { style: 'width:' + p + '%' }));
+    el('i', null, (t.full ? "to'liq · " : '') + (!t.q.length ? 'matn' : !s ? t.q.length + ' savol' : live ? answered(s) + ' / ' + t.q.length : score(t, s).ok + ' / ' + t.q.length)), el('u', { style: 'width:' + p + '%' }));
 }
 const rnd = rows => { const r = rows.filter(t => t.q.length), f = r.filter(t => !att(t.id)), p = f.length ? f : r; if (p.length) go('t' + p[Math.floor(Math.random() * p.length)].id); };
+const bookName = t => t.b === 'dwu' ? 'Daily Warm-Up · ' + (t.p === 'nf' ? 'Nonfiction' : 'Fiction') : 'IELTS Thematic';
+const bookCard = (no, name, sub, ts, hash, extra) => { const f = ts.filter(t => att(t.id) && att(t.id).run === 'done').length;
+  return el('button', { class: 'book', onclick: () => go(hash) }, el('em', null, no), el('strong', null, name), el('small', null, sub), el('small', null, ts.length + ' test' + (extra || '') + ' · ' + f + ' yakunlangan'), el('u', { style: 'width:' + f / (ts.length || 1) * 100 + '%' })); };
 function home() {
   const all = D.filter(t => t.q.length);
-  let done = 0, ok = 0, fin = 0, cont = null;
-  all.forEach(t => { const s = att(t.id); if (s) { const c = score(t, s); done += c.done; ok += c.ok; if (s.run === 'done') fin++; else if (!cont || s.start > att(cont.id).start) cont = t; } });
-  const b = v => el('b', null, String(v));
-  app.append(el('div', { class: 'lead' }, el('span', { class: 'eyebrow' }, 'Reading mashqxonasi'), el('h1', null, "O'qing, belgilang, tushuning"),
-      done ? el('p', { class: 'stat' }, b(fin), ' / ' + all.length + ' test yakunlangan · aniqlik ', b(Math.round(ok / done * 100) + '%'), ' · ', b(streak()), ' kun ketma-ket')
-        : el('p', { class: 'stat' }, all.length + ' ta test, ' + BOOKS.length + ' ta kitob. Natijalar faqat shu brauzerda saqlanadi.'),
-      el('div', { class: 'row', style: 'margin-top:6px' }, cont ? btn('Davom ettirish: ' + label(cont), () => go('t' + cont.id), 'main big') : btn('Tasodifiy testni boshlash', () => rnd(all), 'main big'), cont ? btn('Tasodifiy test', () => rnd(all)) : '')),
-    el('div', { class: 'books' }, BOOKS.map((bk, i) => {
-      const ts = all.filter(t => t.b === bk.id), f = ts.filter(t => att(t.id) && att(t.id).run === 'done').length;
-      return el('button', { class: 'book', onclick: () => go('b-' + bk.id) }, el('em', null, '0' + (i + 1)), el('strong', null, bk.name), el('small', null, bk.sub),
-        el('small', null, ts.length + ' test · ' + bk.parts.filter(([k]) => ts.some(t => t.p === k)).length + ' qism · ' + f + ' yakunlangan'), el('u', { style: 'width:' + f / (ts.length || 1) * 100 + '%' }));
-    })));
+  let done = 0, ok = 0, fin = 0; const on = [];
+  all.forEach(t => { const s = att(t.id); if (s) { const c = score(t, s); done += c.done; ok += c.ok; if (s.run === 'done') fin++; else on.push(t); } });
+  on.sort((a, b) => att(b.id).start - att(a.id).start);
+  const stat = (v, n) => el('span', null, el('b', null, String(v)), n);
+  app.append(...[el('div', { class: 'lead' }, el('span', { class: 'eyebrow' }, 'Reading mashqxonasi'), el('h1', null, "O'qing, belgilang, tushuning"),
+      el('div', { class: 'stats' }, stat(fin + ' / ' + all.length, 'yakunlangan'), stat(on.length, 'tugallanmagan'), stat(done ? Math.round(ok / done * 100) + '%' : '-', 'aniqlik'), stat(streak(), 'kun ketma-ket'), stat(Object.keys(S.words).length, "so'z")),
+      el('div', { class: 'row', style: 'margin-top:6px' }, btn('Tasodifiy test', () => rnd(all), 'main'), btn('Qidirish', search))),
+    on.length ? el('h2', { class: 'sec tight' }, 'Davom ettirish', el('small', null, on.length + ' ta tugallanmagan')) : null,
+    on.length ? el('div', { class: 'list' }, on.slice(0, more.on ? on.length : 6).map(item)) : null,
+    on.length > 6 ? el('div', { class: 'row', style: 'margin-top:8px' }, btn(more.on ? "Yig'ish" : 'Hammasi (' + on.length + ')', () => { more.on = !more.on; route(); }, 'sm')) : null,
+    el('h2', { class: 'sec tight' }, 'Kitoblar'),
+    el('div', { class: 'books', style: 'margin-top:10px' }, BOOKS.map((bk, i) => { const ts = all.filter(t => t.b === bk.id); return bookCard('0' + (i + 1), bk.name, bk.sub, ts, 'b-' + bk.id, bk.id === 'dwu' ? ' · 2 kitob' : ' · ' + ts.filter(t => t.full).length + " to'liq matnli"); }))].filter(Boolean));
+}
+function shelf(bk) {
+  head(bk.name);
+  app.append(el('p', { class: 't' }, 'Kitobni tanlang.'), el('div', { class: 'books' }, bk.parts.map(([k, name], i) => { const ts = D.filter(t => t.b === bk.id && t.p === k);
+    return bookCard('0' + (i + 1), name, [...new Set(ts.map(t => t.sec))].slice(0, 4).join(', ') + '…', ts, 'b-' + bk.id + '-' + k); })));
+}
+const subBook = (bk, k) => { const mine = D.filter(t => t.b === bk.id && t.p === k); return { id: bk.id + '-' + k, name: bk.parts.find(p => p[0] === k)[1], mine, key: t => t.sec, parts: [...new Set(mine.map(t => t.sec))].map(x => [x, x]) }; };
+/* kitob va test arxivining asl matni: o'zgartirilmagan holda */
+let kitobQ = null;
+const kitobLoad = () => kitobQ || (kitobQ = new Promise(ok => { const x = el('script', { src: 'resurs-kitob.js' }); x.onload = ok; x.onerror = () => { window.KITOB = { kitob: [], testlar: [] }; ok(); }; document.head.append(x); }));
+function original() {
+  head('Asl matn');
+  const list = el('div'); let q = '';
+  const block = (name, text) => { const d = el('details', { class: 'box', ontoggle: () => { if (d.open && !d.querySelector('pre')) d.append(el('pre', { class: 'asl' }, text)); } }, el('summary', null, name)); return d; };
+  function fill() {
+    list.textContent = ''; const K = window.KITOB, has = x => x.toLowerCase().includes(q.toLowerCase());
+    const pages = K.kitob.map((x, i) => [i + 1, x]).filter(([, x]) => x.trim() && has(x)), ts = K.testlar.filter(([n, name, x]) => has(n + ' ' + name + ' ' + x));
+    list.append(el('h2', { class: 'sec' }, 'Thematic IELTS kitobi (parcha)', el('small', null, pages.length + ' sahifa')), ...pages.map(([n, x]) => block(n + '-sahifa · ' + x.trim().split(/\n/).map(l => l.trim()).filter(l => l && !/^\d+$/.test(l)).slice(0, 2).join(' '), x)),
+      el('h2', { class: 'sec' }, 'Test fayllari', el('small', null, ts.length + ' ta')), ...ts.slice(0, q ? 60 : 300).map(([n, name, x]) => block((n || '') + '. ' + name, x)));
+  }
+  app.append(el('p', { class: 't' }, "PDF'lardan olingan matn o'zgartirilmagan. Javob kalitlari ham shu yerda."), el('input', { type: 'search', placeholder: 'Matn ichidan qidirish', style: 'width:100%', oninput: e => { q = e.target.value; if (window.KITOB) fill(); } }), list);
+  list.append(el('p', { class: 't' }, 'Yuklanmoqda…'));
+  kitobLoad().then(() => { if (list.isConnected) fill(); });
 }
 function book(bk) {
   if (curBook !== bk.id) { curBook = bk.id; ftype = 'all'; fmode = 'all'; filter = ''; more = {}; }
-  const mine = D.filter(t => t.b === bk.id), parts = bk.parts.filter(([k]) => mine.some(t => t.p === k));
+  const key = bk.key || (t => t.p), mine = bk.mine || D.filter(t => t.b === bk.id), parts = bk.parts.filter(([k]) => mine.some(t => key(t) === k));
   const list = el('div'), tchips = el('div', { class: 'chips' });
   const pool = () => mine.filter(t => ((t.no || t.id) + ' ' + t.t + ' ' + (t.sec || '')).toLowerCase().includes(filter.toLowerCase())).filter(t => {
     const s = att(t.id), c = s && score(t, s);
-    return (ftype === 'all' || t.p === ftype) && (fmode === 'all' || (fmode === 'new' && !s) || (fmode === 'on' && s && s.run === 'on') || (fmode === 'done' && s && s.run === 'done') || (fmode === 'wrong' && c && c.ok < c.done));
+    return (ftype === 'all' || key(t) === ftype) && (fmode === 'all' || (fmode === 'new' && !s) || (fmode === 'on' && s && s.run === 'on') || (fmode === 'done' && s && s.run === 'done') || (fmode === 'wrong' && c && c.ok < c.done));
   });
   function fill() {
     list.textContent = '';
     const rows = pool();
     if (!rows.length) { list.append(el('p', { class: 't', style: 'margin-top:16px' }, 'Mos test topilmadi.')); return; }
+    const full = rows.filter(t => t.full);
+    if (full.length && ftype === 'all' && !filter && fmode === 'all') list.append(el('h2', { class: 'sec' }, "To'liq testlar: matn va savollar bilan", el('small', null, full.length + ' ta')), el('div', { class: 'list' }, full.map(item)));
     parts.forEach(([g, name], pi) => {
-      const r = rows.filter(t => t.p === g); if (!r.length) return;
+      const r = rows.filter(t => key(t) === g); if (!r.length) return;
       const all = more[g] || ftype === g || !!filter || fmode !== 'all';
-      list.append(el('h2', { class: 'sec' }, (pi + 1) + '-qism: ' + name, el('small', null, r.length + ' ta')));
-      if (all && r[0].sec) [...new Set(r.map(t => t.sec))].forEach(sec => list.append(el('h3', { class: 'sub' }, sec), el('div', { class: 'list' }, r.filter(t => t.sec === sec).map(item))));
+      list.append(el('h2', { class: 'sec' }, bk.key ? name : (pi + 1) + '-qism: ' + name, el('small', null, r.length + ' ta')));
+      if (all && r[0].sec && !bk.key) [...new Set(r.map(t => t.sec))].forEach(sec => list.append(el('h3', { class: 'sub' }, sec), el('div', { class: 'list' }, r.filter(t => t.sec === sec).map(item))));
       else list.append(el('div', { class: 'list' }, (all ? r : r.slice(0, 6)).map(item)));
       if (r.length > 6 && ftype !== g && !filter && fmode === 'all') list.append(el('div', { class: 'row', style: 'margin-top:8px' }, btn(more[g] ? "Yig'ish" : 'Yana ' + (r.length - 6) + ' ta', () => { more[g] = !more[g]; fill(); }, 'sm')));
     });
@@ -495,7 +623,7 @@ function book(bk) {
   head(bk.name);
   app.append(el('div', { class: 'row grow' }, el('input', { type: 'search', placeholder: 'Raqam yoki mavzu', value: filter, oninput: e => { filter = e.target.value; fill(); } }),
       el('select', { 'aria-label': 'Holat', onchange: e => { fmode = e.target.value; fill(); } }, [['all', 'Barcha holat'], ['new', 'Yangi'], ['on', 'Davom etayotgan'], ['done', 'Yakunlangan'], ['wrong', 'Xatosi bor']].map(([v, n]) => el('option', { value: v, selected: fmode === v ? '' : null }, n))),
-      btn('Tasodifiy', () => rnd(pool()))),
+      btn('Tasodifiy', () => rnd(pool())), bk.id === 'ielts' ? btn('Asl matn', () => go('asl')) : ''),
     tchips, list);
   drawChips(); fill();
 }
@@ -511,7 +639,7 @@ function gallery() {
 function wordRow(w, help, hidden, role) {
   const r = find(w) || { w, uz: '', ipa: '', syn: [] };
   return el('div', { class: 'vw' }, el('div', null, el('b', null, r.w), ' ', el('span', { class: 't' }, r.ipa ? '/' + r.ipa + '/' : ''), role ? el('span', { class: 'role' }, role) : null),
-    el('div', { class: 'row' }, btn('Talaffuz', () => say(r.w), 'sm'), starBtn(r.w)),
+    el('div', { class: 'row' }, soundBtn(r.w), starBtn(r.w)),
     el('div', { class: 'uz' + (hidden ? ' hid' : ''), onclick: e => e.currentTarget.classList.toggle('hid') }, r.uz),
     help.syn && r.syn.length ? el('div', { class: 'syn' }, '= ' + r.syn.join(', ')) : null);
 }
@@ -520,42 +648,59 @@ function passageBox(t, after) {
   return el('div', null, el('p', { class: 't' }, "Arxivda passage matni yo'q. Kitobdagi matnni qo'ysangiz, uni savollar yonida o'qib, rang bilan belgilab, izoh yozib ishlaysiz. Matn faqat shu brauzerda saqlanadi."), ta,
     el('div', { class: 'row', style: 'margin-top:8px' }, btn('Matnni saqlash', () => { const v = ta.value.trim(); if (v) S.px[t.id] = v; else delete S.px[t.id]; delete S.hl['p' + t.id]; save(); toast(v ? 'Matn saqlandi' : "Matn o'chirildi"); if (after) after(); }, 'main')));
 }
+const SPEED = [['Tez', 200, 180, 10, 15], ['Standart', 130, 120, 18, 28], ['Erkin', 90, 85, 30, 45]];
+const wc = x => (String(x || '').match(/[A-Za-z0-9’'-]+/g) || []).length;
+const ms = x => x < 60 ? x + ' s' : Math.floor(x / 60) + ' daq' + (x % 60 ? ' ' + x % 60 + ' s' : '');
+function budget(t, lvl) {
+  const [, wr, wq, ch, wr2] = SPEED[lvl], psg = t.px || S.px[t.id];
+  const read = Math.round((psg ? wc(psg) : 850) / wr * 60);
+  const qw = t.q.reduce((n, q) => n + (q.qt ? wc(q.qt) + wc(Object.values(q.o || {}).join(' ')) : 0), 0) || (t.ins ? wc(t.ins) : t.q.length * 15);
+  const ques = Math.round(qw / wq * 60), pick = t.q.reduce((n, q) => n + (q.o || q.ch ? ch : wr2), 0);
+  return { read, ques, pick, min: Math.max(2, Math.ceil((read + ques + pick) / 60)), est: !psg };
+}
 function intro(t) {
   const o = Object.assign({ mode: 'practice', tr: true, syn: true, time: 0, onw: 'retry' }, S.opt), k = D.indexOf(t), n = t.q.length;
   head('', k > 0 && D[k - 1].b === t.b ? btn('Oldingi', () => go('t' + D[k - 1].id), 'sm') : null, k < D.length - 1 && D[k + 1].b === t.b ? btn('Keyingi', () => go('t' + D[k + 1].id), 'sm') : null);
   if (!n) { app.append(el('h2', null, label(t)), el('p', { class: 't' }, 'Bu testdan savollar avtomatik ajratilmadi. Quyida uning to\'liq matni.'), el('div', { class: 'box' }, reader('x' + t.id, t.x || '', FULL))); return; }
   const bk = BOOKS.find(b => b.id === t.b) || { name: '', parts: [] }, part = (bk.parts.find(p => p[0] === t.p) || [])[1];
-  const PRE = [['Tez', 1], ['Standart', 1.5], ['Erkin', 2.5]].map(([nm, m]) => [nm, Math.max(3, Math.round(n * m))]);
-  o.cus = o.time && !PRE.some(p => p[1] === o.time) ? 1 : 0;
+  const BUD = [0, 1, 2].map(i => budget(t, i)), PRE = BUD.map((b, i) => [SPEED[i][0], b.min]);
+  for (let i = 1; i < 3; i++) PRE[i][1] = Math.max(PRE[i][1], PRE[i - 1][1] + 1);
+  if (o.lvl == null) o.lvl = o.time ? 1 : -1;
+  if (o.lvl >= 0) o.time = PRE[o.lvl][1];
+  o.cus = o.lvl === -2 ? 1 : 0;
+  const plan = el('p', { class: 't', style: 'margin:6px 0 0;grid-column:1/-1' });
   const modes = el('div', { class: 'modes' }), timeSeg = el('div', { class: 'seg' }), sumEl = el('small'), wrongRow = el('div', { class: 'srow' });
-  const custom = el('input', { type: 'number', min: 1, max: 180, placeholder: 'daqiqa', style: 'width:110px', oninput: e => { o.time = Math.max(0, Math.min(180, Math.round(+e.target.value) || 0)); draw(); } });
+  const custom = el('input', { type: 'number', min: 1, max: 180, placeholder: 'daqiqa', style: 'width:110px', oninput: e => { o.lvl = -2; o.time = Math.max(0, Math.min(180, Math.round(+e.target.value) || 0)); draw(); } });
   const seg = (list, get, set) => { const d = el('div', { class: 'seg' }), r = () => { d.textContent = ''; list.forEach(([v, nm]) => d.append(btn(nm, () => { set(v); r(); draw(); }, get() === v ? 'on' : ''))); }; r(); return d; };
   const YN = [[true, 'Yoqilgan'], [false, "O'chirilgan"]];
   function draw() {
-    if (o.mode === 'exam' && !o.time) { o.time = PRE[1][1]; o.cus = 0; }
+    if (o.mode === 'exam' && !o.time) { o.lvl = 1; o.time = PRE[1][1]; o.cus = 0; }
     modes.textContent = '';
     [['practice', 'Mashq', "Har javob darhol tekshiriladi. Yordam va xato tahlili bor."], ['exam', 'Imtihon', "Yordam yo'q, vaqt majburiy, nusxalash yopiq. Natija yakunda."]].forEach(([v, nm, d]) =>
       modes.append(el('button', { type: 'button', class: o.mode === v ? 'on' : '', 'aria-pressed': o.mode === v, onclick: () => { o.mode = v; draw(); } }, el('b', null, nm), el('small', null, d))));
     timeSeg.textContent = '';
-    if (o.mode !== 'exam') timeSeg.append(btn('Vaqtsiz', () => { o.time = 0; o.cus = 0; draw(); }, !o.cus && !o.time ? 'on' : ''));
-    PRE.forEach(([nm, m]) => timeSeg.append(btn(nm + ' · ' + m + ' daq', () => { o.time = m; o.cus = 0; draw(); }, !o.cus && o.time === m ? 'on' : '')));
-    timeSeg.append(btn("O'zim", () => { o.cus = 1; draw(); custom.focus(); }, o.cus ? 'on' : ''));
+    if (o.mode !== 'exam') timeSeg.append(btn('Vaqtsiz', () => { o.time = 0; o.lvl = -1; o.cus = 0; draw(); }, !o.cus && !o.time ? 'on' : ''));
+    PRE.forEach(([nm, m], i) => timeSeg.append(btn(nm + ' · ' + m + ' daq', () => { o.time = m; o.lvl = i; o.cus = 0; draw(); }, !o.cus && o.lvl === i ? 'on' : '')));
+    timeSeg.append(btn("O'zim", () => { o.cus = 1; o.lvl = -2; draw(); custom.focus(); }, o.cus ? 'on' : ''));
     custom.hidden = !o.cus; if (o.cus && document.activeElement !== custom) custom.value = o.time || '';
     wrongRow.hidden = o.mode === 'exam';
+    const b = BUD[o.lvl >= 0 ? o.lvl : 1];
+    plan.textContent = 'Reja' + (b.est ? ' (matn hajmi taxminiy)' : '') + ': matnni o‘qish ' + ms(b.read) + ' · savollarni o‘qish ' + ms(b.ques) + ' · javob tanlash ' + ms(b.pick);
     sumEl.textContent = (o.time ? o.time + ' daqiqa' : 'Vaqtsiz') + ' · ' + ([o.tr && 'tarjima', o.syn && 'sinonim'].filter(Boolean).join(', ') || "so'z yordamisiz");
   }
   const words = el('div'), hide = { v: false }, tk = L.tk[t.id] || [];
   const drawWords = () => { words.textContent = ''; tk.forEach(w => words.append(wordRow(w, o, hide.v))); };
   const start = () => {
     if (o.mode === 'exam' && !o.time) o.time = PRE[1][1];
-    S.opt = { mode: o.mode, tr: o.tr, syn: o.syn, time: o.time, onw: o.onw };
-    S.t[t.id] = { opt: Object.assign({}, S.opt), ans: {}, res: {}, help: {}, flag: {}, open: {}, run: 'on', start: Date.now() }; save(); route();
+    S.opt = { mode: o.mode, tr: o.tr, syn: o.syn, time: o.time, lvl: o.lvl, onw: o.onw };
+    const b = BUD[o.lvl >= 0 ? o.lvl : 1];
+    S.t[t.id] = { opt: Object.assign({ plan: [b.read, b.ques, b.pick] }, S.opt), ans: {}, res: {}, help: {}, flag: {}, open: {}, run: 'on', start: Date.now() }; save(); route();
   };
   wrongRow.append(el('b', null, 'Xato javobda'), seg([['retry', 'Qayta urinaman'], ['reveal', "Tahlil darhol ochilsin"]], () => o.onw, v => { o.onw = v; }));
   app.append(el('div', { class: 'start' },
       el('div', { class: 'sthead' }, el('div', null, el('span', { class: 'eyebrow' }, [bk.name, t.sec || part].filter(Boolean).join(' · ')), el('h1', null, label(t)),
         el('p', { class: 't' }, n + ' ta savol · ' + [...new Set(t.q.map(q => TYPES[q.ty]))].join(', '))), t.im ? picture(t) : ''),
-      modes, el('div', { class: 'go' }, btn('Boshlash', start, 'main big'), sumEl),
+      modes, el('div', { class: 'go' }, btn('Boshlash', start, 'main big'), sumEl), plan,
       t.px || S.px[t.id] ? '' : el('p', { class: 'hint warn', style: 'margin:0' }, el('small', null, "Passage matni yo'q"), "Bu test arxivida faqat javob va izohlar bor. Matnni pastdagi “Passage matni” bo'limiga qo'ysangiz, savollar yonida o'qiysiz.")),
     el('details', { class: 'box' }, el('summary', null, "Qo'shimcha sozlamalar"),
       el('div', { style: 'margin-top:10px' },
@@ -566,6 +711,7 @@ function intro(t) {
     tk.length ? el('details', { class: 'box' }, el('summary', null, "Kalit so'zlar bilan tanishish (" + tk.length + ' ta)'),
       el('p', { class: 't' }, "Javob bo'ladigan so'zlar bu ro'yxatga kiritilmagan."),
       el('div', { class: 'row' }, btn("Tarjimani yashirish / ko'rsatish", () => { hide.v = !hide.v; drawWords(); }, 'sm'), btn('Hammasini saqlash', () => { tk.forEach(w => { S.words[w] = S.words[w] || { box: 0 }; }); save(); drawWords(); }, 'sm')), words) : '',
+    el('details', { class: 'box' }, el('summary', null, 'Bu turdagi savollarni qanday yechish'), [...new Set(t.q.map(q => q.ty))].filter(k => TIPS[k]).map(k => el('div', null, el('h3', { style: 'margin-top:12px' }, TYPES[k]), TIPS[k].map((x, i) => el('p', null, (i + 1) + '. ' + x))))),
     t.px ? '' : el('details', { class: 'box' }, el('summary', null, 'Passage matni' + (S.px[t.id] ? ' (saqlangan)' : '')), passageBox(t, route)));
   draw(); drawWords();
 }
@@ -578,11 +724,14 @@ function run(t, s) {
   const lim = (s.opt.time != null ? s.opt.time : exam ? s.opt.min || 20 : 0) * 60;
   const help = fin ? FULL : s.opt.tr || s.opt.syn ? s.opt : null;
   const cards = [], nav = el('div', { class: 'nav' }), clock = el('span', { class: 'clock' }), sum = el('span'), prog = el('i');
+  let cur = Math.min(s.cur || 0, t.q.length - 1), zone = 'read', paused = 0, one = !S.all, jump = i => cards[i].box.scrollIntoView({ behavior: 'smooth', block: 'center' }), after = null;
   function finish() {
     t.q.forEach((q, i) => { if (!(i in s.res)) s.res[i] = correct(s.ans[i], q.a || ''); });
     s.run = 'done'; s.end = Date.now(); touch(); save(); S.view = 'q'; route();
   }
-  function tick() {
+  function tick(first) {
+    if (paused) return;
+    if (!fin && first !== true && !document.hidden) { const m = s.tm = s.tm || { read: 0, ques: 0, pick: 0, q: {} }; m[zone]++; if (zone !== 'read') m.q[cur] = (m.q[cur] || 0) + 1; save(); }
     const used = Math.floor(((s.end || Date.now()) - s.start) / 1000);
     if (lim && !fin) {
       const left = lim - used;
@@ -592,11 +741,71 @@ function run(t, s) {
   }
   function refresh() {
     nav.textContent = '';
-    t.q.forEach((q, i) => nav.append(btn(q.n, () => { setView('q'); cards[i].box.scrollIntoView({ behavior: 'smooth', block: 'center' }); },
-      [i in s.res && (!exam || fin) ? (s.res[i] ? 'ok' : 'no') : s.ans[i] ? 'fill' : '', s.flag[i] ? 'f' : ''].join(' '))));
+    t.q.forEach((q, i) => nav.append(btn(q.n, () => { if (fin) setView('q'); jump(i); },
+      [i in s.res && (!exam || fin) ? (s.res[i] ? 'ok' : 'no') : s.ans[i] ? 'fill' : '', s.flag[i] ? 'f' : '', !fin && i === cur ? 'cur' : ''].join(' '))));
     const c = score(t, s);
     prog.style.width = answered(s) / t.q.length * 100 + '%';
+    if (after) after();
     sum.textContent = fin ? c.ok + " to'g'ri / " + t.q.length : answered(s) + ' / ' + t.q.length + ' javob';
+  }
+  /* javob tanlangach keyingi savolga o'tish: imtihonda doim, mashqda faqat to'g'ri javobda */
+  function auto(i) { if (fin || !one || S.noauto || i + 1 >= t.q.length || (!exam && !s.res[i])) return; setTimeout(() => { if (cur === i && location.hash === '#t' + t.id) jump(i + 1); }, exam ? 260 : 750); }
+  function notes() {
+    const old = $('note'); if (old) { old.remove(); return; }
+    const ta = el('textarea', { placeholder: "Bu test bo'yicha qaydlaringiz", oninput: e => { S.note[t.id] = e.target.value; save(); } }, S.note[t.id] || '');
+    app.append(el('div', { id: 'note' }, el('div', { class: 'row' }, el('b', null, 'Qaydlar'), btn('Yopish', () => $('note').remove(), 'sm')), ta)); ta.focus();
+  }
+  const quit = () => { if (confirm("Shu testdagi javoblaringiz o'chirilib, tanlov oynasi ochilsinmi?")) { delete S.t[t.id]; save(); route(); } };
+  const ask = () => { const empty = t.q.length - answered(s); if (!empty || confirm(empty + " ta savol bo'sh. Yakunlansinmi?")) finish(); };
+  const wordFind = () => el('input', { type: 'search', placeholder: "So'z qidirish: yozib Enter bosing", onkeydown: e => { if (e.key === 'Enter' && e.target.value.trim()) showWord(e.target.value, help); } });
+  const sheet = () => el('div', null, t.img ? el('img', { class: 'diag', src: t.img, alt: 'Savol diagrammasi', title: 'Kattalashtirish', onclick: e => e.currentTarget.classList.toggle('big') }) : '', reader('i' + t.id, t.ins, help));
+  function workspace() {
+    const psg = t.px || S.px[t.id], need = !!t.ins && t.q.some(q => !q.qt), live = el('span', { class: 'live' }), pos = el('span');
+    const wp = el('section', { class: 'wp' }), wqs = el('div', { class: 'wqs' }), wcard = el('div', { class: 'wcard' }), wq = el('section', { class: 'wq' }), main = el('div', { class: 'wmain' + (psg ? '' : ' solo') }, psg ? wp : '', wq);
+    const ws = el('div', { class: 'ws' });
+    nav.className = 'wnav';
+    const RAT = [[58, 42], [70, 30], [46, 54]];
+    const ratio = () => { const r = RAT[S.ratio || 0]; main.style.setProperty('--a', r[0] + 'fr'); main.style.setProperty('--b', r[1] + 'fr'); };
+    const size = d => { S.fs = Math.max(14, Math.min(26, (S.fs || 17) + d)); save(); applyTheme(); };
+    const bAll = btn('', () => { one = !one; S.all = one ? 0 : 1; save(); show(cur); }), bAuto = btn('', () => { S.noauto = S.noauto ? 0 : 1; save(); label2(); }, 'kb');
+    const label2 = () => { bAll.textContent = one ? 'Hammasi' : 'Bittadan'; bAuto.textContent = 'Avto o\'tish: ' + (S.noauto ? "yo'q" : 'ha'); };
+    const veil = el('div', { class: 'wpause', hidden: '' }, btn('Davom etish', () => { s.start += Date.now() - paused; paused = 0; veil.hidden = true; ws.classList.remove('paused'); save(); tick(true); }, 'main big'));
+    const pause = () => { paused = Date.now(); veil.hidden = false; ws.classList.add('paused'); };
+    function show(i) {
+      cur = Math.max(0, Math.min(t.q.length - 1, i)); s.cur = cur; zone = 'ques'; save();
+      cards.forEach((c, k) => { c.box.hidden = one && k !== cur; });
+      wq.classList.toggle('all', !one); label2(); refresh();
+      if (one) wcard.scrollTop = 0; else cards[cur].box.scrollIntoView({ block: 'nearest' });
+    }
+    jump = show;
+    after = () => {
+      const c = score(t, s); pos.textContent = (cur + 1) + ' / ' + t.q.length + ' · javob berildi: ' + answered(s);
+      live.textContent = ''; if (!exam) live.append(el('b', null, '✓ ' + c.ok), el('i', null, '✗ ' + (c.done - c.ok)));
+      const on = nav.children[cur]; if (on) nav.scrollLeft = on.offsetLeft - nav.clientWidth / 2;
+    };
+    if (psg) wp.append(el('div', { class: 'box' }, t.im ? picture(t, 'in') : '', reader('p' + t.id, psg, help)));
+    if (help) wqs.append(wordFind());
+    if (t.ins) wqs.append(need ? el('div', { class: 'box' }, el('h3', null, "Savol varag'i"), sheet()) : el('details', { class: 'box' }, el('summary', null, "Ko'rsatma"), sheet()));
+    if (!psg) wqs.append(el('details', { class: 'box' }, el('summary', null, "Passage matnini qo'shish"), passageBox(t, route)));
+    t.q.forEach((q, i) => wcard.append(card(q, i)));
+    wq.classList.toggle('sheet', need);
+    wq.append(wqs, wcard, el('div', { class: 'wfoot' }, btn('← Oldingi', () => show(cur - 1)), pos, btn('Keyingi →', () => show(cur + 1), 'main')));
+    ws.append(el('div', { class: 'wbar' }, btn('✕', quit), el('h2', null, label(t)), clock, live, exam ? '' : btn('Pauza', pause), btn('Qaydlar', notes), ico('pal', 'Rang tanlash', e => palette(e.currentTarget)), btn('A−', () => size(-1)), btn('A+', () => size(1)),
+      psg ? btn('Kenglik', () => { S.ratio = ((S.ratio || 0) + 1) % 3; save(); ratio(); }) : '', bAll, bAuto, btn('Yakunlash', ask, 'main')), nav, main, veil);
+    app.className = 'wide'; document.body.classList.add('work'); app.append(ws);
+    /* vaqt qayerga ketayotgani: kursor yoki barmoq qaysi qismda bo'lsa, o'sha hisoblanadi */
+    zone = psg ? 'read' : 'ques';
+    ['pointerover', 'pointerdown', 'wheel', 'touchstart'].forEach(ev => { wp.addEventListener(ev, () => { zone = 'read'; }, { passive: true }); wq.addEventListener(ev, e => { zone = e.target.closest('.opts, .chips, .q input, .wfoot') ? 'pick' : 'ques'; }, { passive: true }); });
+    wq.addEventListener('focusin', e => { if (e.target.matches('.q input')) zone = 'pick'; });
+    keyH = e => {
+      if (paused || e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+      const k = e.key.toLowerCase(), n = /^[1-9]$/.test(k) ? +k - 1 : /^[a-j]$/.test(k) ? k.charCodeAt(0) - 97 : -1, b = n >= 0 ? cards[cur].picks()[n] : null;
+      if (b) { zone = 'pick'; b.click(); }
+      else if (k === 'arrowright' || (k === 'enter' && e.target.tagName !== 'BUTTON')) show(cur + 1);
+      else if (k === 'arrowleft') show(cur - 1);
+    };
+    ratio(); cards.forEach(c => c.paint()); show(cur);
+    tick(true); timer = setInterval(tick, 1000);
   }
   function card(q, i) {
     const box = el('div', { class: 'q' }), out = el('div');
@@ -605,41 +814,44 @@ function run(t, s) {
     const bCheck = btn('Tekshirish', check), bHelp = btn('', () => { s.help[i] = (s.help[i] || 0) + 1; save(); paint(); });
     const bAn = btn('', () => { s.open[i] = !isOpen(); save(); paint(); });
     const bSelf = btn("Javobim to'g'ri edi", () => { s.res[i] = true; save(); paint(); });
-    const bFlag = btn('', () => { s.flag[i] = !s.flag[i]; save(); paint(); });
+    const bFlag = ico('flag', "Savolni belgilab qo'yish", () => { s.flag[i] = !s.flag[i]; save(); paint(); }, 'flagb');
     const shown = () => i in s.res && (!exam || fin);
     const isOpen = () => shown() && (s.open[i] !== undefined ? s.open[i] : (fin || s.opt.onw === 'reveal') && !s.res[i]);
     function paint() {
       const sh = shown(), wrong = sh && !s.res[i], open = isOpen();
       box.className = 'q' + (sh ? (s.res[i] ? ' ok' : ' no') : '') + (s.flag[i] ? ' flag' : '');
       inp.disabled = fin; bCheck.hidden = exam || fin || !!q.o;
+      if (pick) [...pick.children].forEach(b => { const me = norm(s.ans[i]) === b.dataset.k; b.className = me ? (sh ? (s.res[i] ? 'on ok' : 'on no') : 'on') : ''; b.disabled = fin; });
       if (opts) [...opts.children].forEach(b => { const k = b.dataset.k, me = norm(s.ans[i]) === k; b.className = (me ? 'on' : '') + (sh && k === norm(q.a) && (s.res[i] || fin || open) ? ' ok' : '') + (sh && me && !s.res[i] ? ' no' : ''); });
       const avail = STEPS.filter(([k]) => q[k]), n = Math.min(s.help[i] || 0, avail.length);
       bHelp.hidden = exam || fin || (sh && s.res[i]) || n >= avail.length || open;
       if (n < avail.length) bHelp.textContent = 'Yordam: ' + avail[n][1].toLowerCase();
       bAn.hidden = !sh; bAn.textContent = open ? 'Tahlilni yopish' : wrong ? 'Nega xato? (javob ochiladi)' : 'Tahlil';
       bSelf.hidden = !(wrong && s.ans[i] && !q.o);
-      bFlag.textContent = s.flag[i] ? 'Belgilangan' : 'Belgilash'; bFlag.className = s.flag[i] ? 'on' : '';
+      bFlag.className = 'ib flagb' + (s.flag[i] ? ' on' : '');
       out.textContent = '';
       if (open) out.append(analysis(t, q, i, s.ans[i], wrong, help));
       else if (!exam && !fin) avail.slice(0, n).forEach(([k, name]) => out.append(el('div', { class: 'hint' }, el('small', null, name), rich(q[k], help, k === 's' ? [[keyList(q), '']] : null))));
       refresh();
     }
     inp.oninput = () => { s.ans[i] = inp.value; delete s.res[i]; delete s.open[i]; save(); paint(); };
-    inp.onkeydown = e => { if (e.key === 'Enter') { check(); const nx = cards[i + 1]; if (nx) nx.inp.focus(); } };
-    const opts = q.o ? el('div', { class: 'opts' }, Object.keys(q.o).sort().map(k => el('button', { type: 'button', 'data-k': k, onclick: () => { if (fin) return; inp.value = k; inp.oninput(); check(); } }, el('b', null, k.toUpperCase()), el('span', null, q.o[k])))) : null;
-    if (opts) inp.hidden = true;
-    const quick = q.ty === 'tfng' ? ['TRUE', 'FALSE', 'NOT GIVEN'] : q.ty === 'ynng' ? ['YES', 'NO', 'NOT GIVEN'] : null;
+    inp.onkeydown = e => { if (e.key === 'Enter') { check(); const nx = cards[i + 1]; if (nx) { jump(i + 1); nx.inp.focus(); } } };
+    const opts = q.o ? el('div', { class: 'opts' }, Object.keys(q.o).sort().map(k => el('button', { type: 'button', 'data-k': k, onclick: () => { if (fin) return; inp.value = k; inp.oninput(); check(); auto(i); } }, el('b', null, k.toUpperCase()), el('span', null, q.o[k])))) : null;
+    const pick = q.ch && !q.o ? el('div', { class: 'chips', style: 'padding:0 0 8px' }, q.ch.map(v => el('button', { type: 'button', 'data-k': norm(v), onclick: () => { if (fin) return; inp.value = v; inp.oninput(); check(); auto(i); } }, v))) : null;
+    if (opts || pick) inp.hidden = true;
+    const quick = q.ch || q.o ? null : q.ty === 'tfng' ? ['TRUE', 'FALSE', 'NOT GIVEN'] : q.ty === 'ynng' ? ['YES', 'NO', 'NOT GIVEN'] : null;
     box.append(el('h3', null, 'Savol ' + q.n + ' · ' + TYPES[q.ty], q.h ? [' · ', q.h] : null),
-      quick && !fin ? el('div', { class: 'row', style: 'margin-bottom:8px' }, quick.map(v => btn(v, () => { inp.value = v; inp.oninput(); }, 'sm'))) : '',
-      q.qt ? el('p', { class: 'qt' }, rich(q.qt, help)) : '', opts || '', el('div', { class: 'row' }, inp, bCheck, bHelp, bAn, bSelf, bFlag), out);
-    cards.push({ box, inp, paint, check });
+      quick && !fin ? el('div', { class: 'row', style: 'margin-bottom:8px' }, quick.map(v => btn(v, () => { inp.value = v; inp.oninput(); check(); auto(i); }, 'sm'))) : '',
+      q.qt ? el('p', { class: 'qt' }, rich(q.qt, help)) : '', opts || '', pick || '', el('div', { class: 'row' }, inp, bCheck, bHelp, bAn, bSelf), bFlag, out);
+    cards.push({ box, inp, paint, check, picks: () => [...box.querySelectorAll('.opts button, .chips button')] });
     return box;
   }
+  if (!fin) { workspace(); return; }
   /* chap oyna: passage yoki (yakunda) javoblar matni */
   const psg = t.px || S.px[t.id], two = !!psg || fin, pa = el('div', { class: 'pa' }), pq = el('div', { class: 'pq' }), split = el('div', { class: 'split' + (two ? ' two' : '') }, pa, pq), seg = el('div', { class: 'seg' });
   let view = S.view === 'x' && !fin ? 'q' : S.view || 'q';
   function setView(v) {
-    view = v; S.view = v; split.className = 'split' + (two ? ' two' : '') + (t.px ? ' stack' : '') + ' v-' + v; seg.hidden = !!t.px;
+    view = v; S.view = v; split.className = 'split' + (two ? ' two' : '') + (t.b === 'dwu' ? ' stack' : '') + ' v-' + v; seg.hidden = t.b === 'dwu';
     seg.textContent = '';
     [['q', 'Savollar', 'segq'], ['p', 'Matn'], fin && t.x ? ['x', "To'liq matn (javob va izohlar)"] : null].filter(Boolean).forEach(([k, n, c]) => seg.append(btn(n, () => setView(k), (view === k ? 'on ' : '') + (c || ''))));
     pa.textContent = '';
@@ -652,7 +864,7 @@ function run(t, s) {
   }
   app.className = two ? 'wide' : '';
   const chosen = [s.opt.tr && 'tarjima', s.opt.syn && 'sinonim'].filter(Boolean).join(' va ');
-  head(label(t), btn(fin ? 'Qayta ishlash' : 'Bekor qilish', () => { if (confirm("Shu testdagi javoblaringiz o'chirilib, tanlov oynasi ochilsinmi?")) { delete S.t[t.id]; save(); route(); } }));
+  head(label(t), btn('Qayta ishlash', quit), btn('Qaydlar', notes));
   app.append(el('p', { class: 't' }, (exam ? 'Imtihon rejimi. ' : 'Mashq rejimi. ') + (fin ? "Test yakunlangan: so'z yordami to'liq ochiq." : chosen ? "So'z yordami: " + chosen + " (so'zni bosing)." : "So'z yordami tanlanmagan.")),
     el('div', { class: 'row top' }, clock, sum, fin ? null : btn('Yakunlash', () => { const empty = t.q.length - answered(s); if (!empty || confirm(empty + " ta savol bo'sh. Yakunlansinmi?")) finish(); }, 'main')),
     el('div', { class: 'prog' }, prog), nav, seg, split);
@@ -663,22 +875,41 @@ function run(t, s) {
       el('div', null, el('h3', null, c.ok + ' / ' + t.q.length + " to'g'ri · " + fmt(Math.floor((s.end - s.start) / 1000))),
         el('p', null, pct === 100 ? "Mukammal. Hammasi to'g'ri." : pct >= 80 ? "Zo'r natija. Qolgan xatolarni ko'rib chiqing." : pct >= 50 ? "Yomon emas. Qizil savollar tahlili pastda ochiq." : "Bu testni tahlil bilan qayta ishlash foydali."),
         Object.entries(by).map(([n, v]) => el('p', { class: 't' }, n + ': ' + v[0] + ' / ' + v[1])), s.leave ? el('p', { class: 't' }, 'Oynadan chiqish yoki ekran tasviriga urinish: ' + s.leave + ' marta') : '')));
+    if (s.tm) {
+      const m = s.tm, pl = s.opt.plan || [], w = wc(t.px || S.px[t.id]), slow = Object.entries(m.q).sort((a, b) => b[1] - a[1])[0];
+      const box = (v, name, extra) => el('div', null, el('small', null, name), el('b', null, ms(v)), extra ? el('small', null, extra) : '');
+      pq.append(el('div', { class: 'box' }, el('h3', null, 'Vaqt qayerga ketdi'), el('div', { class: 'times' },
+        box(m.read, "Matnni o'qish", [pl[0] ? 'reja ' + ms(pl[0]) : '', w && m.read >= 15 ? Math.round(w / (m.read / 60)) + " so'z/daq" : ''].filter(Boolean).join(' · ')),
+        box(m.ques, "Savollarni o'qish", pl[1] ? 'reja ' + ms(pl[1]) : ''),
+        box(m.pick, 'Javob tanlash va yozish', pl[2] ? 'reja ' + ms(pl[2]) : '')),
+        slow ? el('p', { class: 't', style: 'margin:8px 0 0' }, "Eng ko'p vaqt olgan savol: " + t.q[+slow[0]].n + ' (' + ms(slow[1]) + "). O'lchov taxminiy: kursor yoki barmoq turgan qismga qarab hisoblanadi.") : ''));
+    }
+    if (pct < 100) pq.append(el('div', { class: 'row' }, btn('Faqat xato savollarni qayta ishlash', () => {
+      t.q.forEach((q, i) => { if (!s.res[i]) { delete s.res[i]; delete s.ans[i]; delete s.help[i]; delete s.open[i]; } });
+      s.run = 'on'; s.start = Date.now(); delete s.tm; delete s.cur; delete s.end; delete s.over; delete s.leave; s.opt = Object.assign({}, s.opt, { mode: 'practice', time: 0 }); save(); route();
+    }, 'main')));
     if (ww.length) pq.append(el('details', { class: 'box', open: '' }, el('summary', null, "Xato savollardagi so'zlar (" + ww.length + ')'),
       el('div', { class: 'row', style: 'margin:8px 0' }, btn('Hammasini saqlash', () => { ww.forEach(x => { S.words[x.w] = S.words[x.w] || { box: 0 }; }); save(); route(); }, 'sm'), btn("So'zlar sahifasi", () => { wmode = 'err'; go('sozlar'); }, 'sm')),
       ww.map(x => wordRow(x.w, FULL, false, x.role))));
   }
-  if (help) pq.append(el('div', { class: 'row grow' }, el('input', { type: 'search', placeholder: "Istalgan inglizcha so'zni yozib Enter bosing", onkeydown: e => { if (e.key === 'Enter' && e.target.value.trim()) showWord(e.target.value, help); } })));
+  if (help) pq.append(el('div', { class: 'row grow' }, wordFind()));
+  if (t.ins) pq.append(el('details', { class: 'box' }, el('summary', null, "Savol varag'i"), sheet()));
   t.q.forEach((q, i) => pq.append(card(q, i)));
-  if (!exam && !fin) pq.append(el('div', { class: 'row' }, btn('Hammasini tekshirish', () => cards.forEach(c => c.check()))));
-  pq.append(el('details', { class: 'box' }, el('summary', null, 'Qaydlarim'), el('textarea', { placeholder: 'Bu test bo\'yicha o\'z qaydlaringiz', style: 'margin-top:10px;min-height:90px', oninput: e => { S.note[t.id] = e.target.value; save(); } }, S.note[t.id] || '')));
   cards.forEach(c => c.paint()); setView(view);
-  tick(); if (!fin) timer = setInterval(tick, 1000);
+  tick(true);
 }
 
 /* ---------- xatolar, so'zlar, sozlamalar ---------- */
 function mistakes() {
   const w = wrongList();
   head('Xatolar daftari');
+  const tur = {}, oxir = D.filter(t => att(t.id) && att(t.id).run === 'done').sort((a, b) => att(b.id).end - att(a.id).end);
+  oxir.forEach(t => { const s = att(t.id); t.q.forEach((q, i) => { const r = tur[q.ty] = tur[q.ty] || [0, 0]; r[1]++; if (s.res[i]) r[0]++; }); });
+  const tr = Object.entries(tur).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1]);
+  if (tr.length) app.append(el('div', { class: 'box' }, el('h3', null, "Savol turlari bo'yicha aniqlik"),
+    tr.map(([k, [ok, n]]) => el('div', { class: 'bar' }, el('span', null, TYPES[k]), el('i', null, el('u', { style: 'width:' + ok / n * 100 + '%' })), el('b', null, Math.round(ok / n * 100) + '%'))),
+    TIPS[tr[0][0]] && tr[0][1][0] < tr[0][1][1] ? el('p', { class: 'hint' }, el('small', null, 'Eng zaif tur uchun maslahat: ' + TYPES[tr[0][0]]), TIPS[tr[0][0]].join(' ')) : ''),
+    el('details', { class: 'box' }, el('summary', null, "So'nggi natijalar"), oxir.slice(0, 10).map(t => { const s = att(t.id); return el('div', { class: 'mkrow' }, el('span', null, label(t), el('em', null, score(t, s).ok + ' / ' + t.q.length + ' · ' + fmt(Math.floor((s.end - s.start) / 1000)) + ' · ' + new Date(s.end).toLocaleDateString('uz'))), btn('Ochish', () => go('t' + t.id), 'sm')); })));
   if (!w.length) { app.append(el('p', { class: 't' }, "Yakunlangan testlarda xato yo'q.")); return; }
   const by = {}; w.forEach(x => { by[x.q.ty] = (by[x.q.ty] || 0) + 1; });
   const top = Object.entries(by).sort((a, b) => b[1] - a[1]);
@@ -735,6 +966,7 @@ function settings() {
       row('Burchaklar', seg([[0, 'Yumaloq'], [1, "O'rtacha"], [2, "To'g'ri"]], S.rad || 0, v => { S.rad = v; })),
       row("Fon to'ri", seg([[0, 'Bor'], [1, "Yo'q"]], S.nogrid ? 1 : 0, v => { S.nogrid = v; })),
       row("Matn o'lchami", seg([[15, 'Kichik'], [17, "O'rta"], [19, 'Katta'], [22, 'Juda katta']], S.fs || 17, v => { S.fs = v; })),
+      row('Talaffuz', seg([[1, "So'z ochilganda o'qiydi"], [0, 'Faqat tugma bosilganda']], S.say === 0 ? 0 : 1, v => { S.say = v; })),
       row('Matn shrifti', seg([[0, 'Kitobiy'], [1, 'Oddiy']], S.sans ? 1 : 0, v => { S.sans = v; })),
       el('p', { class: 'reader', style: 'margin:10px 0 0' }, 'Reading is a conversation between the text and your attention.')),
     el('div', { class: 'box' }, el('h3', null, "Ma'lumotlar"), el('p', { class: 't' }, "Natijalar, belgilar, qaydlar va so'zlar faqat shu brauzerda saqlanadi."),
@@ -745,19 +977,24 @@ function settings() {
 
 function go(h) { location.hash = h; }
 function route() {
-  clearInterval(timer); guard(null); pop.hidden = true; tool.hidden = true; app.textContent = ''; app.className = '';
+  clearInterval(timer); keyH = null; document.body.classList.remove('work'); guard(null); pop.hidden = true; tool.hidden = true; app.textContent = ''; app.className = '';
   const h = location.hash.slice(1), t = D.find(x => 't' + x.id === h), bk = BOOKS.find(b => 'b-' + b.id === h);
-  back = t ? 'b-' + t.b : '';
+  const sub = /^b-dwu-(nf|fi)$/.exec(h), dwu = BOOKS.find(b => b.id === 'dwu');
+  back = t ? 'b-' + t.b + (t.b === 'dwu' ? '-' + t.p : '') : sub ? 'b-dwu' : h === 'asl' ? 'b-ielts' : '';
+  const f = $('find'); if (f) f.remove(); const rp = $('rangp'); if (rp) rp.remove();
   drawTabs(h, !!(t && att(t.id) && att(t.id).run === 'on'));
   if (t) att(t.id) ? run(t, att(t.id)) : intro(t);
   else if (h === 'xato') mistakes();
   else if (h === 'sozlar') myWords();
   else if (h === 'soz') settings();
   else if (h === 'rasm') gallery();
-  else if (bk) book(bk);
+  else if (sub && dwu) book(subBook(dwu, sub[1]));
+  else if (h === 'asl') original();
+  else if (bk) bk.id === 'dwu' ? shelf(bk) : book(bk);
   else home();
   scrollTo(0, 0);
 }
-addEventListener('keydown', e => { if (e.key === 'Escape') { pop.hidden = true; tool.hidden = true; } });
+addEventListener('keydown', e => { if (e.key === 'Escape') { pop.hidden = true; tool.hidden = true; ['find', 'rangp', 'note'].forEach(k => { if ($(k)) $(k).remove(); }); } });
+addEventListener('keydown', e => { if (keyH && pop.hidden && (!$('shield') || $('shield').hidden)) keyH(e); });
 addEventListener('hashchange', route); route();
 </script></body></html>

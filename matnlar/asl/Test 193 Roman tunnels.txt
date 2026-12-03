@@ -1,0 +1,47 @@
+===== 1-sahifa =====
+93 
+1
+TEST
+ROMAN TUNNELS
+Question 11:
+Answer: Gold
+Supporting Sentence:	 Traces of such tunnels used to mine gold can still be found at the Dolaucothi 
+mines in Wales.
+Keywords:	
+traces, tunnels, gold, mines, Wales
+Keywords Location:	
+Paragraph 1, 3rd line from the bottom
+Explanation:	
+At the Dolaucothi mines in Wales, there are still signs of the tunnels that were 
+once used to mine gold. This demonstrates that gold was the mineral that was 
+extracted using tunnels similar to those at the Dolaucothi mines in Wales.
+Question 12:
+Answer: architect’s name
+Supporting Sentence:	 Most tunnels had inscriptions showing the names of patrons who ordered construction 
+and sometimes the name of the architect.
+Keywords:	
+tunnel, inscription, patrons, construction
+Keywords Location:	
+Last paragraph, line 12
+Explanation:	
+The majority of tunnels contained inscriptions with the patrons’ names and, 
+occasionally, the architect’s name. This demonstrates that the tunnels were 
+inscribed with the architect’s name in addition to the names of the clients.
+Question 13:
+Answer: Harbour
+Supporting Sentence:	 For example, the 1.4-kilometer Çevlik tunnel in Turkey. Built to divert the floodwater 
+threatening the harbour of the ancient city of Seleuceia Pieria. It had inscriptions 
+on the entrance, still visible today. That also indicates that the tunnel was started 
+in 69 CE and was completed in 81 CE.
+Keywords:	
+tunnel, floodwater, inscription
+Keywords Location:	
+Last paragraph, last few lines
+Explanation:	
+Take the 1.4-kilometer Evlik Tunnel in Turkey as an illustration. The ancient city 
+of Seleuceia Pieria’s harbour was threatened by flooding, therefore a diversion 
+was built. The entrance has inscriptions that are still visible today. Additionally, 
+it shows that the tunnel was begun in 69 CE and finished in 81 CE. According 
+to this, the Cevlik tunnel may have been constructed to safeguard the harbour 
+of Seleuceia Pieria.
+

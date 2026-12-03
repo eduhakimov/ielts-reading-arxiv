@@ -1,0 +1,63 @@
+===== 1-sahifa =====
+0 
+7
+TEST
+ARTIFICIAL INTELLIGENCE IN SPORT
+Question 14:
+Answer: iii
+Keyword Location:	
+Paragraph A
+Explanation:	
+The paragraph contrasts two approaches to coaching. ‘In the past’, coaches 
+analysed television pictures that provided bare statistics without any meaningful 
+context. But ‘today’, AI is enabling an alternative approach to coaching, because 
+it can relate a player’s actions to the wider context in ways not possible before. 
+Distraction comes from the word ‘historic’ in paragraph C, which might suggest 
+the ‘past’. iv might be tempting but this is a contrast between two coaching styles 
+in the present. viii might be tempting but there is no ‘range of sports’.
+Question 15:
+Answer: vii
+Keyword Location:	
+Paragraph B
+Explanation:	
+an academic study = a research experiment; a team sport = football; one country 
+= Spain. iv might be tempting but Muller only mentions one advantage.
+Question 16:
+Answer: iv
+Keyword Location:	
+Paragraph C
+Explanation:	
+An academic = Professor Rebecca Graves; some of the advantages = finding 
+an opposing team’s tactics, and tailoring fitness, skills, diet, etc. to individual 
+needs Distraction is provided by the use of ‘academic’ as both an adjective 
+and a noun in the options. That only elite teams can afford AI might suggest a 
+criticism, hence ii, but there is no ‘response’. viii might be tempting, but there is 
+no ‘range of sports’.
+Question 17:
+Answer: viii
+Keyword Location:	
+Paragraph D
+Explanation:	
+a range of different sports = ice hockey, basketball, running, car racing iv might 
+be tempting, but there is no academic mentioned in this paragraph. The reference 
+to the Indian company distracts for options i and v.
+Question 18:
+Answer: vi
+Keyword Location:	
+Paragraph E
+Explanation:	
+decide the results = judging; competition = gymnastics performances There is 
+a contrast in this paragraph, so iii might be tempting. However, the contrast is 
+between ways of judging, not time periods.
+Question 19:
+Answer: i
+
+===== 2-sahifa =====
+Keyword Location:	
+Paragraph F
+Explanation:	
+profitability = revenue; businesses = commercially; buy tickets It is also implicit 
+through the paragraph that many sports teams will go bankrupt without the 
+support of their fans. v might be tempting, but these sporting businesses did not 
+create the AI software – they are using it.
+

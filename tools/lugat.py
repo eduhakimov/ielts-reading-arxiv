@@ -90,6 +90,15 @@ def sozlar(s):
 tests = json.load(io.open(os.path.join(R, "data", "testlar.json"), encoding="utf-8"))
 if os.path.exists(os.path.join(R, "data", "dwu.json")):
     tests = json.load(io.open(os.path.join(R, "data", "dwu.json"), encoding="utf-8")) + tests
+tm = os.path.join(R, "data", "ielts_matn.json")
+if os.path.exists(tm):                        # to'liq matnli testlarning passage va savollari ham lug'atga kiradi
+    tm = json.load(io.open(tm, encoding="utf-8"))
+    for t in tests:
+        e = tm.get(str(t["id"]))
+        if e:
+            t["px"] = e["px"]
+            for q in t["q"]:
+                q.update(e["q"].get(str(q["n"]), {}))
 forms, tk, yoq = {}, {}, collections.Counter()
 for t in tests:
     javob = set()

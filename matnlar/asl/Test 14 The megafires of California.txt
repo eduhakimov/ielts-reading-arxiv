@@ -1,0 +1,81 @@
+===== 1-sahifa =====
+4 
+1
+TEST
+THE MEGAFIRES OF CALIFORNIA
+Question 1:
+Answer: spread
+Supporting Sentence:	 The wildfires themselves, experts say, are generally hotter, faster, and spread 
+more erratically than in the past.
+Keywords:	
+wildfires, United States, California, Santa Ana Winds
+Keyword Location:	
+1st Para, 1st and 2nd line
+Explanation:	
+Generally, experts believe, wildfires have been more intense and unpredictable 
+than in the past.
+Question 2:
+Answer: 10/ten times
+Supporting Sentence:	 Megafires, also called ‘siege fires’, are the increasingly frequent blazes that burn 
+500,000 acres or more - 10 times the size of the average forest fire of 20 years 
+ago.
+Keywords:	
+megafires, siege-fires, 10 times
+Keyword Location:	
+2nd Para, 1st line
+Explanation:	
+Fires that burn 500,000 acres or more, commonly known as “siege fires,” are 
+becoming more common and are 10 times larger than the typical forest fire of 
+20 years ago.
+Question 3:
+Answer: below
+Supporting Sentence:	 One explanation for the trend to more superhot fires is that the region, which usu­
+ally has dry summers, has had significantly below normal precipitation in many 
+recent years.
+Keyword:	
+precipitation, recent years, US Forest Service, wildfires
+Keyword Location:	
+3rd Para, 1st and 2nd line
+Explanation:	
+As a result of the region’s typically dry summers, several recent years have seen 
+precipitation levels substantially below average.
+Question 4:
+Answer: fuel
+Supporting Sentence:	 The unintentional consequence has been to halt the natural eradication of the 
+underbrush, now the primary fuel for megafires.
+Keyword:	
+megafires
+Keyword Location:	
+4th Para
+Explanation:	
+Unintentionally, this has slowed the natural elimination of underbrush, which is 
+now the major fuel source for megafires.
+Question 5:
+Answer: seasons
+
+===== 2-sahifa =====
+Supporting Sentence:	 Second is fire seasons that on average are 78 days longer than they were 20 
+years ago.
+Keyword:	
+1-degree Fahrenheit, seasons, 78 years
+Keyword Location:	
+5th Para, 1st and 2nd line
+Explanation:	
+The trend is aided by three major factors. The first is climate change, which has 
+resulted in a 1-degree Fahrenheit increase in average annual temperature in 
+western states. Second, fire seasons are 78 days longer on average than they 
+were 20 years ago.
+Question 6:
+Answer: homes/housing
+Supporting Sentence:	 Third is increased construction of homes in wooded areas.
+Keywords:	
+temperature, seasons
+Keyword Location:	
+5th Para, 1st and 2nd line
+Explanation:	
+The trend is aided by three major factors. The first is climate change, which has 
+resulted in a 1-degree Fahrenheit increase in average annual temperature in 
+western states. Second, fire seasons are 78 days longer on average than they 
+were 20 years ago. The third factor is an increase in the number of residences 
+being built in forested regions.
+

@@ -1,0 +1,57 @@
+===== 1-sahifa =====
+3 
+7
+TEST
+THE FUTURE OF WORK
+Question 31:
+Answer: G
+Supporting Sentence:	 Dr Stella Pachidi from Cambridge Judge Business School believes that some of 
+the most fundamental changes are happening as a result of the ‘algorithmication’ 
+of jobs that are dependent on data rather than on production – the so-called 
+knowledge economy.
+Keyword:	
+data, Stella Pachidi
+Keyword Location:	
+1st paragraph, 1st sentence
+Explanation:	
+The passage says that the fundamental changes depoended on data rather than 
+production. Data also means information. Hence, information is the correct an-
+swer.
+Question 32:
+Answer: E
+Supporting Sentence:	 In cases like this, Pachidi believes, a short-sighted view begins to creep into 
+working practices whereby workers learn through the ‘algorithm’s eyes’ and 
+become dependent on its instructions.
+Keyword:	
+dependent, instructions
+Keyword Location:	
+5th paragraph, second sentence
+Explanation:	
+In the supporting sentence, dependent means reliance and recommendations 
+means instructions. This makes reliance the correct answer.
+Question 33:
+Answer: C
+Supporting Sentence:	 Alternative explorations – where experimentation and human instinct lead to 
+progress and new ideas – are effectively discouraged.
+Keyword:	
+instinct, progress
+Keyword Location:	
+Fifth paragraph, 4th sentence
+Explanation:	
+The author in the fifth paragraph talks about instinct. This also means intuition. 
+As per the passage, the staff is discourages from using their instinct. This makes 
+intuition the correct answer.
+Question 34:
+Answer: F
+Supporting Sentence:	 It’s scenarios like these that many researchers are working to avoid. Their objective 
+is to make AI technologies more trustworthy and transparent, so that organisations 
+and individuals understand how AI decisions are made.
+Keyword:	
+trustworthy, understand
+Keyword Location:	
+7th paragraph, 1st sentence
+Explanation:	
+The author talks about making technology more trustworthy and transparent. 
+This will boost the confidence in the users. This makes confidence the correct 
+answer.
+

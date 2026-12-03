@@ -1,0 +1,65 @@
+===== 1-sahifa =====
+98 
+1
+TEST
+THE MIT FACTOR: CELEBRATING 
+150 YEARS OF MAVERICK GENIUS
+Question 10:
+Answer: one quarter
+Supporting Sentence:	 A survey of living MIT alumni found that they have formed 25,800 companies, 
+employing more than three million people, including about a quarter of the workforce 
+of Silicon Valley.
+Keywords:	
+survey, living MIT alumni, 25,800 companies, employing three million people, 
+about a quarter, workforce, Silicon Valley.
+Keyword Location:	
+Para 3, Lines 7-9
+Explanation:	
+Lines 7-9 of paragraph 3 suggests that according to a survey of present MIT 
+alumni, they have discovered 25,800 businesses that recruit more than three 
+million people, as well as a quarter of Silicon Valley’s workforce.
+Question 11:
+Answer: global warming
+Supporting Sentence:	 Or in its Energy Initiative, which acts as a bridge for MIT’s combined work across 
+all its five schools, channelling huge resources into the search for a solution to 
+global warming.
+Keywords:	
+Energy Initiative, a bridge for MIT’s combined work, all five schools, channelling, 
+huge resources, and the search for a solution to global warming.
+Keyword Location:	
+Para 4, Lines 1-2
+Explanation:	
+Lines 1-2 of paragraph 4 states that in its energy initiative, which serves as a 
+platform for MIT’s coordinated work across all five of its schools and directs 
+symbolic resources towards the hunt for a counter measure to global warming. 
+Thus, global warming is a problem MIT’s Energy Initiave are intended to solve.
+Question 12:
+Answer: electric cars
+Supporting Sentence:	 It is also forging ahead with alternative energies from solar to wind and geothermal, 
+and has recently developed the use of viruses to synthesise batteries that could 
+prove crucial in the advancement of electric cars.
+Keywords:	
+forging ahead, alternative energies, solar to wind and geothermal, the use of 
+viruses, synthesising batteries, the advancement of electric cars.
+Keyword Location:	
+Para 4, Lines 3-5
+Explanation:	
+Lines 3-5 of paragraph 4 explains that energy sources which are different and 
+fusion of batteries for the purpose of running the electric cars.
+Question 13:
+Answer: corridors
+Supporting Sentence:	 Even though I spend my time with my head buried in the details of web technology, 
+the nice thing is that when I walk the corridors, I bump into people who are 
+working in other fields with their students that are fascinating, and that keeps 
+me intellectually alive.’
+Keywords:	
+Tim Berners-Lee, the Briton, head buried in the details of web technology, walking 
+the corridors, bumping into people, working in other fields, students, fascinating, 
+intellectually alive
+Keyword Location:	
+Para 6, Lines 3-5
+Explanation:	
+Line numbers 3-5 of paragraph 6 explains that at the time of walking down the 
+corridors, Tim Berners-Lee along with the other MIT staffs relish the chats with 
+proper enthusiasm.
+

@@ -19,6 +19,20 @@ for t in data:
 dwu = os.path.join(R, "data", "dwu.json")
 if os.path.exists(dwu):
     data = json.load(io.open(dwu, encoding="utf-8")) + data
+toliq = os.path.join(R, "data", "ielts_matn.json")
+if os.path.exists(toliq):                     # to'liq matnli IELTS testlari
+    tm = json.load(io.open(toliq, encoding="utf-8"))
+    for t in data:
+        e = tm.get(str(t["id"])) if t["b"] == "ielts" else None
+        if not e:
+            continue
+        t["full"], t["px"], t["ins"] = 1, e["px"], e["ins"]
+        if e.get("img"):
+            t["img"] = e["img"]
+        for q in t["q"]:
+            q.update(e["q"].get(str(q["n"]), {}))
+            if e.get("ch"):
+                q["ch"] = e["ch"]
 rasm = os.path.join(R, "data", "dwu_rasm.json")
 if os.path.exists(rasm):                      # rasmi bor matnlarga o'lcham belgisi (yo'llar resurs-rasm.js da)
     rm = json.load(io.open(rasm, encoding="utf-8"))

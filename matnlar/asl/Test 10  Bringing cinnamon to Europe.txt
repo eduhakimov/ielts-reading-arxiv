@@ -1,0 +1,108 @@
+===== 1-sahifa =====
+0 
+1
+TEST
+BRINGING CINNAMON TO EUROPE
+Question 1:
+Answer: oils
+Supporting Sentence:	 It was known in biblical times, and is mentioned in several books of the Bible, 
+both as an ingredient that was mixed with oils for anointing people’s bodies
+Keyword:	
+mixed with
+Keyword Location:	
+Paragraph 1, 2nd line
+Explanation:	
+It is mentioned in the first paragraph that oil was mixed which makes oil the 
+correct answer.
+Question 2:
+Answer: friendship
+Supporting Sentence:	 and also as a token indicating friendship among lovers and friends
+Keyword:	
+token, friends
+Keyword Location:	
+Paragraph 1, 2nd line
+Explanation:	
+Cinnamon was also considered as a token of friendship. This is stated in the 3rd 
+statement of the first paragraph and supports the answer.
+Question 3:
+Answer: funerals
+Supporting Sentence:	 In ancient Rome, mourners attending funerals burnt cinnamon to create a pleasant 
+scent
+Keyword:	
+pleasant, scent
+Keyword Location:	
+Paragraph 1, 3rd line
+Explanation:	
+As per the author, in ancient Rome cinnamon’s sweet scent was used at funerals 
+to create a pleasant smell. Hence, funeral is the correct answer.
+Question 4:
+Answer: wealth
+Supporting Sentence:	 In the Middle Ages, Europeans who could afford the spice used it to flavour food, 
+particularly meat, and to impress those around them with their ability to purchase 
+an expensive condiment from the ‘exotic’ East.
+Keyword:	
+afford, Europeans
+Keyword Location:	
+paragraph 1, 5th line
+Explanation:	
+as per the author, the Europeans could afford cinnamon as it was costly to use 
+in food and meats. Hence, wealth is the correct answer.
+Question 5:
+Answer: indigestion
+Supporting Sentence:	 Cinnamon was also reported to have health benefits, and was thought to cure 
+various ailments, such as indigestion.
+Keyword:	
+cure, health benefits
+
+===== 2-sahifa =====
+Keyword Location:	
+Paragraph 1, last line
+Explanation:	
+As per the author, cinnamon has health benefits and cures various ailments like 
+indigestion. Hence, the answer is correct.
+Question 6:
+Answer: India
+Supporting Sentence:	 They took it from India, where it was grown, on camels via an overland route to 
+the Mediterranean.
+Keyword:	
+grown
+Keyword Location:	
+Paragraph 2, 4th line
+Explanation:	
+As per the passage, cinnamon was grown in India and was carried on camels 
+via the Mediterranean to other countries. Hence, India is the correct answer.
+Question 7:
+Answer: camels
+Supporting Sentence:	 They took it from India, where it was grown, on camels via an overland route to 
+the Mediterranean.
+Keyword:	
+route, mediterranean
+Keyword Location:	
+Paragraph 2, 4th line
+Explanation:	
+As per the passage, merchants used camels to carry cinnamon. Hence, the 
+answer camels is correct.
+Question 8:
+Answer: Alexandria
+Supporting Sentence:	 Their journey ended when they reached Alexandria.
+Keyword:	
+journey, end
+Keyword Location:	
+Paragraph 2, 5th line
+Explanation:	
+The journey finished at Alexandria in the Mediterranean. Hence, the word Alexandria 
+is correct.
+Question 9:
+Answer: Venice
+Supporting Sentence:	 European traders sailed there to purchase their supply of cinnamon, then brought 
+it back to Venice. The spice then travelled from that great trading city to markets 
+all around Europe.
+Keyword:	
+European traders, around Europe
+Keyword Location:	
+Paragraph 2, 6th and 7th line
+Explanation:	
+As per the passage, Venice was the centre and traders took cinnamon there. 
+From Venice, price was set and distributed all around Europe. Hence, Venice is 
+the correct answer.
+

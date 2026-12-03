@@ -1,0 +1,91 @@
+===== 1-sahifa =====
+1 
+5
+TEST
+THE INTERSECTION OF HEALTH SCIENCES
+AND GEOGRAPHY
+Question 14:
+Answer: Passage D
+Supporting sentence:	 It is a growingly important field of study in a world where illnesses like polio are 
+resurfacing, respiratory ailments are spreading, and malaria-prone areas continue 
+to struggle to find a solution.
+Keyword:	
+find a solution, ailments, malaria-prone, polio, field of study
+Keyword location:	
+Paragraph D, line 1
+Explanation:	
+According to this paragraph, the significance of study in this area has increased 
+over time as respiratory illnesses proliferate, diseases like polio recur, and countries 
+with high malaria rates look for more effective treatment options. proving that 
+not all illnesses have a known treatment.
+Question 15:
+Answer: Passage C
+Supporting sentence:	 Of course, part of the problem is the large number of cars on the road, as well 
+as enterprises that run on coal.
+Keyword:	
+part of the problem, number of cars, coal
+Keyword location:	
+Paragraph C, 4th line
+Explanation:	
+This statement claims that in addition to the numerous vehicles on the road, 
+businesses also use coal as a source of energy. It has become more difficult 
+to counteract pollution with the fresh air produced by plants as a result of the 
+industrialization of many countries in recent years, which also helped to contribute 
+to the destruction of forests to make room for the expansion of settlements.
+Question 16:
+Answer: Passage F
+Supporting sentence:	 Health geographers can map the spread of diseases and seek to determine the 
+factors that contribute to an increase or decrease in illnesses, all while attempting 
+to limit the spread or re-emergence of diseases in susceptible populations.
+Keyword:	
+susceptible population, health geographers, illnesses
+Keyword location:	
+Paragraph F, 3rd line
+Explanation:	
+This paragraph claims that scientists classify illnesses, diseases, and outbreaks 
+into local, regional, and global levels. Health geographers can map the distribution 
+of illnesses and attempt to understand the causes of a rise or decline in illnesses 
+in order to halt the spread of diseases or their re-emergence in vulnerable groups.
+Question 17:
+Answer: Passage G
+Supporting sentence:	 In both established and developing countries, there is frequently a significant 
+disparity in the alternatives open to people of various social strata, income ranges, 
+and educational levels.
+
+===== 2-sahifa =====
+Keyword:	
+developing countries, social strata, education levels
+Keyword location:	
+Paragraph G, line 2
+Explanation:	
+ According to this paragraph, there is a significant gap between the possibilities 
+open to various social groups, financial levels, and educational levels in both 
+industrialized and developing countries. Healthcare geographers aim to gauge 
+the standard of medical care in a specific area.
+Question 18:
+Answer: Passage D
+Supporting sentence:	 Health geography is a synthesis of geography knowledge and methods for 
+analysing and interpreting geographic data on the one hand, and the study of 
+health, diseases, and healthcare practices throughout the world on the other.
+Keyword:	
+health geography, healthcare practices, diseases
+Keyword location:	
+Paragraph D, line 3
+Explanation:	
+This paragraph defines health geography as the study of health, illnesses, and 
+medical procedures all around the world. This hybrid science aims to address 
+widespread geographic health problems. Even while people will always be prone 
+to illness, research into how geography affects our health could help eliminate 
+some diseases and stop others from occurring in the future.
+Question 19:
+Answer: Passage B
+Supporting sentence:	 Malaria, for example, is far less prevalent in high-altitude deserts.
+Keyword:	
+Malaria, less prevalent, high-altitude deserts.
+Keyword location:	
+Paragraph B, line 5
+Explanation:	
+The majority of malaria-prone areas, according to this paragraph, are tropical 
+areas with warm, humid temperatures excellent for mosquito reproduction. Deserts 
+at high altitude, for instance, rarely have malaria.
+

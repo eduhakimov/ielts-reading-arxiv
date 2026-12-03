@@ -1,0 +1,73 @@
+===== 1-sahifa =====
+38 
+1
+TEST
+STEPWELLS
+Question 9:
+Answer: Earthquake
+Supporting Statement:	“in January 2001, this ancient structure survived a devastating earthquake that 
+measured 7.6 on the Richter scale.”
+Keyword:	
+earthquake
+Keyword location:	
+para 1, line 6
+Explanation:	
+The monument called, Rani ki Vav, in the 11th century had almost 500 monuments 
+sculptures carved into niches. This monument has survived an earthquake in 
+2001, which measured 7.6 on the Richter scale.
+Question 10:
+Answer: four-sided
+Supporting Statement:	“the Surya Kund in Modhera, northern Gujarat, next to the Sun Temple, built 
+by King Bhima I in 1026 to honor the sun god Surya. It’s actually a tank (kund 
+means reservoir or pond) rather than a well but displays the hallmarks of stepwell 
+architecture, including four sides of steps that descend to the bottom in a stunning 
+geometrical formation. ”
+Keyword:	
+four-sided
+Keyword location:	
+para 2, line 1
+Explanation:	
+Surya Kund, which was built in 1026 in northern Gujarat, is a reservoir that has 
+four-sided steps descend in a geometrical formation.
+Question 11:
+Answer: Tank
+Supporting Statement:	the Surya Kund in Modhera, northern Gujarat, next to the Sun Temple, was 
+built by King Bhima I in 1026 to honor the sun god Surya. It’s actually a tank 
+(kund means reservoir or pond) rather than a well but displays the hallmarks of 
+stepwell architecture, including four sides of steps that descend to the bottom 
+in a stunning geometrical formation.
+Keyword:	
+Tank
+Keyword location:	
+para 3, line 1
+Explanation:	
+Surya Kund, which was built in 1026 in northern Gujarat, is a reservoir (tank), 
+rather than a well.
+Question 12:
+Answer: Verandas
+Supporting Statement:	“the baori comprises hundreds of zigzagging steps that run along with three of 
+its sides, steeply descending 11 stories, resulting in a striking geometric pattern 
+when seen from afar. On the fourth side, covered verandas supported by ornate 
+pillars overlook the steps.”
+Keyword:	
+Verandas
+Keyword location:	
+para 4, line 3
+
+===== 2-sahifa =====
+Explanation:	
+Chand Baori, built-in 850 AD, next to the temple of Harshat Mata, is consists of 
+hundreds of zigzagging steps that descends steeply 11 storeys. The verandas 
+offer a view of the steps.
+Question 13:
+Answer: Underwater
+Supporting Statement:	“Neemrana Ki Baori, located just off the Jaipur–Dehli highway. Constructed in 
+around 1700, it’s nine stories deep, with the last two levels underwater.”
+Keyword:	
+Underwater
+Keyword location:	
+para 5, line 2
+Explanation:	
+The Neemrana ki Baori, which was built in 1700, located off the Jaipur- Delhi 
+highway, is a nine storeys deep building, with the last two levels underwater.
+

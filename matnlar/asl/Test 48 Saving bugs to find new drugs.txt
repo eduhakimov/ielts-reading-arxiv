@@ -1,0 +1,108 @@
+===== 1-sahifa =====
+8 
+4
+TEST
+SAVING BUGS TO FIND NEW DRUGS
+Question 14:
+Answer: paragraph C
+Supporting Sentence:	 Laboratory-based drug discovery has achieved varying levels of success, something 
+which has now prompted the development of new approaches focusing once 
+again on natural products.
+Keywords:	
+factors, renewed interest, natural medicinal compounds
+Keyword Locations:	
+paragraph C, lines 1-2
+Explanation:	
+The final lines of paragraph C contain the solution. This discovery has brought 
+bioprospecting—the study of valuable substances in nature—firmly back onto the 
+map, the author says, along with a number of impending health issues including 
+antibiotic resistance. Back on the map here Equals newfound interest
+Question 15:
+Answer: Paragraph H
+Supporting Sentence:	 Fortunately, it is now possible to snip out the stretches of the insect’s DNA that 
+carry the codes for the interesting compounds and insert them into cell lines that 
+allow larger quantities to be produced.
+Keywords:	
+recent technological advances, insèct research, easier
+Keyword Locations:	
+Paragraph H, lies 2-4
+Explanation:	
+The lines show that, luckily, recent technology developments in DNA study 
+have made the research easier. Here, “Fortunately, it is now possible” = recent 
+technological developments
+Question 16:
+Answer: Paragraph A
+Supporting Sentence:	 You only have to look at other primates – such as the capuchin monkeys who rub 
+themselves with toxin-oozing millipedes to deter mosquitoes, or the chimpanzees 
+who use noxious forest plants to rid themselves of intestinal parasites – to realise 
+that our ancient ancestors too probably had a basic grasp of medicine.
+Keywords:	
+animal, use, medicinal substance, nature
+Keyword Locations:	
+Paragraph A, lines 3-6
+Explanation:	
+The chimpanzees who employ toxic forest plants to get rid of intestinal parasites. 
+Further, the capuchin monkeys that rub themselves with poisonous millipedes 
+to ward against insects.
+Question 17:
+Answer: Paragraph F
+Supporting Sentence:	 Firstly, there are so many insects that, without some manner of targeted approach, 
+investigating this huge variety of species is a daunting task. Secondly, insects are 
+generally very small, and the glands inside them that secrete potentially useful 
+compounds are smaller still.
+Keywords:	
+reasons, challenging use insects, drug research
+
+===== 2-sahifa =====
+Keyword Locations:	
+Paragraph F, lines 1-4
+Explanation:	
+There are so many different kinds of insects that identifying them all would be 
+difficult without a focused strategy. Insects are often rather tiny, and their internal 
+glands that release potentially beneficial substances are even more so.
+Question 18:
+Answer: Paragraph I
+Supporting Sentence:	 I sincerely believe that all species, however small and seemingly insignificant, 
+have a right to exist for their own sake. If we can shine a light on the darker 
+recesses of nature’s medicine cabinet, exploring the useful chemistry of the most 
+diverse animals on the planet, I believe we can make people think differently 
+about the value of nature.
+Keywords:	
+reasons, interest in drug research, benefit
+Keyword Locations:	
+Paragraph I, lines 4-7
+Explanation:	
+It is possible to change people’s perspectives on the worth of nature if we explore 
+the helpful chemistry of the most diversified animals in the world. And shed light 
+on their darkest corners of nature’s medicine cabinet.
+Question 19:
+Answer: Paragraph B
+Supporting Sentence:	 Then, for a while, modern pharmaceutical science moved its focus away from 
+nature and into the laboratory, designing chemical compounds from scratch. The 
+main cause of this shift is that although there are plenty of promising chemical 
+compounds in nature, finding them is far from easy.
+Keywords:	
+laboratory, designing, chemical compounds
+Keyword Locations:	
+Paragraph B, lines 3-6
+Explanation:	
+The focus of contemporary pharmaceutical science has shifted from nature to 
+the lab, where scientists are creating chemical molecules from scratch. Although 
+there are many interesting chemical compounds in nature, discovering them is 
+extremely difficult, which is the fundamental reason for this move.
+Question 20:
+Answer: Paragraph E
+Supporting Sentence:	 For example, alloferon, an antimicrobial compound produced by blow fly larvae, is 
+used as an antiviral and antitumor agent in South Korea and Russia. The larvae 
+of a few other insect species are being investigated for the potent antimicrobial 
+compounds they produce.
+Keywords:	
+antiviral, antitumor, South Korea, Russia
+Keyword Locations:	
+Paragraph E, lines 2-5
+Explanation:	
+In South Korea and Russia, alloferon, an antibacterial substance made by blow fly 
+larvae, is employed as an antiviral and anticancer agent. The powerful antibacterial 
+chemicals produced by the larvae of a few additional insect species are being 
+studied.
+

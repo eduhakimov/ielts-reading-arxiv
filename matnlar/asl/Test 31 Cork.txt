@@ -1,0 +1,71 @@
+===== 1-sahifa =====
+1 
+3
+TEST
+CORK
+Question 1:
+Answer: Not Given
+Explanation:	
+In paragraph 1 of the passage the author mentions, “Cork- the thick bark of the 
+cork oak tree (Quercus suber) – is a remarkable material.” Again, in paragraph 
+2, the author mentions, “Its bark grows up to 20cm in thickness.” In both these 
+lines, the word THICK is available. But, in our question, the phrase is the thickest 
+bark. Here, the word thickest is in superlative form of adjective, which means 
+this tree has to be in the rank no. 1 as far as thickness is concerned. There is no 
+such comparison in the passage and it means that our answer is not available 
+in the passage. So, the answer is: NOT GIVEN 
+Question 2:
+Answer: False
+Supporting Sentence:	 It also has an elasticity that means you can squash it and watch it spring back 
+to its original size and shape when you release the pressure.
+Keywords:	
+cellular, technology, succeeded, replicating
+Keyword Location:	
+Paragraph 2
+Explanation:	
+The second paragraph suggests that there are over 40 million cells per cubic 
+centimetre in the bark of the cork oak, which has a unique cellular structure that 
+technology has never been able to duplicate. The air in the cells is what makes 
+cork so buoyant. Additionally, it is elastic, so you can squeeze it and watch it 
+rebound to its initial size and shape after you release the pressure. So, the 
+statement is regarded as False.
+Question 3:
+Answer: False
+Supporting Sentence:	 From the planting of a cork sapling to the first harvest takes 25 years, and a gap 
+of approximately a decade must separate harvests from an individual tree.
+Keywords:	
+approximately, decade, harvests, individual
+Keyword Location:	
+Paragraph 4
+Explanation:	
+The fourth paragraph states that it takes 25 years from the time a cork sapling is 
+planted to the first harvest, and there must be a ten-year lag between harvests 
+from the same tree. Also we will required to wait another 15 or 20 years for 
+premium cork. Hence, it is a False one.
+Question 4:
+Answer: True
+Supporting Sentence:	 If the bark is stripped on a day when it’s too cold - or when the air is damp - the 
+tree will be damaged.
+Keywords:	
+stripped, damp, damaged
+Keyword Location:	
+Paragraph 4
+Explanation:	
+The fourth paragraph in the passage implies that a tree will suffer casualties if 
+the bark is removed on a day when it is too cold or when the air is wet. So, it is 
+a True statement.
+
+===== 2-sahifa =====
+Question 5:
+Answer: True
+Supporting Sentence:	 No mechanical means of stripping cork bark has been invented, so the job is 
+done by teams of highly skilled workers.
+Keywords:	
+the mechanical, invented, cork bark
+Keyword Location:	
+Paragraph 5
+Explanation:	
+Paragraph 5 enhances that the cork bark stripping is now done by hand by 
+groups of highly skilled workers because there is no machine for the process. 
+Therefore, it is a True sentence.
+

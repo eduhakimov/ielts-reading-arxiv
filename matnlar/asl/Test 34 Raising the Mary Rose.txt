@@ -1,0 +1,59 @@
+===== 1-sahifa =====
+4 
+3
+TEST
+RAISING THE MARY ROSE
+Question 1:
+Answer: TRUE
+Supporting Sentence:	 Accounts of what happened to the ship vary: while witnesses agree that she 
+was not hit by the French, some maintain that she was outdated, overladen and 
+sailing too low in the water, others that she was mishandled by undisciplined 
+crew.
+Keyword:	
+Accounts of what happened, vary, not hit, was outdated, sailing too low, mishandled, 
+undisciplined crew.
+Keyword Location:	
+1st paragraph, 3rd sentence.
+Explanation:	
+The 1st paragraph depicts the doubts regarding the sink of Mary Rose. The witness 
+claimed that she was not struck by the French. Some people acknowledged that 
+she was overladen, outdated and floating too low in the water. On the other hand, 
+some people argued that she was not handled properly by the undisciplined crew. 
+Therefore, it is true that there are doubts about what happened to Mary Rose 
+since people had diversified opinions.
+Question 2:
+Answer: NOT GIVEN
+Explanation:	
+The passage does not depict anything about whether Mary Rose was the only 
+ship to sink in the battle. The first paragraph have stated that the Mary Rose 
+was sunk in the sea. However, there was nowhere mention of the sank of other 
+ships as well. Therefore, the statement is not given and hence it holds irrelevant 
+information.
+Question 3:
+Answer: TRUE
+Supporting Sentence:	 Because of the way the ship sank, nearly all of the starboard half survived intact.
+Keyword:	
+ship sank, all of the starboard, half survived intact.
+Keyword Location:	
+2nd paragraph, 4th sentence.
+Explanation:	
+The passage clearly states the way the ship sank. The second paragraph clearly 
+states that most of the parts of the ship lay undamaged because of the way the 
+ship sank in the sea. Therefore, the statement is true as it satisfies the argument 
+of the passage.
+Question 4:
+Answer: FALSE
+Supporting Sentence:	 McKee and his team now knew for certain that they had found the wreck, but 
+were as yet unaware that it also housed a treasure trove of beautifully preserved 
+artefacts.
+Keyword:	
+yet unaware, housed a treasure, beautifully preserved artefacts.
+Keyword Location:	
+5th paragraph, 2nd sentence.
+Explanation:	
+The fifth paragraph clearly states the fact that McKee and his team were not 
+aware that the wreck contains a treasure of beautifully maintained artefacts. 
+Thus it can be said Alexander McKee does not know whether the wreck has 
+any valuable historical objects. Therefore, the statement is false since it does 
+not support the argument described in the passage.
+

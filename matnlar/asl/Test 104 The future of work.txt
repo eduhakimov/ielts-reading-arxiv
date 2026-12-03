@@ -1,0 +1,75 @@
+===== 1-sahifa =====
+04 
+1
+TEST
+THE FUTURE OF WORK
+Question 35:
+Answer: B
+Supporting Sentence:	 The number of jobs will increase:	
+we would expect there to be 150 jobs.
+Keyword:	
+hamish, expect, increase
+Keyword Location:	
+10th paragraph, last sentence
+Explanation:	
+The 10th paragraph states that if robots and AI take half of our jobs, does not 
+mean that we are left with half jobs as compared to before. Hamish Law states that 
+the jobs will increase. This means greater automation will not lower employment.
+Question 36:
+Answer: A
+Supporting Sentence:	 In many cases, they can outperform humans,’ says Pachidi..
+Keyword:	
+outperform
+Keyword Location:3rd paragraph, 1st sentence
+Explanation:	
+Stella Pachidi says that AI can outrun humans. AI can do tasks perfectly based 
+on perfect information. These tasks are without failure and hence, appealing to 
+business.
+Question 37:
+Answer: C
+Supporting Sentence:	 History is clear that change can mean redundancies.
+Keyword:	
+History, redundancies
+Keyword Location:	
+12th paragraph, last line.
+Explanation:	
+here redundancy means unemployment because of no work. Hence this means 
+AI can cause no work or unemployment as in the past. This makes C the correct 
+answer.
+Question 38:
+Answer: A
+Supporting Sentence:	 We need to make sure we fully understand the dilemmas that this new world 
+raises regarding expertise, occupational boundaries and control.
+Keyword:	
+understand, dilema, new world
+Keyword Location:	
+8th paragraph, last sentence
+Explanation:	
+As per the author, understand means being aware , dilemma means problems 
+raised by AI. This was said by Stella Pachidi and hence, A is the correct answer.
+Question 39:
+Answer: B
+Supporting Sentence:	 The traditional trajectory of full-time education followed by full-time work followed 
+by a pensioned retirement is a thing of the past,’ says Low.
+
+===== 2-sahifa =====
+Keyword:	
+traditional, retirement
+Keyword Location:	
+8th paragraph, 3rd sentence
+Explanation:	
+The passage states that Low says that pensioned retirement is a thing of the 
+past. It is a conventional career path. Hence, B is the answer.
+Question 40:
+Answer: C
+Supporting Sentence:	 McGaughey’s findings are a call to arms to leaders of organisations, governments 
+and banks to pre-empt the coming changes with bold new policies that guarantee 
+full employment, fair incomes and a thriving economic democracy.
+Keyword:	
+guarantee, full-employment
+Keyword Location:	
+2nd last paragraph, last sentence
+Explanation:	
+The author states that leaders of organisation should guarantee full employment, 
+fair income and thriving economic democracy. This makes C the correct answer.
+

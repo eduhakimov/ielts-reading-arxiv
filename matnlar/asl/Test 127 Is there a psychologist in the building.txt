@@ -1,0 +1,71 @@
+===== 1-sahifa =====
+27 
+1
+TEST
+IS THERE A PSYCHOLOGIST IN THE BUILDING?
+Question 23:
+Answer: B
+Supporting Sentence:	 Uzzell points to the rebuilding of one south London school as a striking example 
+of how building design can affect human behaviour positively.
+Keywords:	
+school, human behaviour, building
+Keywords Location:	
+Paragraph C, 2nd last line
+Explanation:	
+In paragraph C, it is mentioned that Uzzell cites the renovation of one south 
+London school as a remarkable illustration of how good architectural design 
+may influence people’s behaviour. Prior to its remodelling, it was considered the 
+poorest school in the neighbourhood; today, it is recognised as one of the twenty 
+schools in the nation with the greatest improvement. So, using environmental 
+psychology while building design does improve the education environment.
+Question 24:
+Answer: D
+Supporting Sentence:	 Zeisel also points to the need for a better balance between private and shared 
+rooms in hospitals. ‘Falls are reduced and fewer medication errors occur’ in private 
+rooms, he says. Frances Kuo and her co-researcher William Sullivan believe 
+that greenery reduces crime – so long as visibility is preserved – because it 
+reduces aggression, brings local residents together outdoors, and the conspicuous 
+presence of people deters criminals.
+Keywords:	
+balance, medication errors, reduce crimes
+Keywords Location:	
+Paragraph G, first two lines and Paragraph B, last line
+Explanation:	
+According to the passage, Zeisel emphasises the need for a better balance between 
+private and communal rooms in hospitals. In private rooms, he claims that “falls 
+are minimised and medication errors are less common.” As long as visibility is 
+maintained, Frances Kuo and her co-researcher William Sullivan contend that 
+greenery lowers crime because it reduces hostility, fosters community interaction 
+outside, and deters criminals with its obvious human presence.
+Question 25:
+Answer: A
+Supporting Sentence:	 Uzzell has been involved in a pioneering project between MSc students in 
+England and Scotland. Architecture students in Scotland acted as designers 
+while environmental psychology students in England acted as consultants. Further 
+acted as together they worked on a community project in a run-down area of 
+Glasgow.
+Keywords:	
+pioneering, Architecture, environmental psychology
+Keywords Location:	
+Paragraph D, lines 1-4
+Explanation:	
+Uzzell took part in a groundbreaking project combining Scottish and English 
+MSc students. As part of a community project in a blighted part of Glasgow, 
+architecture students from Scotland served as designers. As well as environmental 
+psychology students from England served as advisors.
+
+===== 2-sahifa =====
+Question 26:
+Answer: C
+Supporting Sentence:	 You might think that way-finding around the hospital is the responsibility of the 
+person who puts all the signs up. But the truth is that the basic layout of a building 
+is what helps people find their way around,’ he says.
+Keywords:	
+way finding, signs, layout
+Keywords Location:	
+Paragraph D, last line
+Explanation:	
+The final sentence of paragraph D reads, “You would think that way-finding around 
+the hospital is the job of the person who sets up all the signs, but in reality, what 
+helps people find their way around is the basic architecture of a building.”
+
