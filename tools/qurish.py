@@ -1,0 +1,22 @@
+"""data/testlar.json + tools/shablon.html -> resurs.html (oflayn ochiladigan bitta fayl).
+
+    python -I tools/ajrat.py
+    python -I tools/lugat.py
+    python -I tools/qurish.py
+"""
+import glob, io, json, os, re
+from urllib.parse import quote
+
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+data = json.load(io.open(os.path.join(R, "data", "testlar.json"), encoding="utf-8"))
+pdf = {int(re.match(r"(\d+)", os.path.basename(p)).group(1)): os.path.relpath(p, R).replace("\\", "/")
+       for p in glob.glob(os.path.join(R, "materiallar", "testlar", "*", "*.pdf"))}
+for t in data:
+    t["pdf"] = quote(pdf[t["id"]])
+data.sort(key=lambda t: t["id"])
+blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+html = io.open(os.path.join(R, "tools", "shablon.html"), encoding="utf-8").read().replace("__DATA__", blob)
+lugat = io.open(os.path.join(R, "data", "lugat.json"), encoding="utf-8").read().replace("<", "\u003c")
+html = html.replace("__LUGAT__", lugat)
+io.open(os.path.join(R, "resurs.html"), "w", encoding="utf-8", newline="\n").write(html)
+print("resurs.html:", len(html) // 1024, "KB,", len(data), "test,", sum(len(t["q"]) for t in data), "savol")

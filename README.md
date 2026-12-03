@@ -11,3 +11,12 @@ Materiallarning mualliflik huquqi asl egalariga tegishli: repo ochiq qilinmaydi 
 - `materiallar/boshqa/` – javob varaqalari va FRAGMENT to'plami
 
 2026-12-03 da kanal fayllaridan qo'lda yig'ilgan nusxadan import qilingan.
+
+## Mashqxona (resurs.html)
+
+`resurs.html` faylini brauzerda oching. Mashq va imtihon rejimlari, test oldidan kalit so'zlar,
+so'z tarjimasi va sinonimlari (test boshlanishidan oldin tanlanadi), xato tahlili, xatolar daftari,
+so'z kartochkalari. Natijalar faqat shu brauzerda saqlanadi.
+
+Qayta yig'ish: `python -I tools/ajrat.py`, `python -I tools/lugat.py`, `python -I tools/qurish.py`.
+Tarjimalar: Lingvix lug'ati va `data/qoshimcha.tsv`; sinonimlar: Open English WordNet (CC BY 4.0).

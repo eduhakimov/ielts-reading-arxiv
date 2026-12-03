@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Reading mashqxonasi (shaxsiy)</title>
+<style>
+:root{--bg:#f5f6f4;--card:#fff;--ink:#17201c;--dim:#5d6b64;--line:#dde3df;--acc:#0f766e;--ok:#15803d;--no:#b91c1c;--okbg:#e7f6ec;--nobg:#fdeceb;--mk:#fde68a;--ans:#bbf7d0;--bad:#fecaca}
+@media(prefers-color-scheme:dark){:root{--bg:#111614;--card:#1a211e;--ink:#e8eeeb;--dim:#9bada5;--line:#2b3531;--acc:#2dd4bf;--ok:#4ade80;--no:#f87171;--okbg:#15291d;--nobg:#2d1a19;--mk:#5c4a12;--ans:#14532d;--bad:#6b2323}}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px}
+h1{font-size:23px;margin:8px 0 4px}h2{font-size:19px;margin:12px 0}h3{margin:0 0 8px;font-size:15px}
+p{margin:6px 0}.t{color:var(--dim);margin:0 0 12px;font-size:14px}
+button,input,select{font:inherit;color:inherit}
+button,.btn{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;text-decoration:none;color:var(--ink);display:inline-block}
+button:hover,.btn:hover{border-color:var(--acc)}button.main{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}
+button.on{border-color:var(--acc);color:var(--acc);font-weight:600}
+input[type=text],input[type=search],select{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px;max-width:100%}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.grow input[type=search]{flex:1;min-width:180px}
+.list{display:grid;gap:6px;margin-top:12px}
+.item{display:flex;gap:12px;align-items:center;text-align:left;width:100%}
+.item b{min-width:36px;color:var(--acc)}.item span{flex:1}.item i{font-style:normal;font-size:13px;color:var(--dim);white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:10px 0}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}.tile b{display:block;font-size:21px}.tile small{color:var(--dim)}
+.q,.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+.q.ok{border-color:var(--ok);background:var(--okbg)}.q.no{border-color:var(--no);background:var(--nobg)}.q.flag{box-shadow:inset 4px 0 0 #d97706}
+.q .row input{flex:1;min-width:150px}
+.hint{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--acc);background:color-mix(in srgb,var(--acc) 8%,transparent);border-radius:0 8px 8px 0;overflow-wrap:anywhere}
+.hint small{display:block;color:var(--dim);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.hint.warn{border-color:#d97706;background:color-mix(in srgb,#d97706 10%,transparent)}
+.hint ul{margin:4px 0;padding-left:20px}
+mark{color:inherit;border-radius:3px;padding:0 1px;background:var(--mk)}mark.a{background:var(--ans);font-weight:600}mark.x{background:var(--bad);text-decoration:underline wavy}
+.w{cursor:pointer;border-bottom:1px dotted color-mix(in srgb,var(--dim) 60%,transparent)}.w:hover{color:var(--acc)}
+.pop{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;width:min(520px,calc(100% - 20px));max-height:60vh;overflow:auto;background:var(--card);border:1px solid var(--acc);border-radius:14px;padding:14px;box-shadow:0 10px 40px rgba(0,0,0,.35);z-index:9}
+.pop b{font-size:18px}.pop .ipa{color:var(--dim)}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:8px 0}.opt input{margin-top:5px}.opt small{display:block;color:var(--dim)}
+.vw{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 0;border-top:1px solid var(--line)}
+.vw .syn{color:var(--dim);font-size:14px}.vw .uz{cursor:pointer}.vw .uz.hid{filter:blur(6px);user-select:none}
+.nav{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.nav button{min-width:40px;padding:4px 8px}
+.nav button.f{outline:2px solid #d97706}.nav button.ok{background:var(--okbg);border-color:var(--ok)}.nav button.no{background:var(--nobg);border-color:var(--no)}.nav button.fill{border-color:var(--acc)}
+.top{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);z-index:5;justify-content:space-between}
+.clock{font-variant-numeric:tabular-nums;font-weight:700}.clock.low{color:var(--no)}
+.card{font-size:26px;text-align:center;padding:34px 14px}
+</style></head><body><main id="app"></main><div id="pop" class="pop" hidden></div>
+<script id="data" type="application/json">__DATA__</script>
+<script id="dict" type="application/json">__LUGAT__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById('data').textContent), L = JSON.parse(document.getElementById('dict').textContent);
+const app = document.getElementById('app'), pop = document.getElementById('pop');
+const KEY = 'reading-arxiv-v2';
+let S = {}; try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+S.t = S.t || {}; S.words = S.words || {};
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  for (const k in attrs || {}) { if (k.startsWith('on')) e[k] = attrs[k]; else if (attrs[k] != null && attrs[k] !== false) e.setAttribute(k, attrs[k]); }
+  e.append(...kids.flat().filter(x => x != null && x !== false));
+  return e;
+}
+const btn = (text, onclick, cls) => el('button', { type: 'button', onclick, class: cls }, text);
+
+/* ---------- javobni solishtirish ---------- */
+const norm = s => String(s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[–—]/g, '-').replace(/\s+/g, ' ').replace(/^[\s"'.,;:]+|[\s"'.,;:]+$/g, '');
+const ALIAS = { t: 'true', f: 'false', ng: 'not given', notgiven: 'not given', y: 'yes', n: 'no' };
+const isJudge = a => /^(true|false|yes|no|not given)\b/.test(norm(a));
+function variants(raw) {
+  const out = new Set(), add = v => { v = norm(v); if (v) { out.add(v); out.add(v.replace(/^(a|an|the) /, '')); } };
+  const full = norm(raw);
+  add(full);
+  const m = full.match(/^([a-k]|[ivx]{1,5})(?:\s*[.):\-]\s*|\s+(?=\())(.+)$/);
+  if (m) add(m[1]);
+  const m2 = full.match(/^([b-hj-k]) [a-z]{3,}/);
+  if (m2) add(m2[1]);
+  add(full.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' '));
+  add(full.replace(/[()]/g, ''));
+  for (const v of [...out]) {
+    if (/\/| or /.test(v)) {
+      v.split(/\s*\/\s*| or /).forEach(add);
+      add(v.replace(/(\S+)\s*\/\s*(\S+)/, '$1')); add(v.replace(/(\S+)\s*\/\s*(\S+)/, '$2'));
+    }
+  }
+  return out;
+}
+const expand = (g, a) => { g = norm(g); return isJudge(a) ? ALIAS[g.replace(/ /g, '')] || g : g; };
+function correct(given, answer) {
+  const g = expand(given, answer); if (!g) return false;
+  const v = variants(answer);
+  if (v.has(g) || v.has(g.replace(/^(a|an|the) /, ''))) return true;
+  const set = s => { const x = norm(s).split(/\s*(?:,|&| and |\/)\s*|\s+/).filter(Boolean); return x.length > 1 && x.every(y => /^[a-k]$/.test(y)) ? x.sort().join() : null; };
+  return !!set(answer) && set(answer) === set(g);
+}
+
+/* ---------- lug'at ---------- */
+function find(word) {
+  const x = norm(word).replace(/'s$/, ''); if (!x) return null;
+  const tries = [x, L.f[x], x.replace(/ies$/, 'y'), x.replace(/es$/, ''), x.replace(/s$/, ''), x.replace(/ed$/, ''), x.replace(/d$/, ''), x.replace(/ing$/, ''), x.replace(/ing$/, 'e'), x.replace(/ly$/, '')];
+  const hit = tries.find(k => k && Object.prototype.hasOwnProperty.call(L.w, k) && L.w[k][0]) || tries.find(k => k && Object.prototype.hasOwnProperty.call(L.w, k));
+  return hit ? { w: hit, uz: L.w[hit][0], ipa: L.w[hit][1], syn: L.w[hit][2] } : null;
+}
+function say(text) { if (!window.speechSynthesis) return; const u = new SpeechSynthesisUtterance(text); u.lang = 'en-GB'; u.rate = .9; speechSynthesis.cancel(); speechSynthesis.speak(u); }
+function starBtn(word) {
+  const b = btn('', () => { if (S.words[word]) delete S.words[word]; else S.words[word] = { box: 0 }; save(); paint(); });
+  const paint = () => { b.textContent = S.words[word] ? "Saqlangan" : "So'zlarimga"; b.className = S.words[word] ? 'on' : ''; };
+  paint(); return b;
+}
+/* help = {tr, syn}: test boshlanishidan oldin tanlanadi */
+function showWord(word, help) {
+  const r = find(word);
+  pop.textContent = ''; pop.hidden = false;
+  const close = btn('Yopish', () => { pop.hidden = true; });
+  if (!r) { pop.append(el('p', null, '"' + word + "\" lug'atda topilmadi."), el('div', { class: 'row' }, btn('Talaffuz', () => say(word)), close)); return; }
+  pop.append(el('b', null, r.w), ' ', el('span', { class: 'ipa' }, r.ipa ? '/' + r.ipa + '/' : ''));
+  if (help.tr) pop.append(el('p', null, r.uz || "Tarjimasi lug'atda yo'q."));
+  if (help.syn) pop.append(el('p', null, el('span', { class: 't' }, 'Sinonimlar: '), ...(r.syn.length ? r.syn.flatMap((s, i) => [i ? ', ' : '', el('span', { class: 'w', onclick: () => showWord(s, help) }, s)]) : ["topilmadi"])));
+  pop.append(el('div', { class: 'row' }, btn('Talaffuz', () => say(r.w)), starBtn(r.w), close));
+}
+/* matn: marks = [[so'zlar ro'yxati, mark klassi]], help bo'lsa har so'z bosiladi */
+function rich(text, help, marks) {
+  const ranges = [];
+  for (const [terms, cls] of marks || []) for (const term of terms) {
+    const x = String(term || '').trim(); if (x.length < 2) continue;
+    const re = new RegExp('(?<![A-Za-z])' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]") + '(?![A-Za-z])', 'gi');
+    let m; while ((m = re.exec(text))) ranges.push([m.index, m.index + m[0].length, cls]);
+  }
+  ranges.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+  const out = el('span'), clickable = help && (help.tr || help.syn);
+  const plain = s => {
+    if (!clickable) return [s];
+    return s.split(/([A-Za-z][A-Za-z'’\-]*)/).map((p, i) => i % 2 && p.length > 2 ? el('span', { class: 'w', onclick: () => showWord(p, help) }, p) : p);
+  };
+  let pos = 0;
+  for (const [a, b, cls] of ranges) { if (a < pos) continue; out.append(...plain(text.slice(pos, a)), el('mark', { class: cls }, ...plain(text.slice(a, b)))); pos = b; }
+  out.append(...plain(text.slice(pos)));
+  return out;
+}
+
+/* ---------- xato tahlili ---------- */
+const TYPES = { tfng: 'True / False / Not Given', ynng: 'Yes / No / Not Given', head: 'Sarlavha moslashtirish', letter: 'Harfli variant', word: "So'z yozish" };
+function typeOf(t, q) {
+  const a = norm(q.a);
+  if (isJudge(a)) return /^(yes|no)\b/.test(a) || (a === 'not given' && t.q.some(x => /^(yes|no)$/.test(norm(x.a)))) ? 'ynng' : 'tfng';
+  if (/^(ii|iii|iv|vi|vii|viii|ix|xi|xii)\b/.test(a) || (/^(i|v|x)\b/.test(a) && t.q.some(x => /^(ii|iii|iv|vi|vii|viii)\b/.test(norm(x.a))))) return 'head';
+  if (/^[a-k]$/.test(a) || /^[a-k]\s*[.):(]/.test(a) || /^[a-k](\s*(,|&|and)\s*[a-k])+$/.test(a)) return 'letter';
+  return 'word';
+}
+const JUDGE = {
+  'true>false': ["Matnda shu mavzu bor, lekin u da'voga ZID fikr aytadi.", "Bir xil so'zlar ko'ringani uchun \"mos keldi\" degan taassurot.", "Inkor so'zlar, miqdor (all, some, only, most), solishtirish va vaqt ifodalarini solishtiring."],
+  'true>not given': ["Matn bu da'voni tasdiqlamaydi ham, rad etmaydi ham.", "Mantiqan to'g'ri tuyulgan taxmin yoki da'voning faqat bir qismi matnda borligi.", "Da'voning HAR BIR qismi uchun matndan dalil toping. Bittasi yo'q bo'lsa, Not Given."],
+  'false>true': ["Matn da'voni tasdiqlaydi, faqat boshqa so'zlar bilan aytadi.", "So'zlar aynan takrorlanmagani uchun \"boshqa narsa\" deb o'ylash.", "Sinonim va parafrazani izlang: ma'no bir xilmi, so'z emas."],
+  'false>not given': ["False faqat matn teskarisini aytganda bo'ladi. Aytilmagan narsa noto'g'ri degani emas.", "O'xshash mavzudagi gapni da'voning inkori deb qabul qilish.", "O'zingizdan so'rang: matndan qarama-qarshi gapni barmoq bilan ko'rsata olamanmi?"],
+  'not given>true': ["Ma'lumot matnda bor va da'voni tasdiqlaydi.", "Parafraza yoki ikki gapga bo'lingan dalil.", "Kalit so'zning sinonimlarini qidiring, topilgan gapdan oldingi va keyingi gapni ham o'qing."],
+  'not given>false': ["Matnda ma'lumot bor va u da'voga zid.", "Ziddiyat ochiq inkorsiz, boshqa raqam, sabab yoki ega orqali berilgan.", "Kim, qachon, qancha, nima sababdan: har birini alohida solishtiring."]
+};
+function dist(a, b) {
+  let p = [...Array(b.length + 1).keys()];
+  for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = c; }
+  return p[b.length];
+}
+function reasons(t, q, i, given) {
+  const type = typeOf(t, q), g = expand(given, q.a), ans = [...variants(q.a)], a = ans.slice().sort((x, y) => x.length - y.length)[0] || '';
+  if (!g) return { why: 'Javob yozilmagan.', trap: null, look: "IELTS'da noto'g'ri javob uchun ball ayirilmaydi: hech qachon bo'sh qoldirmang." };
+  const other = t.q.findIndex((x, j) => j !== i && x.a && correct(g, x.a));
+  const twin = other >= 0 ? 'Siz yozgan javob ' + t.q[other].n + '-savol' + (t.q[other].h ? ' (' + t.q[other].h + ')' : '') + "ning to'g'ri javobi." : null;
+  if (type === 'tfng' || type === 'ynng') {
+    const map = x => x === 'yes' ? 'true' : x === 'no' ? 'false' : x;
+    const r = JUDGE[map(g) + '>' + map(a)];
+    return r ? { why: r[0], trap: r[1], look: r[2] } : { why: 'Bu savolga javob ' + TYPES[type] + " shaklida bo'lishi kerak.", trap: null, look: "Topshiriqdagi javob shaklini o'qing." };
+  }
+  if (type === 'head') return {
+    why: "Siz tanlagan sarlavha bu abzasning asosiy g'oyasi emas.",
+    trap: twin ? twin + " Ikki abzas mavzusi yaqin: farqini aniqlang." : "Abzasdagi bitta tafsilot yoki sarlavhadagi so'zning aynan takrorlanishi.",
+    look: "Abzasning birinchi va oxirgi gapini o'qib, o'z so'zingiz bilan bir qatorda xulosa qiling, keyin sarlavha tanlang."
+  };
+  if (type === 'letter') return {
+    why: "Tanlangan variant matndagi dalilga mos emas.",
+    trap: twin || "Chalg'ituvchi variant odatda matn so'zlarini aynan takrorlaydi yoki qisman to'g'ri bo'ladi; to'g'ri variant parafraza bilan beriladi.",
+    look: "Har bir variantni matndan dalil bilan rad eting. Variant matnini asl kitobdan qayta o'qing."
+  };
+  const gw = g.split(' '), aw = a.split(' '), sent = norm(q.s || ''), expl = norm(q.e || ''), has = (txt, x) => (' ' + txt.replace(/[^a-z0-9'\- ]/g, ' ') + ' ').includes(' ' + x + ' ');
+  const limit = "Topshiriqdagi so'z limitini (ONE WORD ONLY va h.k.) va bo'sh joy grammatikasini tekshiring.";
+  if (twin) return { why: "Javob boshqa bo'sh joyga tegishli.", trap: twin, look: "Savollar tartibi odatda matn tartibiga mos: bo'sh joydan oldingi va keyingi so'zlarni matndan toping." };
+  if (g === a + 's' || g === a + 'es' || a === g + 's' || a === g + 'es') return { why: "So'z to'g'ri, lekin birlik / ko'plik shakli noto'g'ri.", trap: null, look: "Matndagi shaklni aynan ko'chiring; a/an, many, is/are kabi so'zlar shaklni ko'rsatadi." };
+  if (a.length > 3 && dist(g, a) <= (a.length > 6 ? 2 : 1)) return { why: "Imlo xatosi: \"" + g + "\" emas, \"" + a + "\".", trap: null, look: "Javobni matndan harfma-harf ko'chiring. IELTS imlo xatosini qabul qilmaydi." };
+  if (gw.length > aw.length && (' ' + g + ' ').includes(' ' + a + ' ')) return { why: "Ortiqcha so'z yozilgan.", trap: "To'g'ri so'z atrofidagi sifat yoki artikl ham javobdek tuyuladi.", look: limit };
+  if (gw.length < aw.length && (' ' + a + ' ').includes(' ' + g + ' ')) return { why: "Javob to'liq emas.", trap: null, look: limit };
+  const rg = find(g), ra = find(a);
+  if ((rg && rg.syn.includes(a)) || (ra && ra.syn.includes(g))) return { why: "Ma'nosi yaqin, lekin matndagi so'z emas.", trap: "O'z so'zingiz bilan yozish.", look: "Bo'sh joyga matndagi so'zning o'zi yoziladi." };
+  if (has(sent, g)) return { why: "Bu so'z dalil gapida bor, lekin bo'sh joy so'ragan narsa emas.", trap: "\"" + given.trim() + "\" to'g'ri javob bilan bitta gapda turibdi.", look: "Bo'sh joy nimani so'rayapti: shaxs, narsa, joy, sabab yoki natija? Grammatik jihatdan mos so'zni tanlang." };
+  if (has(expl, g)) return { why: "Bu so'z mavzuga oid, ammo savol dalili unga ishora qilmaydi.", trap: "Yaqin kontekstdagi so'z.", look: "Avval kalit so'zlar bilan aniq gapni toping, keyin javobni oling." };
+  return { why: "Yozgan so'zingiz dalil gapida yo'q.", trap: "Ehtimol, matnning boshqa joyini o'qigansiz.", look: "Skanerlash: avval o'zgarmaydigan so'zlarni (ism, sana, atama) toping." + (q.kl ? ' Dalil joyi: ' + q.kl + '.' : '') };
+}
+const keyList = q => String(q.k || '').split(/\s*[,;\/]\s*/).filter(x => x.length > 2);
+const ansList = q => [...variants(q.a)].filter(x => x.length > 2 && !isJudge(x));
+function analysis(t, q, i, given, wrong, help) {
+  const box = el('div');
+  const block = (name, node, cls) => box.append(el('div', { class: 'hint' + (cls ? ' ' + cls : '') }, el('small', null, name), node));
+  if (wrong) {
+    const r = reasons(t, q, i, given || '');
+    block('Nega xato', el('div', null, el('p', null, 'Sizning javob: ' + (given || '(bo\'sh)') + '  |  To\'g\'ri: ' + (q.a || '')), el('p', null, r.why)), 'warn');
+    if (r.trap) block("Chalg'ituvchi qayerda", r.trap, 'warn');
+    block("Nimaga e'tibor berish kerak edi", r.look);
+  } else block("To'g'ri javob", rich(q.a || '', help));
+  if (q.s) block('Dalil gap (sariq: kalit so\'z, yashil: javob, qizil: sizni chalg\'itgan so\'z)', rich(q.s, help, [[ansList(q), 'a'], [wrong && given && !isJudge(q.a) && !correct(given, q.a) ? [norm(given)] : [], 'x'], [keyList(q), '']]));
+  if (q.k) block("Savoldan matnga olib boradigan kalit so'zlar", rich(q.k, help));
+  if (q.kl) block('Matndagi joyi', rich(q.kl, help));
+  if (q.e) block('Kitobdagi izoh', rich(q.e, help));
+  return box;
+}
+
+/* ---------- sahifalar ---------- */
+let timer = null, filter = '', fmode = 'all';
+const att = id => S.t[id];
+function score(t, s) { const r = Object.values(s.res || {}); return { done: r.length, ok: r.filter(Boolean).length }; }
+const wrongList = () => D.flatMap(t => { const s = att(t.id); return s ? t.q.map((q, i) => s.res[i] === false ? { t, q, i, s } : null).filter(Boolean) : []; });
+function head(title, ...extra) { app.append(el('div', { class: 'row' }, btn('← Testlar', () => go('')), ...extra), title ? el('h2', null, title) : null); }
+
+function home() {
+  const all = D.filter(t => t.q.length);
+  let done = 0, ok = 0, fin = 0;
+  all.forEach(t => { const s = att(t.id); if (s) { const c = score(t, s); done += c.done; ok += c.ok; if (s.run === 'done') fin++; } });
+  const list = el('div', { class: 'list' });
+  function fill() {
+    list.textContent = '';
+    D.filter(t => (t.id + ' ' + t.t).toLowerCase().includes(filter.toLowerCase())).filter(t => {
+      const s = att(t.id), c = s && score(t, s);
+      return fmode === 'all' || (fmode === 'new' && !s) || (fmode === 'on' && s && s.run === 'on') || (fmode === 'done' && s && s.run === 'done') || (fmode === 'wrong' && c && c.ok < c.done);
+    }).forEach(t => {
+      const s = att(t.id);
+      list.append(el('button', { class: 'item', onclick: () => go('t' + t.id) }, el('b', null, String(t.id)), el('span', null, t.t),
+        el('i', null, !t.q.length ? 'faqat PDF' : !s ? t.q.length + ' savol' : s.run === 'on' ? 'davom etmoqda' : score(t, s).ok + ' / ' + t.q.length)));
+    });
+    if (!list.children.length) list.append(el('p', { class: 't' }, 'Mos test topilmadi.'));
+  }
+  const q = el('input', { type: 'search', placeholder: 'Raqam yoki mavzu', value: filter, oninput: e => { filter = e.target.value; fill(); } });
+  const sel = el('select', { onchange: e => { fmode = e.target.value; fill(); } },
+    [['all', 'Hammasi'], ['new', 'Ishlanmagan'], ['on', 'Davom etayotgan'], ['done', 'Yakunlangan'], ['wrong', 'Xatosi bor']].map(([v, n]) => el('option', { value: v }, n)));
+  sel.value = fmode;
+  const tile = (v, n) => el('div', { class: 'tile' }, el('b', null, v), el('small', null, n));
+  app.append(el('h1', null, 'Reading mashqxonasi'),
+    el('p', { class: 't' }, "Matn va savollarni kitobdan o'qing, javobni shu yerda tekshiring va xatolaringizni tahlil qiling."),
+    el('div', { class: 'tiles' }, tile(fin + ' / ' + all.length, 'yakunlangan test'), tile(done ? Math.round(ok / done * 100) + '%' : '-', "aniqlik (" + ok + ' / ' + done + ')'), tile(String(wrongList().length), 'xato savol'), tile(String(Object.keys(S.words).length), "saqlangan so'z")),
+    el('div', { class: 'row' }, btn('Tasodifiy test', () => { const f = all.filter(t => !att(t.id)), p = f.length ? f : all; go('t' + p[Math.floor(Math.random() * p.length)].id); }, 'main'),
+      btn('Xatolar daftari', () => go('xato')), btn("Mening so'zlarim", () => go('sozlar'))),
+    el('div', { class: 'row grow', style: 'margin-top:10px' }, q, sel), list);
+  fill();
+}
+
+function wordRow(w, help, hidden) {
+  const r = find(w) || { w, uz: '', ipa: '', syn: [] };
+  const uz = el('div', { class: 'uz' + (hidden ? ' hid' : ''), onclick: e => e.currentTarget.classList.toggle('hid') }, r.uz);
+  return el('div', { class: 'vw' }, el('div', null, el('b', null, r.w), ' ', el('span', { class: 't' }, r.ipa ? '/' + r.ipa + '/' : '')),
+    el('div', { class: 'row' }, btn('Talaffuz', () => say(r.w)), starBtn(r.w)), uz,
+    help.syn && r.syn.length ? el('div', { class: 'syn' }, '= ' + r.syn.join(', ')) : null);
+}
+function intro(t) {
+  const last = S.opt || { mode: 'practice', tr: true, syn: true, min: 20 }, o = Object.assign({}, last);
+  const k = D.indexOf(t);
+  head(t.id + '. ' + t.t, k > 0 ? btn('Oldingi', () => go('t' + D[k - 1].id)) : null, k < D.length - 1 ? btn('Keyingi', () => go('t' + D[k + 1].id)) : null,
+    el('a', { class: 'btn', href: t.pdf, target: '_blank', rel: 'noopener' }, 'Asl PDF'));
+  if (!t.q.length) { app.append(el('p', { class: 't' }, "Bu testdan javoblar avtomatik ajratilmadi. Asl PDF'ni oching.")); return; }
+  const types = [...new Set(t.q.map(q => TYPES[typeOf(t, q)]))];
+  app.append(el('p', { class: 't' }, t.q.length + ' savol (' + t.q[0].n + ' dan boshlanadi). Turlari: ' + types.join(', ') + '.'));
+  const opt = (type, name, checked, label, note, on) => el('label', { class: 'opt' }, el('input', { type, name, checked: checked ? '' : null, onchange: e => on(e.target.checked) }), el('span', null, label, el('small', null, note)));
+  const mins = el('select', { onchange: e => { o.min = +e.target.value; } }, [10, 15, 20, 30].map(m => el('option', { value: m }, m + ' daqiqa')));
+  mins.value = o.min;
+  const words = el('div'), hide = { v: false };
+  const drawWords = () => { words.textContent = ''; (L.tk[t.id] || []).forEach(w => words.append(wordRow(w, o, hide.v))); };
+  app.append(el('div', { class: 'box' }, el('h3', null, '1. Rejim'),
+      opt('radio', 'mode', o.mode === 'practice', 'Mashq', "Har savolni darhol tekshirish, bosqichma-bosqich yordam, xato tahlili.", () => { o.mode = 'practice'; }),
+      opt('radio', 'mode', o.mode === 'exam', 'Imtihon', "Vaqt hisoblanadi, yordam yo'q. Natija va tahlil yakunda.", () => { o.mode = 'exam'; }),
+      el('div', { class: 'row' }, el('span', null, 'Imtihon vaqti:'), mins)),
+    el('div', { class: 'box' }, el('h3', null, "2. So'z yordami (faqat hozir tanlanadi)"),
+      opt('checkbox', 'tr', o.tr, 'Tarjima', "Test davomida istalgan so'zni bosib yoki qidirib tarjimasini ko'rish.", v => { o.tr = v; }),
+      opt('checkbox', 'syn', o.syn, 'Sinonimlar', "So'zning ma'nodoshlarini ko'rish.", v => { o.syn = v; drawWords(); })),
+    el('details', { class: 'box' }, el('summary', null, "3. Kalit so'zlar bilan tanishish (ixtiyoriy, " + (L.tk[t.id] || []).length + " ta)"),
+      el('p', { class: 't' }, "Javob bo'ladigan so'zlar bu ro'yxatga kiritilmagan."),
+      el('div', { class: 'row' }, btn("Tarjimani yashirish / ko'rsatish", () => { hide.v = !hide.v; drawWords(); }),
+        btn('Hammasini saqlash', () => { (L.tk[t.id] || []).forEach(w => { S.words[w] = S.words[w] || { box: 0 }; }); save(); drawWords(); })),
+      words),
+    el('div', { class: 'row' }, btn('Testni boshlash', () => { S.opt = o; S.t[t.id] = { opt: Object.assign({}, o), ans: {}, res: {}, help: {}, flag: {}, open: {}, run: 'on', start: Date.now() }; save(); route(); }, 'main')));
+  drawWords();
+}
+
+const STEPS = [['k', "Kalit so'zlar"], ['kl', 'Matndagi joyi'], ['s', 'Dalil gap']];
+const fmt = sec => Math.floor(sec / 60) + ':' + String(sec % 60).padStart(2, '0');
+function run(t, s) {
+  const fin = () => s.run === 'done', exam = s.opt.mode === 'exam';
+  const help = () => s.opt.tr || s.opt.syn ? s.opt : null;
+  const cards = [], nav = el('div', { class: 'nav' }), clock = el('span', { class: 'clock' }), sum = el('span');
+  function finish() {
+    if (fin()) return;
+    t.q.forEach((q, i) => { if (!(i in s.res)) s.res[i] = correct(s.ans[i], q.a || ''); });
+    s.run = 'done'; s.end = Date.now(); save(); route();
+  }
+  function tick() {
+    const used = Math.floor(((s.end || Date.now()) - s.start) / 1000);
+    if (exam && !fin()) { const left = s.opt.min * 60 - used; clock.textContent = 'Qoldi ' + fmt(Math.max(0, left)); clock.className = 'clock' + (left < 120 ? ' low' : ''); if (left <= 0) finish(); }
+    else clock.textContent = 'Vaqt ' + fmt(used);
+  }
+  function refresh() {
+    nav.textContent = '';
+    t.q.forEach((q, i) => nav.append(btn(q.n, () => { cards[i].box.scrollIntoView({ behavior: 'smooth', block: 'center' }); },
+      [i in s.res && (!exam || fin()) ? (s.res[i] ? 'ok' : 'no') : s.ans[i] ? 'fill' : '', s.flag[i] ? 'f' : ''].join(' '))));
+    const c = score(t, s);
+    sum.textContent = fin() ? c.ok + " to'g'ri / " + t.q.length : Object.values(s.ans).filter(v => v && v.trim()).length + ' / ' + t.q.length + ' javob';
+  }
+  function card(q, i) {
+    const box = el('div', { class: 'q' }), out = el('div');
+    const inp = el('input', { type: 'text', placeholder: 'Javobingiz', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', value: s.ans[i] || '' });
+    const check = () => { if (exam || fin()) return; if (inp.value.trim()) s.res[i] = correct(inp.value, q.a || ''); else delete s.res[i]; save(); paint(); };
+    const bCheck = btn('Tekshirish', check), bHelp = btn('', () => { s.help[i] = (s.help[i] || 0) + 1; save(); paint(); });
+    const bAn = btn('', () => { s.open[i] = !s.open[i]; save(); paint(); });
+    const bSelf = btn("Javobim to'g'ri edi", () => { s.res[i] = true; save(); paint(); });
+    const bFlag = btn('', () => { s.flag[i] = !s.flag[i]; save(); paint(); });
+    function paint() {
+      const shown = i in s.res && (!exam || fin()), wrong = shown && !s.res[i];
+      box.className = 'q' + (shown ? (s.res[i] ? ' ok' : ' no') : '') + (s.flag[i] ? ' flag' : '');
+      inp.disabled = fin();
+      bCheck.hidden = exam || fin();
+      const avail = STEPS.filter(([k]) => q[k]), n = Math.min(s.help[i] || 0, avail.length);
+      bHelp.hidden = exam || fin() || shown && s.res[i] || n >= avail.length || !!s.open[i];
+      if (n < avail.length) bHelp.textContent = 'Yordam: ' + avail[n][1].toLowerCase();
+      bAn.hidden = !shown;
+      const open = shown && (s.open[i] !== undefined ? s.open[i] : fin() && wrong);
+      bAn.textContent = open ? 'Tahlilni yopish' : wrong ? 'Nega xato? (javob ochiladi)' : 'Tahlil';
+      bSelf.hidden = !(wrong && s.ans[i]);
+      bFlag.textContent = s.flag[i] ? 'Belgilangan' : 'Belgilash'; bFlag.className = s.flag[i] ? 'on' : '';
+      out.textContent = '';
+      if (open) out.append(analysis(t, q, i, s.ans[i], wrong, help()));
+      else if (!exam && !fin()) avail.slice(0, n).forEach(([k, name]) => out.append(el('div', { class: 'hint' }, el('small', null, name), rich(q[k], help(), k === 's' ? [[keyList(q), '']] : null))));
+      if (fin() && !s.res[i] && !s.ans[i]) box.className = 'q no' + (s.flag[i] ? ' flag' : '');
+      refresh();
+    }
+    inp.oninput = () => { s.ans[i] = inp.value; delete s.res[i]; delete s.open[i]; save(); paint(); };
+    inp.onkeydown = e => { if (e.key === 'Enter') { check(); const nx = cards[i + 1]; if (nx) nx.inp.focus(); } };
+    const type = typeOf(t, q);
+    const quick = type === 'tfng' ? ['TRUE', 'FALSE', 'NOT GIVEN'] : type === 'ynng' ? ['YES', 'NO', 'NOT GIVEN'] : null;
+    box.append(...[el('h3', null, 'Savol ' + q.n + ' · ' + TYPES[type], q.h ? [' · ', rich(q.h, help())] : null),
+      quick && !fin() ? el('div', { class: 'row', style: 'margin-bottom:8px' }, quick.map(v => btn(v, () => { inp.value = v; inp.oninput(); }))) : null,
+      el('div', { class: 'row' }, inp, bCheck, bHelp, bAn, bSelf, bFlag), out].filter(Boolean));
+    cards.push({ box, inp, paint, check });
+    return box;
+  }
+  const chosen = [s.opt.tr && 'tarjima', s.opt.syn && 'sinonim'].filter(Boolean).join(' va ');
+  head(t.id + '. ' + t.t, el('a', { class: 'btn', href: t.pdf, target: '_blank', rel: 'noopener', hidden: exam && !fin() ? '' : null }, 'Asl PDF (javoblar bor)'),
+    btn(fin() ? 'Qayta boshlash' : 'Bekor qilish', () => { if (confirm("Shu testdagi javoblaringiz o'chirilib, tanlov oynasi ochilsinmi?")) { delete S.t[t.id]; save(); route(); } }));
+  app.append(el('p', { class: 't' }, (exam ? 'Imtihon rejimi. ' : 'Mashq rejimi. ') + (chosen ? "So'z yordami: " + chosen + " (so'zni bosing)." : "So'z yordami tanlanmagan.") + ' Tanlov test davomida o\'zgarmaydi.'),
+    el('div', { class: 'row top' }, clock, sum, fin() ? null : btn('Yakunlash', () => { const empty = t.q.filter((q, i) => !(s.ans[i] || '').trim()).length; if (!empty || confirm(empty + ' ta savol bo\'sh. Yakunlansinmi?')) finish(); }, 'main')), nav);
+  if (fin()) {
+    const c = score(t, s), by = {};
+    t.q.forEach((q, i) => { const n = TYPES[typeOf(t, q)]; by[n] = by[n] || [0, 0]; by[n][1]++; if (s.res[i]) by[n][0]++; });
+    app.append(el('div', { class: 'box' }, el('h3', null, 'Natija: ' + c.ok + ' / ' + t.q.length + ' (' + Math.round(c.ok / t.q.length * 100) + '%)'),
+      Object.entries(by).map(([n, v]) => el('p', null, n + ': ' + v[0] + ' / ' + v[1])),
+      el('p', { class: 't' }, c.ok === t.q.length ? "Hammasi to'g'ri." : "Qizil savollar ostida tahlil ochiq turibdi.")));
+  }
+  if (help()) {
+    const find1 = el('input', { type: 'search', placeholder: "Istalgan inglizcha so'zni yozib Enter bosing", onkeydown: e => { if (e.key === 'Enter' && e.target.value.trim()) showWord(e.target.value, s.opt); } });
+    app.append(el('div', { class: 'row grow' }, find1));
+  }
+  t.q.forEach((q, i) => app.append(card(q, i)));
+  cards.forEach(c => c.paint());
+  if (!exam && !fin()) app.append(el('div', { class: 'row' }, btn('Hammasini tekshirish', () => cards.forEach(c => c.check()))));
+  tick(); if (!fin()) timer = setInterval(tick, 1000);
+}
+
+function mistakes() {
+  const w = wrongList().filter(x => x.s.opt.mode !== 'exam' || x.s.run === 'done');
+  head('Xatolar daftari');
+  if (!w.length) { app.append(el('p', { class: 't' }, "Hozircha xato yo'q.")); return; }
+  const by = {}; w.forEach(x => { const k = typeOf(x.t, x.q); by[k] = (by[k] || 0) + 1; });
+  const top = Object.entries(by).sort((a, b) => b[1] - a[1]);
+  app.append(el('div', { class: 'box' }, el('h3', null, "Eng ko'p xato turi: " + TYPES[top[0][0]]), top.map(([k, n]) => el('p', null, TYPES[k] + ': ' + n + ' ta'))));
+  w.forEach(({ t, q, i, s }) => {
+    const out = el('div');
+    app.append(el('div', { class: 'q no' }, el('h3', null, t.id + '. ' + t.t + ' · savol ' + q.n),
+      el('div', { class: 'row' }, btn('Tahlil', () => { if (out.firstChild) out.textContent = ''; else out.append(analysis(t, q, i, s.ans[i], true, { tr: true, syn: true })); }), btn('Testga o\'tish', () => go('t' + t.id))), out));
+  });
+}
+
+function myWords() {
+  head("Mening so'zlarim");
+  const keys = Object.keys(S.words), help = { tr: true, syn: true };
+  const search = el('input', { type: 'search', placeholder: "Lug'atdan so'z qidirib Enter bosing", onkeydown: e => { if (e.key === 'Enter' && e.target.value.trim()) showWord(e.target.value, help); } });
+  const running = D.some(t => att(t.id) && att(t.id).run === 'on' && !(att(t.id).opt.tr));
+  if (running) { app.append(el('p', { class: 't' }, "Tarjimasiz boshlangan test tugamagan. Lug'at u yakunlangach ochiladi.")); return; }
+  app.append(el('div', { class: 'row grow' }, search));
+  if (!keys.length) { app.append(el('p', { class: 't' }, "Hali so'z saqlanmagan. Test oldidagi kalit so'zlar ro'yxatidan yoki so'z kartasidan qo'shing.")); return; }
+  const stage = el('div'), list = el('div', { class: 'box' });
+  function cardsMode() {
+    const queue = Object.keys(S.words).sort((a, b) => S.words[a].box - S.words[b].box || Math.random() - .5).slice(0, 15);
+    let n = 0;
+    const next = () => {
+      stage.textContent = '';
+      if (n >= queue.length) { stage.append(el('div', { class: 'box card' }, 'Takrorlash tugadi.')); return; }
+      const w = queue[n], r = find(w) || { w, uz: '', syn: [] }, back = el('div', { hidden: '' }, el('p', null, r.uz), el('p', { class: 't' }, r.syn.join(', ')));
+      const mark = good => { if (S.words[w]) S.words[w].box = good ? S.words[w].box + 1 : 0; save(); n++; next(); };
+      stage.append(el('div', { class: 'box card' }, el('div', null, r.w), back,
+        el('div', { class: 'row', style: 'justify-content:center;font-size:16px' }, btn("Tarjimani ko'rsatish", () => { back.hidden = false; }), btn('Talaffuz', () => say(r.w)), btn('Bildim', () => mark(true), 'main'), btn('Bilmadim', () => mark(false)))),
+        el('p', { class: 't' }, (n + 1) + ' / ' + queue.length));
+    };
+    next();
+  }
+  keys.sort().forEach(w => list.append(wordRow(w, help, false)));
+  app.append(el('div', { class: 'row', style: 'margin-top:10px' }, btn('Kartochkalar bilan takrorlash', cardsMode, 'main')), stage, list);
+}
+
+function go(h) { location.hash = h; }
+function route() {
+  clearInterval(timer); pop.hidden = true; app.textContent = '';
+  const h = location.hash.slice(1), t = D.find(x => 't' + x.id === h);
+  if (t) att(t.id) ? run(t, att(t.id)) : intro(t);
+  else if (h === 'xato') mistakes();
+  else if (h === 'sozlar') myWords();
+  else home();
+  scrollTo(0, 0);
+}
+addEventListener('keydown', e => { if (e.key === 'Escape') pop.hidden = true; });
+addEventListener('hashchange', route); route();
+</script></body></html>
