@@ -1,0 +1,67 @@
+43 TEST ROMAN TUNNELS
+
+Question 1:
+Answer: Posts
+Supporting Sentence:
+they introduced the qanat method of tunnel construction, which consisted of placing posts over a hill in a straight line
+Keywords:
+qanat, tunnel, construction, hill
+Keywords Location:
+Paragraph 1, 2nd line
+Explanation:
+Early in the first century BCE, they developed the qanat technique of tunnel construction, which involved setting up poles over hills in a straight line to guarantee that the tunnel stayed on course and then regularly drilling vertical shafts into the ground. This shows how the tunnelling was directed by placing poles on the hill in a straight line to keep it on its course.
+
+Question 2:
+Answer: Canal
+Supporting Sentence:
+“Once the tunnel was completed, it allowed water to flow from the top of a hillside down towards a canal, which supplied water for human use.”
+Keywords:
+tunnel, water, hillside, supplied
+Keywords Location:
+Paragraph 1, last lines
+Explanation:
+When the tunnel was finished, it enabled water to flow from a hilltop’s top down toward a canal that provided water for human use. According to the referenced statement, after the tunnel is finished, it will enable water to be used for human usage by providing it from the tops of the hills and diverting it toward a canal as depicted in the image.
+
+Question 3:
+Answer: Ventilation
+Supporting Sentence:
+The excavated soil was taken up to the surface using the shafts, which also provided ventilation during the work.
+Keywords:
+soil, shafts, ventilation, work
+Keywords Location:
+Paragraph 1, line 6
+Explanation:
+Through the use of shafts, which also served as work ventilation, the excavated earth was brought up to the surface. This implies that the earth was removed using vertical shafts, and that ventilation was also aided by the soil being raised to the surface.
+
+Question 4:
+Answer: Lid
+Supporting Sentence:
+The shafts were equipped with handholds and footholds to help those climbing in and out of them and were covered with a wooden or stone lid.
+Keywords:
+shafts, handholds, footholds, climbing
+Keywords Location:
+Paragraph 2, line 3
+Explanation:
+The handholds and footholds in the shafts were there to aid climbers as they entered and exited, and a wooden or stone covering protected the openings. This implies that the lid, visible in the image, used to cover the shafts was composed of woods or stones.
+
+Question 5:
+Answer: weight
+Supporting Sentence:
+To ensure that the shafts were vertical, Romans hung a plumb line from a rod placed across the top of each shaft and made sure that the weight at the end of it hung in the centre of the shaft.
+Keywords:
+vertical, plumb, rod, shaft
+Keywords Location:
+Paragraph 2, line 5
+Explanation:
+The Romans hung a plumb line from a rod that was placed across the top of each shaft to make sure that the weight at the end of it hung in the middle of the shaft in order to guarantee that the shafts were upright. This shows that the weight was suspended from the plumbline, which was attached to the rod laid across the top of the shaft, in order to maintain the verticality of the shafts.
+
+Question 6:
+Answer: Climbing
+Supporting Sentence:
+The shafts were equipped with handholds and footholds to help those climbing in and out of them and were covered with a wooden or stone lid.
+Keywords:
+shaft, wooden, handholds, footholds
+Keywords Location:
+Paragraph 2, line 3
+Explanation:
+The shafts had wooden or stone lids on top of them and handholds and footholds to aid climbers when they entered and exited them. It can be inferred from this that footholds and handholds made it easier to climb into the shafts.

@@ -1,0 +1,90 @@
+1 TEST CORK
+
+Question 6:
+Answer: Taste
+Supporting Sentence:
+The tiniest concentrations - as little as three or four parts to a trillion - can spoil the taste of the product contained in the bottle.
+Keywords:
+tiniest, concentrations, trillion, contained
+Keyword Location:
+Paragraph 6
+Explanation:
+The sixth paragraph explains that the flavor taste of the product in the bottle can be ruined by even the smallest quantities, which can be as low as three or four parts per trillion.
+
+Question 7:
+Answer: Cheaper
+Supporting Sentence:
+These substitutes are cheaper to manufacture and, in the case of screw caps, more convenient for the user.
+Keywords:
+substitutes, manufacture, convenient, screw caps
+Keyword Location:
+Paragraph 6
+Explanation:
+Paragraph 6 in the passage implies that the alternatives are easier to use and less expensive to produce in the case of aluminium screw caps.
+
+Question 8:
+Answer: Convenient
+Supporting Sentence:
+These substitutes are cheaper to manufacture and, in the case of screw caps, more convenient for the user.
+Keyword:
+convenient, user
+Keyword Location:
+Paragraph 6
+Explanation:
+The sixth paragraph explains that these alternatives provide the user greater convenience.
+
+Question 9:
+Answer: Image
+Supporting Sentence:
+its traditional image is more in keeping with that of the type of high-quality goods with which it has long been associated.
+Keyword:
+traditional, high-quality, associated
+Keyword Location:
+Paragraph 7
+Explanation:
+The paragraph 7 implies that the bottle stoppers made of aluminium and cork enhance the appearance or image of high-quality goods.
+
+Question 10:
+Answer: Sustainable
+Supporting Sentence:
+cork is a sustainable product.
+Keyword:
+cork, sustainable product
+Keyword Location:
+Paragraph 7
+Explanation:
+Paragraph 7 explains that the aluminium cork is made of a material which is sustainable or ecofriendly.
+
+Question 11:
+Answer: Recycled
+Supporting Sentence:
+cork is a sustainable product that can be recycled without difficulty.
+Keyword:
+recycled, difficulty
+Keyword Location:
+Paragraph 7
+Explanation:
+The seventh paragraph states that the cork is a renewable material that is easily recyclable.
+
+Question 12:
+Answer: Biodiversity
+Supporting Sentence:
+Biodiversity, and prevent desertification in the regions where they are planted.
+Keyword:
+Biodiversity, desertification, prevent
+Keyword Location:
+Paragraph 7
+Explanation:
+The sevent paragraph explains that the areas in which the corks are planted, biodiversity and stop desertification.
+
+Question 13:
+Answer:
+Desertification
+Supporting Sentence:
+Desertification in the regions where they are planted.
+Keyword:
+planted, regions
+Keyword Location:
+Paragraph 7
+Explanation:
+The narrator in the 7th paragraph explains that the prevention of desertification is done by the cork forests in the places where they were planted.

@@ -1,0 +1,64 @@
+34 TEST CASE STUDY: TOURISM NEW ZEALAND WEBSITE
+
+Question 1:
+Answer: update
+Supporting Sentence:
+In addition, because participating businesses were able to update the details they gave on a regular basis, the information provided remained accurate.
+Keyword :
+database, allowed businesses, information, regularly
+Keyword Location:
+Line 8 to 9 in Paragraph 2
+
+Question 2:
+Answer: environment
+Supporting Sentence:
+As part of this, the effect of each business on the environment was considered.
+Keyword :
+database, country-wide evaluation, impact on
+Keyword Location:
+The last line of paragraph no. 2
+
+Question 3:
+Answer: captain
+Supporting Sentence:
+One of the most popular was an interview with former New Zealand All Blacks rugby captain Tana Umaga.
+Keyword :
+special features, interview, a former sports
+Keyword Location:
+Line 1 to 3 in Paragraph 3
+
+Question 4:
+Answer: films
+Supporting Sentence:
+was an interactive journey through a number of the locations chosen for blockbuster films
+Keyword :
+interactive tour, various locations
+Keyword Location:
+Line 4 to 5 in Paragraph 3
+
+Question 5:
+Answer: season
+Supporting Sentence:
+One of the most popular was an interview with former New Zealand All Blacks rugby captain Tana Umaga.
+Keyword :
+driving routes, varied, depending on
+Keyword Location:
+Paragraph 3, lines 8-9
+
+Question 6:
+Answer: accommodation
+Supporting Sentence:
+There were also links to accommodation in the area.
+Keyword :
+travel planner, a map, public transport, local
+Keyword Location:
+Paragraph no. 4, line 4
+
+Question 7:
+Answer: blog
+Supporting Sentence:
+The website also had a ‘Your Words’ section where anyone could submit a blog of their New Zealand travels for possible inclusion on the website.
+Keyword :
+‘Your Words’, travelers, send, link to,
+Keyword Location:
+Paragraph no. 4. lines 6 & 7

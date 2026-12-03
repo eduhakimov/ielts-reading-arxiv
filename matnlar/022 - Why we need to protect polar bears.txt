@@ -1,0 +1,78 @@
+2 TEST WHY WE NEED TO PROTECT POLAR BEARS
+
+Question 1:
+Answer: FALSE
+Supporting Sentence:
+One reason for this is that they have up to 11 centimetres of fat underneath their skin.
+Keyword:
+skin, health, problems
+Keyword Location:
+First paragraph, third line.
+Explanation:
+Here, the writer said that polar bears have 11 centimeters of fat under their skin. Humans with the same amount of fat are considered obese and suffer from health issues, but polar bears have no issues. The statement in the question contradicts the information given in the passage. Hence, the answer is false.
+
+Question 2:
+Answer: FALSE
+Supporting Sentence:
+They compared the genetic structure of polar bears with that of their closest relatives from a warmer climate, the brown bears.
+Keyword:
+compared, genetic
+Keyword Location:
+Second paragraph, 2nd line,
+Explanation:
+it is given that they compared the genes (genetic structure) of polar bears with brown bears (closest relative). However, the question says that they compared different groups of polar bears. They compared polar bears with bears from a warmer climate. Thus, there is a contradiction, and the answer is false.
+
+Question 3:
+Answer: NOT GIVEN
+Supporting Sentence:
+They compared the genetic structure of polar bears with that of their closest relatives from a warmer climate, the brown bears.
+Keyword:
+compared, genetic
+Keyword Location:
+Second paragraph, 2nd line,
+Explanation:
+There is no such information given in the passage whether Li and his colleagues were the first researchers to compare polar bears and brown bears or not. Hence, the answer is not given. Some information about Liu and his colleague’s research and their comparison between polar bears and brown bears is given in the second paragraph. However, it is not given whether they were the first to compare these categories of bears or not.
+
+Question 4:
+Answer: TRUE
+Supporting Sentence:
+Liu and his colleagues found the polar bears had a gene known as APoB, which reduces levels of low-density lipoproteins (LDLs) – a form of ‘bad’ cholesterol.
+Keyword:
+cholesterol
+Keyword Location:
+2nd paragraph, 4th line.
+Explanation:
+It is found by Liu and his colleagues that polar bears had a certain kind of gene (APOB) that reduced levels of bad cholesterol. Hence, the answer is true.
+
+Question 5:
+Answer: TRUE
+Supporting Sentence:
+This process results in about six months of fasting, where the female bears have to keep themselves and their cubs alive, depleting their own calcium and calorie reserves.
+Keyword:
+months, six, food
+Keyword Location:
+3rd paragraph, 6th line.
+Explanation:
+The writer said that female polar bears remain in their dens for about six months for the birth of their cubs. Hence, the statement is True.
+
+Question 6:
+Answer: FALSE
+Supporting Sentence:
+This process results in about six months of fasting, where the female bears have to keep themselves and their cubs alive, depleting their own calcium and calorie reserves.
+Keyword:
+female, polar bears
+Keyword Location:
+4th paragraph, 3rd line
+Explanation:
+It is given that when they came out, there was no significant bone density loss. Hence, the answer is False
+
+Question 7:
+Answer: TRUE
+Supporting Sentence:
+If the mechanism of bone remodelling in polar bears can be understood, many bedridden humans, and even astronauts, could potentially benefit
+Keyword:
+bone, remodelling
+Keyword Location:
+4th paragraph, last line.
+Explanation:
+It is said that many bedridden (bedridden:- unable to walk or move/ confined to bed) humans can get from polar bears’ bone remodeling mechanism. “Could potentially benefit’ there are chances that it can be used for human in the future

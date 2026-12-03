@@ -35,6 +35,35 @@ def toza(s):
     return s.strip(" \t:")
 
 
+HEADL = re.compile(r"^(?:Questions?|Q)\s*[:№#]?\s*\d{1,2}\b.{0,60}$", re.I)
+LAB = re.compile(r"^((?:Correct\s+)?Answers?\s*(?:\([^)\n]*\))?\s*:|Supporting\s+(?:sentences?|statements?)\s*:?|Key\s*words?\s+locations?\s*:?|Key\s*words?\s*:|Explanations?\s*:)\s*(.*)$", re.I)
+
+
+def reflow(t):
+    """PDF qatorlarini o'qishga qulay matnga aylantiradi: sarlavha va belgilar alohida qatorda."""
+    t = re.sub(r"(?<=\w)\ufffd(?=(?:s|t|re|ve|ll|d|m)\b)|(?<=s)\ufffd(?=\s)", "\u2019", t).replace("\ufffd", '"')
+    out, fresh = [], True
+    for line in t.split("\n"):
+        line = re.sub(r"\s+", " ", line).strip()
+        if not line:
+            continue
+        m = LAB.match(line)
+        if HEADL.match(line):
+            out.append(""); out.append(line); fresh = True
+        elif m:
+            if len(m.group(2)) < 45 and m.group(1).lower().lstrip("correct ").startswith("answer"):
+                out.append(line); fresh = True
+            else:
+                out.append(m.group(1).strip()); fresh = True
+                if m.group(2):
+                    out.append(m.group(2)); fresh = False
+        elif fresh or not out:
+            out.append(line); fresh = False
+        else:
+            out[-1] += " " + line
+    return "\n".join(out).strip()
+
+
 def savollar(t):
     heads = list(BOSH.finditer(t))
     out = []
@@ -60,7 +89,9 @@ def main():
         nom = os.path.basename(p)[:-4]
         m = re.match(r"(\d+) - (.*)", nom)
         num, title = int(m.group(1)), m.group(2)
-        qs = savollar(matn(p))
+        raw = matn(p); qs = savollar(raw); x = reflow(raw)
+        os.makedirs(os.path.join(R, "matnlar"), exist_ok=True)
+        io.open(os.path.join(R, "matnlar", nom + ".txt"), "w", encoding="utf-8", newline=chr(10)).write(x + chr(10))
         qamrov = [i for a, b, _ in qs for i in range(a, b + 1)]
         if not qs:
             muammo["savol topilmadi"].append(num)
@@ -71,7 +102,7 @@ def main():
             if any(not q.get("a") for _, _, q in qs): muammo["javobsiz savol"].append((num, [q["n"] for _, _, q in qs if not q.get("a")][:5]))
             uzun = [q["n"] for _, _, q in qs if len(q.get("a", "")) > 80]
             if uzun: muammo["juda uzun javob"].append((num, uzun[:5]))
-        testlar.append({"id": num, "t": title, "q": [q for _, _, q in qs]})
+        testlar.append({"id": num, "t": title, "q": [q for _, _, q in qs], "x": x})
     os.makedirs(os.path.join(R, "data"), exist_ok=True)
     json.dump(testlar, io.open(os.path.join(R, "data", "testlar.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     n = sum(len(x["q"]) for x in testlar)

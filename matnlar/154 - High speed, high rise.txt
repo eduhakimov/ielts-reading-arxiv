@@ -1,0 +1,45 @@
+54 TEST HIGH SPEED, HIGH RISE
+
+Question 19:
+Answer: factory
+Supporting Sentence:
+Pipes and ducts for electricity, water, and waste are threaded through each floor module while it is still in the factory.
+Keywords:
+pipes, ducts, factory
+Keyword Location:
+Paragraph 2, 4th line
+Explanation:
+It is evident from the fourth line of paragraph 2 that each floor module is threaded with pipes and ducts for power, water, and trash while it is still in the factory.
+
+Question 20:
+Answer: flooring or floor
+Supporting Sentence:
+The client’s choice of flooring is also pre-installed on top.
+Keywords:
+floor, customer
+Keyword Location:
+Paragraph 2, 6th line
+Explanation:
+The client’s preferred flooring is evidently pre-installed on top in the third sentence of paragraph 2.
+
+Question 21:
+Answer: column (s)
+Supporting Sentence:
+The unique column design has diagonal bracing at each end and tabs that bolt into the floors above and below.
+Keywords:
+top and bottom, column, diagonal
+Keyword Location:
+Paragraph 2, 11th line
+Explanation:
+According to the 11th line of paragraph 2, the special column design incorporates tabs that bolt into the floors above and below and diagonal bracing at either end.
+
+Question 22:
+Answer: concrete
+Supporting Sentence:
+To reduce the overall weight of the building, it used less concrete in the floors; which in turn enabled it to cut down on structural steel.
+Keywords:
+less concrete, floor, structural steel
+Keyword Location:
+Paragraph 4, last line
+Explanation:
+The final sentence of paragraph 4 notes that less concrete was utilised in the floors to lessen the building’s overall weight. It then made it possible to use less structural steel.

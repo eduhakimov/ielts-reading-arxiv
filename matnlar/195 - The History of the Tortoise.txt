@@ -1,0 +1,45 @@
+95 TEST THE HISTORY OF THE TORTOISE
+
+Question 27:
+Answer: plants
+Supporting Sentence:
+And we mustn’t forget the plants, without whose prior invasion of the land none of the other migrations could have happened.
+Keywords:
+prior invasion of the land
+Keyword Location:
+Paragraph 1, Line 4
+Explanation:
+In the ancient world, all creatures lived under water. However, before they could move to the land, it was the plants that migrated from the sea.
+
+Question 28:
+Answer: breathing and reproduction
+Supporting Sentence:
+Moving from water to land involved a major redesign of every aspect of life, including breathing and reproduction.
+Keywords:
+major redesign, breathing and reproduction
+Keyword Location:
+Paragraph 2, Line 1
+Explanation:
+While the animals moved from the sea to the land, two essential bodily functions required modification and adaptation, namely reproduction and breathing.
+
+Question 29:
+Answer: gills
+Supporting Sentence:
+They do, however, still breathe air, having never developed anything equivalent to the gills of their earlier marine incarnation.
+Keywords:
+breathe air, gills, marine, incarnation
+Keyword Location:
+Paragraph 2, Line 7
+Explanation:
+The respiratory system of whales did not evolve into gills, unlike most marine animals.
+
+Question 30:
+Answer: dolphins
+Supporting Sentence:
+The fossils look like dolphins and they surely lived like dolphins, in the water.
+Keywords:
+lived like dolphins, in the water
+Keyword Location:
+Paragraph 3, Line 5
+Explanation:
+After examining the fossils of the ichthyosaurs, it was concluded that they had similar features to that of the dolphins.

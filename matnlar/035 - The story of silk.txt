@@ -1,0 +1,39 @@
+5 TEST THE STORY OF SILK
+
+Question 10:
+Answer: False
+Supporting Sentence:
+It was named the Silk Road after its most precious commodity, which was considered to be worth more than gold.
+Keywords:
+Silk Road, the most precious commodity, gold
+Keyword Location:
+Paragraph 3, line 2
+Explanation:
+According to the third paragraph, a successful trade route was created as a result of the need for silk in the Western region of the world. Beginning with the import of gold, silver, and wool, traders began to export silk. Gold was undoubtedly a costly commodity along this trade route. However, in terms of significance and worth, silk was superior to gold. The route’s name was given to its most expensive goods. Thus, the correct answer is false.
+
+Question 11:
+Answer: True
+Supporting Sentence:
+The Silk Road stretched over 6,000 kilometers from Eastern China to the Mediterranean Sea, following the Great Wall of China, climbing the Pamir Mountain range, crossing modern-day Afghanistan, and going on to the Middle East, with a major trading market in Damascus. From there, the merchandise was shipped across the Mediterranean Sea. Few merchants traveled the entire route; goods were handled mostly by a series of middlemen.
+Keywords:
+Silk Road
+Keyword Location:
+Paragraph 4, line 1
+Explanation:
+According to the fourth paragraph, the Silk Road was a sizable route that stretched from Eastern China to the Mediterranean Sea. Only a few traders travelled the entire route, which was made up of several destinations. Others handled the commodity through middlemen. Hence, the right answer is true.
+
+Question 12:
+Answer: False
+Supporting Sentence:
+According to another legend, monks working for the Byzantine emperor Justinian smuggle silkworm eggs to Constantinople (Istanbul in modern-day Turkey) in 550 AD, concealed inside hollow bamboo walking canes. The Byzantines were as secretive as the Chinese, however, and for many centuries the weaving and trading of silk fabric was a strict imperial monopoly.
+Keywords:
+Monks, smuggle, hollow bamboo canes, imperial monopoly
+Keyword Location:
+Paragraph 5, line 3-4
+Explanation:
+Although it was documented, the Byzantine Dynasty is when the world first learned about the methods used to produce silk, according to the fifth paragraph. The royal family refused to divulge the information. Silkworm cocoons were transported to Constantinople in hollow walking canes by monks serving the dynasty. As a result, the right answer is false.
+
+Question 13:
+Answer: Not given
+Explanation:
+In the last paragraph, the writer says, “.. .. .in more recent decades, China has gradually recaptured its position as the world’s biggest producer and exporter of silk and silk yarn.” So, it is unclear from the lines whether silk yarn makes up the majority of silk currently exported from China, we only make out that both silk and silk yarn are exported, but there is no information on which product makes up the majority of silk exported from China.

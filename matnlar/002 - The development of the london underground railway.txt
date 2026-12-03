@@ -1,0 +1,67 @@
+TEST THE DEVELOPMENT OF THE LONDON UNDERGROUND RAILWAY
+
+Question 1:
+Answer: population
+Supporting sentence:
+In the first half of the 1800s, London’s population grew at an astonishing rate
+Keyword:
+1800s, London’s, population, astonishing rate
+Keyword location:
+paragraph 1, line 1
+Explanation:
+The first line of paragraph 1 explains that London’s population rose at an incredible rate in the first half of the 1800s. Also, the central area became increasingly congested. Additionally, a growing number of travellers entered the capital as a result of the expansion of the overground railway network.
+
+Question 2:
+Answer: suburbs
+Supporting sentence:
+His idea was to relocate the poor workers who lived in the inner-city slums to newly constructed suburbs
+Keyword:
+idea, relocate, slums, suburbs
+Keyword location:
+paragraph 2, lines 4-5
+Explanation:
+The fourth to fifth lines of paragraph 2 explains that Pearson saw both social and commercial benefits in developing an underground railway. This underground railway would connect overground train stations while also clearing London slums. His plan was to move the underprivileged employees. The employees who lived in the slums of the inner city to recently developed suburbs and to offer them reasonably priced train transportation to get to work.
+
+Question 3:
+Answer: businessmen
+Supporting sentence:
+Pearson’s ideas gained support amongst some businessmen
+Keyword:
+Pearson’s, ideas, support, businessmen
+Keyword location:
+paragraph 2, line 6
+Explanation:
+The sixth lines of paragraph 2 explains that Pearson’s views were supported by certain industrialists. He submitted a plan to Parliament in 1851. It was turned down, but it came at the same time as another group’s request for an underground connecting connection, which Parliament approved.
+
+Question 4:
+Answer: funding
+Supporting sentence:
+The organization had difficulty in raising the funding for such a radical and expensive scheme
+Keyword:
+organisation, difficulty, raising, funding
+Keyword location:
+paragraph 3, lines 4-5
+Explanation:
+The fourth to fifth lines of paragraph 3 explains that the business intended to build an underground railway line stretching over 5 kilometres. They planned to build a railway that would stretch from the Great Western Railway (GWR) station at Paddington to the fringe of the City at Farringdon Street. The organisation struggled to find the money for such an innovative and pricey plan.c
+
+Question 5:
+Answer: press
+Supporting sentence:
+not least because of the critical articles printed by the press
+Keyword:
+least, critical articles, printed, press
+Keyword location:
+paragraph 3, line 5
+Explanation:
+Line 5 of paragraph 3 explains that the organization faced trouble gathering funds for such a bold and costly programme. It happened not least because of unfavourable press pieces. The argument put out by opponents was that the tunnels would collapse under the weight of the traffic above, that the buildings would tremble. It was also became a matter of argument that the pollutants from the train engines would poison the passengers.
+
+Question 6:
+Answer: soil
+Supporting sentence:
+A two-metre-deep layer of soil was laid on top of the tunnel and the road above rebuilt.
+Keyword:
+two-metre-deep, soil, tunnel, rebuilt
+Keyword location:
+paragraph 4, lines 8-9
+Explanation:
+Lines 8-9 of paragraph 4 explains that the brick walls were built, and ultimately a brick arch was erected to make a tunnel. The tunnel was covered with a two-meter layer of soil, and the road above was reconstructed.

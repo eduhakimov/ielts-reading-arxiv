@@ -1,0 +1,50 @@
+4 TEST ROMAN SHIPBUILDING AND NAVIGATION
+
+Question 1:
+Answer: False
+Supporting Sentence:
+The Romans were not traditionally sailors but mostly land-based people, who learned to build ships from the people that they conquered, namely the Greeks and the Egyptians.
+Keywords:
+Greeks and Egyptians,taught them
+Keyword Location:
+Paragraph 1
+Explanation:
+The statement of the question is contradictory to paragraph 1. The lines of paragraph 1 states that Romans learnt shipbuilding from Greeks and Egyptians. The reason is they were land based people and not sailors. So, the answer is False. The explanation for the same has been provided.
+
+Question 2:
+Answer: Not Given
+Explanation:
+There is no such information given in the passage. Some information is given in the second paragraph related to fixing mortise and tenon, in fifth line. However, there is no information on whether skilled craftsmen were needed for this work or not. So, NOT GIVEN.
+
+Question 3:
+Answer: False
+Supporting Sentence:
+Mediterranean shipbuilders shifted to another shipbuilding method, still in use today, which consisted of building the frame first and then proceeding with the hull and the other components of the ship.
+Keywords:
+Mediterranean, shipbuilders.
+Keyword Location:
+Paragraph 2
+Explanation:
+The statement of the question is contradictory to the information provided in paragraph 2. The lines of paragraph 2 suggests that Mediterranean shipbuilders changed the practice of shipbuilding. They started making the frame of the ship first. The hull of the ship of constructed later followed by the remaining parts of the ship. So, the answer is False, based on the explanation given.
+
+Question 4:
+Answer: True
+Supporting Sentence:
+Eventually, Rome’s navy became the largest and most powerful in the Mediterranean, and the Romans had control over what they therefore called meaning ‘our sea’.
+Keywords:
+Rome’s navy, romans
+Keyword Location:
+Paragraph 3
+Explanation:
+The paragraph 3 suggests that the statement of the question is True. As per the lines of paragraph 3, the Romans called the Mediterranean as Mare Nostrum also referred to as our sea. This was due to the domination of romans. So, the answer is True.
+
+Question 5:
+Answer: True
+Supporting Sentence:
+It is worth noting that contrary to popular perception, rowers were not slaves but mostly Roman citizens enrolled in the military.
+Keywords:
+Romans, Rowers.
+Keyword Location:
+Paragraph 4
+Explanation:
+As per the paragraph 4 the belief is a contradiction. Romans were not slaves rather they were rowers. The majority of the rowers were from Roman citizens. So, the answer is True. Explanation provided for the same.

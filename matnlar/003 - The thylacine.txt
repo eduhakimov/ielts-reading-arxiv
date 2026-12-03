@@ -1,0 +1,56 @@
+TEST THE THYLACINE
+
+Question 1:
+Answer: carnivorous
+Supporting sentence:
+In terms of feeding, it was exclusively carnivorous, and its stomach was muscular with an ability to distend so that it could eat large amounts of food at one time
+Keyword:
+dog, series, diet
+Keyword location:
+paragraph 2, line 2-4
+Explanation:
+Here exclusively means carnivorous. Carnivorous means feeding on other animal’s flesh/meat
+
+Question 2:
+Answer: scent
+Supporting sentence:
+The thylacine was not a fast runner and probably caught its prey by exhausting it during a long pursuit. During long-distance chases, thylacines were likely to have relied more on scent than any other sense.
+Keyword:
+depended, hunting
+Keyword location:
+paragraph 2, line 6-7
+Explanation:
+Here the topic is the hunting of thylacine. The thylacine was not the fastest runner, that is why it used to make the prey tired and then catch the prey. And during long distance, thylacine was more depended on the scent of the prey. Look there are two type of hunting style. One is making the prey tired and another is smelling the scent. But the thylacine was mainly depended on the scent of the prey.
+
+Question 3:
+Answer: pouch
+Supporting sentence:
+Newborns crawled into the pouch on the belly of their mother, and attached themselves to one of the four teats, remaining there for up to three months.
+Keyword:
+young, first month, mother’s
+Keyword location:
+paragraph 3, line 3-4
+Explanation:
+Here young means, newborns (baby). It is mentioned that newborns stay in the porch for up to three months. Here they use the word “up to”. It means they could stay there maximum three months.
+
+Question 4:
+Answer: fossil
+Supporting sentence:
+The most recent, well-dated occurrence of a thylacine on the mainland is a carbon-dated fossil from Murray Cave in Western Australia, which is around 3,100 years old.
+Keyword:
+Australia, 3100 years ago
+Keyword location:
+paragraph 4, line 2-4
+Explanation:
+It is cleared from above Paragraph that, the last evidence in Mainland Australia is “a carbon-dated fossil”
+
+Question 5:
+Answer: habitat
+Supporting sentence:
+These include competition with wild dogs introduced by European settlers, loss of habitat along with the disappearance of prey species
+Keyword:
+reduction, food, Tasmania
+Keyword location:
+paragraph 5, line 5-7
+Explanation:
+“The dramatic decline of the thylacine”, this information has been mentioned in the 1st line of paragraph no 5. Loss of habitat = reduction in habitat.

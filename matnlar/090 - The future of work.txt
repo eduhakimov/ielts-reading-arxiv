@@ -1,0 +1,45 @@
+0 TEST THE FUTURE OF WORK
+
+Question 27:
+Answer: B
+Supporting Sentence:
+According to a leading business consultancy, 3-14% of the global workforce will need to switch to a different occupation within the next 10-15 years, and all workers will need to adapt as their occupations evolve alongside increasingly capable machines.
+Keyword:
+switch, different occupation, adapt, workers
+Keyword Location:
+1st paragraph, 1st sentence
+Explanation:
+The author in the starting lines says that all workers will need to adapt in the next decade or two. This is because their occupations will evolve along with the evolve of capable machines. Hence, it tells us the extent to which AI will affect the occupation or the work that people do.
+
+Question 28:
+Answer: D
+Supporting Sentence:
+Dr Stella Pachidi from Cambridge Judge Business School believes that some of the most fundamental changes are happening as a result of the ‘algorithmication’ of jobs that are dependent on data rather than on production – the so-called knowledge economy.
+Keyword:
+changes, algorith
+Keyword Location:
+2nd paragraph, 1st sentence
+Explanation:
+The author states that Algorithms can learn from data to undertake tasks that previously needed human judgement. She also provides examples such as reading legal contracts, analysing medical scans and gathering market intelligence. Hence, algorith or knowledge economy is a factor that is driving developments.
+
+Question 29:
+Answer: C
+Supporting Sentence:
+For over two years, Pachidi monitored a telecommunications company.
+Keyword:
+monitored, telecom company
+Keyword Location:
+Fifth paragraph, 2nd sentence.
+Explanation:
+As per the fifth passage, Pachidi watched the telecom company for two years. She noticed that they work through personal and frequent contact with clients, using the benefit of experience to assess a situation and reach a decision. This means that the staff made sure that AI produces the result that they want. Hence, C is the correct answer.
+
+Question 30:
+Answer: D
+Supporting Sentence:
+If there is going to be change to jobs as a result of AI and robotics then I’d like to see governments seizing the opportunity to improve policy to enforce good job security.
+Keyword:
+change to jobs, opportunity, improve
+Keyword Location:
+11th paragraph, 1st sentence
+Explanation:
+McGaughey states that if AI and robotics can change jobs, he would suggest government to use the same to enforce job security. This means that the change in job market can be handled. So he illustrates that change of AI and robotics in job market can be handled successfully.

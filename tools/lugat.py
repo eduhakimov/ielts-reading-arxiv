@@ -78,7 +78,7 @@ def sinonim(w):
         for ss in net.synsets(w)[:4]:
             for lem in ss.lemmas():
                 s = lem.lower().replace("_", " ")
-                if s != w and s not in out and re.match(r"^[a-z][a-z \-]*$", s) and zipf_frequency(s, "en") >= 3.0:
+                if s != w and w not in s.split() and s not in out and re.match(r"^[a-z][a-z \-]*$", s) and zipf_frequency(s, "en") >= 3.0:
                     out.append(s)
         SYN[w] = out[:6]
     return SYN[w]

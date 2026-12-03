@@ -1,0 +1,55 @@
+69 TEST NEUROAESTHETICS
+
+Question 34:
+Answer: NOT GIVEN
+Explanation:
+We find about Alex Forsythe but we find no information regarding any comparison between Forsythe’s findings and any previous beliefs.
+
+Question 35:
+Answer: YES
+Supporting Sentence:
+This may be down to our brain’s ‘mirror neurons, which are known to mimic others’ actions. The hypothesis will need to be thoroughly tested, however it might even be the case that we could use neuroaesthetic studies to understand the longevity of some pieces of artwork.
+Keywords:
+link, mirror neurons, art appreciation, further verification
+Keywords Location:
+Paragraph 8, line 1-5
+Explanation:
+It’s also intriguing that when we see a handwritten letter, our brain appears to process movement as if we’re replaying the writer’s moment of creation. Some have speculated that Pollock’s works appear to be so dynamic because the brain reconstructs the artist’s energetic actions while painting. This could be due to our brain’s mirror neurons, which are known to mimic the actions of others. The hypothesis must be thoroughly tested.
+
+Question 36:
+Answer: NO
+Supporting Sentence:
+While the fashions of the time might shape what is currently popular, works that are best adapted to our visual system may be the most likely to linger once the trends of previous generations have been forgotten.
+Keywords:
+taste, current artistic trends
+Keywords Location:
+Paragraph 8, line 7-9
+Explanation:
+We can safely say that the notion that people’s taste in paintings is entirely dependent on current artistic trends of the time is incorrect. It could last as long as people remember previous trends. Here, the trend of the period= fashion of the time.
+
+Question 37:
+Answer: NO
+Supporting Sentence:
+It’s still early days for the field of neuroaesthetics - and these studies are probably only a taste of what is to come. It would, however, be foolish to reduce art appreciation to a set of scientific laws.
+Keywords:
+define the precise rules, govern, reactions
+Keywords Location:
+Last Paragraph, Line 2-3
+Explanation:
+The author says, it would, however, be foolish to reduce art appreciation by establishing a set of scientific laws. As a result, it is not correct, as can be seen from the lines, for scientists to seek to define the precise rules that govern people’s reactions to works of art. Here, rules= laws; people’s reactions to works of art= art appreciation
+
+Question 38:
+Answer: YES
+Supporting Sentence:
+We shouldn’t underestimate the importance of the style of a particular artist, their place in history, and the artistic environment of their time.
+Keywords:
+Art appreciation, always, cultural context
+Keywords Location:
+Last Paragraph, Line 3-5
+Explanation:
+This implies that we should take into account the cultural context in which an artist worked.
+
+Question 39:
+Answer: NOT GIVEN
+Explanation:
+In the final paragraph, there is a comparison of art and science, but only in terms of “looking for systems and decoding meaning so that we can view and appreciate the world in a new way.” There is no comparison in terms of how easy or difficult one’s meaning is.

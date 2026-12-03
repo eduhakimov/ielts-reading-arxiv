@@ -1,0 +1,67 @@
+42 TEST TIME TRAVEL
+
+Question 34:
+Answer: past actions
+Supporting Statement:
+“ .. time travel can facilitate past actions that mean time travel itself cannot occur.“
+Keywords:
+past action
+Keyword Location:
+Para 1, last line
+Explanation:
+the principle of the Grandfather paradox is that time travel would make way for past actions which would ultimately make time travel impossible.
+
+Question 35
+Answer: inconsistencies
+Supporting Statement:
+“ It would be possible however to affect rather than change historical outcomes if travelers avoided all inconsistencies.”
+Keywords:
+Inconsistencies
+Keyword Location:
+Para 2, line 6
+Explanation:
+The principle of the self-consistency theory states that it is only possible that history may be altered in ways that may result in no inconsistencies.
+
+Question 36:
+Answer: Huge Everett
+Supporting Statement:
+“A further possibility is that of parallel universes. Popularised by Bryce Seligman DeWitt in the 1960s (from the seminal formulation of Hugh Everett), the many- worlds interpretation holds that an alternative pathway for every conceivable occurrence exists.”
+Keywords:
+Hugh Everett
+Keyword Location:
+Para 3, line 3
+Explanation:
+The Principle of Many-worlds interpretation was given by Huge Everett.
+
+Question 37:
+Answer: alternative pathway
+Supporting Statement:
+“the many-worlds interpretation holds that an alternative pathway for every conceivable occurrence exists.”
+Keywords:
+alternative pathway
+Keyword Location:
+Para 3, line 3
+Explanation:
+According to Huygen’s theory of Many- worlds interpretation, every possible event has an alternative path, thus, a time traveler changing the past would ultimately end up in a different branch of history.
+
+Question 38:
+Answer: non- existence pathway
+Supporting Statement:
+“Non-existence theory suggests that a person would quite simply never exist if they altered their ancestry in ways that obstructed their birth”
+Keywords:
+nonexistence
+Keyword Location:
+Para 4, line-2
+Explanation:
+In the theory of Non- existence pathway, suggests that in case, a time traveler changed the past to prevent his future life, he would have a historic identity, as the person never had existed.
+
+Question 39:
+Answer: Historic identity
+Supporting Statement:
+“They would still exist in person upon returning to the present, but any chain reactions associated with their actions would not be registered.”
+Keywords:
+Historic identity
+Keyword Location:
+Para 4, last line
+Explanation:
+In the theory of Non- existence pathway, suggests that in case, a time traveler changed the past to prevent his future life, he would have a historic identity, as the person never had existed.

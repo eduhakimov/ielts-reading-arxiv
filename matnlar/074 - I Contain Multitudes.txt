@@ -1,0 +1,45 @@
+4 TEST I CONTAIN MULTITUDES
+
+Question 17:
+Answer: G
+Supporting Sentence:
+Yong’s book is in many ways a plea for microbial tolerance, pointing out that while fewer than one hundred species of bacteria bring disease, many thousands more play a vital role in maintaining our health
+Keywords:
+disease,microbial tolerance.
+Keyword Location:
+Paragraph 1
+Explanation:
+According to paragraph 1, microbials are important and play a crucial role in our well being and health. They are beneficial and a ew might cause disease. Here the disease word is used in place of illness. So, the answer is G Illness as per the explanation.
+
+Question 18:
+Answer: B
+Supporting Sentence:
+In reality, says Yong, bacteria should not be viewed as either friends or foes, villains or heroes. Instead we should realise we have a symbiotic relationship, that can be mutually beneficial or mutually destructive.
+Keywords:
+allies, symbiotic relationship, harmful.
+Keyword Location:
+Paragraph 1
+Explanation:
+The writer clearly stated in paragraph 1, that a symbiotic relationship is formed between microbials and humans. Symbiotic relationship refers to a beneficial relationship in which both the determinants are on the profitable side. This symbiotic relationship can also be stated as partnership. So, the correct answer is B Partnership, as per the explanation.
+
+Question 19:
+Answer: H
+Supporting Sentence:
+Our obsession with hygiene, our overuse of antibiotics and our unhealthy, low- fibre diets are disrupting the bacterial balance and may be responsible for soaring rates of allergies and immune problems, such as inflammatory bowel disease (IBD).
+Keywords:
+cleanliness, low-fiber diets, allergies.
+Keyword Location:
+Paragraph 2
+Explanation:
+As per the paragraph 2, the writer claims that humans have a poor diet. The diet of humans is low-fiber which leads to many allergies and diseases. So, this low-fiber diet can also be replaced by the word nutrition. So, the correct answer is H Nutrition, as per the explanation.
+
+Question 20:
+Answer: E
+Supporting Sentence:
+Our obsession with hygiene, our overuse of antibiotics and our unhealthy, low- fibre diets are disrupting the bacterial balance and may be responsible for soaring rates of allergies and immune problems, such as inflammatory bowel disease (IBD).
+Keywords:
+cleanliness, low-fiber diets, allergies.
+Keyword Location:
+Paragraph 2
+Explanation:
+The writer clearly states in paragraph 2 that humans are fixed on lack of cleanliness. Poor hygiene and sanitation along with a low-fiber diet raises many allergies and diseases in humans. So, the correct answer is E Cleanliness, as per the explanation.

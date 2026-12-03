@@ -1,0 +1,45 @@
+48 TEST Collecting Ant Specimens
+
+Question 37:
+Answer: heat
+Supporting Statement:
+“This is most commonly done by placing leaf litter on a screen over a large funnel, often under some heat.”
+Keywords:
+heat
+Keyword location:
+Para 2, line 4
+Explanation:
+Collection of ant species can be difficult, it can be made easier by placing leaf litter on a screen over a large funnel often kept under heat.
+
+Question 38:
+Answer: Leaf litter
+Supporting Statement:
+“This makes it easier to spot ants and to capture them before they can escape into the surrounding leaf litter.”
+Keywords:
+leaf litter
+Keyword location:
+Para 1, line 6
+Explanation:
+The Baits help by spotting the ants faster and capturing them before they can escape into the leaf litter
+
+Question 39:
+Answer: Screen
+Supporting Statement:
+“This is most commonly done by placing leaf litter on a screen over a large funnel, often under some heat”
+Keywords:
+screen
+Keyword location:
+Para 2, line 4
+Explanation:
+Collection of ant species can be difficult, it can be made easier by placing leaf litter on a screen over a large funnel often kept under heat.
+
+Question 40:
+Answer: Alcohol
+Supporting Statement:
+“As the leaf litter dries from above, ants (and other animals) move downward and eventually fall out the bottom and are collected in alcohol placed below the funnel.”
+Keywords:
+Alcohol
+Keyword location:
+Para 2, line 6
+Explanation:
+The ants, while moving downward, fall into the container which contains alcohol in it, below the funnel.

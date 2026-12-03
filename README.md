@@ -20,3 +20,5 @@ so'z kartochkalari. Natijalar faqat shu brauzerda saqlanadi.
 
 Qayta yig'ish: `python -I tools/ajrat.py`, `python -I tools/lugat.py`, `python -I tools/qurish.py`.
 Tarjimalar: Lingvix lug'ati va `data/qoshimcha.tsv`; sinonimlar: Open English WordNet (CC BY 4.0).
+
+matnlar/ papkasida har bir test PDF'ining matn nusxasi bor (tools/ajrat.py yaratadi); mashqxona test yakunida shu matnni ko'rsatadi.

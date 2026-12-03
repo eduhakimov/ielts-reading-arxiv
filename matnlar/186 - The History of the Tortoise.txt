@@ -1,0 +1,68 @@
+86 TEST THE HISTORY OF THE TORTOISE
+
+Question 34:
+Answer: 3 measurements
+Supporting Sentence:
+Walter Joyce and Jacques Gauthier, at Yale University, obtained three measurements in these particular bones of 71 species of living turtles and tortoises.
+Keyword:
+obtained three measurements
+Keyword Location:
+Paragraph 1, Line 1
+Explanation:
+Researchers at Yale University studied 71 species of tortoises and turtles and took three bone measurements.
+
+Question 35:
+Answer: (triangular) graph
+Supporting Sentence:
+They used a kind of triangular graph paper to plot the three measurements against one another.
+Keyword:
+triangular graph paper
+Keyword Location:
+Paragraph 1, Line 2
+Explanation:
+After the researchers at Yale University took three bone measurements from 71 species of tortoises and turtles, they plotted the same on a triangular graph paper.
+
+Question 36:
+Answer:
+cluster Sea turtles were grouped together in the bottom part.
+Supporting Sentence:
+All the land tortoise species formed a tight cluster of points in the upper part of the triangle; all the water turtles cluster in the lower part of the triangular graph.
+Keyword:
+a tight cluster of points in the upper part
+Keyword Location:
+Paragraph 1, Line 3
+Explanation:
+After plotting on triangle graph paper, it was seen that all kinds of land tortoises were situated on the upper part of the graph in a close-knit group.
+
+Question 37:
+Answer: amphibious
+Supporting Sentence:
+Sure enough, these amphibious species show up on the triangular graph approximately halfway between the ‘wet cluster of sea turtles and the ‘dry cluster’ of land tortoises.
+Keyword:
+amphibious species
+Keyword Location:
+Paragraph 4, Line 5
+Explanation:
+Data about amphibious species, who live on land as well as in water, was also collected and added to the triangular graph.
+
+Question 38:
+Answer: half way
+Supporting Sentence:
+Sure enough, these amphibious species show up on the triangular graph approximately halfway between the ‘wet cluster of sea turtles and the ‘dry cluster’ of land tortoises.
+Keyword:
+halfway between the ‘wet cluster of sea turtles and the ‘dry cluster’ of land tortoises
+Keyword Location:
+Paragraph 4, Line 5
+Explanation:
+The data collected on the amphibious species was placed between the data on land tortoises and water tortoises.
+
+Question 39:
+Answer: dry-land tortoises
+Supporting Sentence:
+Both these fossils were dry-land tortoises.
+Keywords:
+fossils, dry-land tortoises
+Keyword Location:
+Paragraph 4, Line 9
+Explanation:
+After studying the fossils of P.quenstedti and P. talampayensis, it was discovered that these were species of land tortoises.

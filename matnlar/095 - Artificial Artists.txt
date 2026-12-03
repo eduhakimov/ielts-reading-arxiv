@@ -1,0 +1,56 @@
+5 TEST ARTIFICIAL ARTIST?
+
+Question 27:
+Answer: B
+Supporting Sentence:
+The Painting Fool is one of a growing number of computer programs which, so their makers claim, possess creative talents
+Keywords:
+Painting Fool
+Keyword Location:
+Para 1, line 1
+Explanation:
+numbers increase, create more talent → progress in the field of artificial art
+
+Question 28:
+Answer: C
+Supporting Sentence:
+It scares a lot of people. They are worried that it is taking something special away from what it means to be human.
+Keywords:
+people, human
+Keyword Location:
+Para 2, last line
+Explanation:
+Artificial works of art will make people lose their abilities
+
+Question 29:
+Answer: C
+Supporting Sentence:
+only needs minimal direction and can come up with its own concepts by going online for material. … It is now beginning to display a kind of imagination too, creating pictures from scratch
+Keywords:
+minimal direction, imagination
+Keyword Location:
+para 4, lines 2-5
+Explanation:
+the Painting Fool only needs minimal direction and can come up with its own concepts by going online for material. The software runs its own web searches and trawls through social media sites. It is now beginning to display a kind of imagination too, creating pictures from scratch.
+
+Question 30:
+Answer: D
+Supporting Sentence:
+Colton argues that such reactions arise from people’s double standards towards software-produced and human-produced art.
+Keywords:
+reactions, double standards
+Keyword Location:
+Para 4, 6-8
+Explanation:
+People often judge the work of humans and machines based on different criteria
+
+Question 31:
+Answer: A
+Supporting Sentence:
+Some of the Painting Fool’s paintings of a chair came out in black and white, thanks to a technical glitch. This gives the work an eerie, ghostlike quality
+Keywords:
+Painting Fool, ghostlike quality
+Keyword Location:
+para 4, lines 9-10
+Explanation:
+Painting Fool’s paintings of a chair came out in black and white, in order to Get a special effect

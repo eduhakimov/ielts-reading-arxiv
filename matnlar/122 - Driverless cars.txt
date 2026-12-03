@@ -1,0 +1,45 @@
+22 TEST DRIVERLESS CARS
+
+Question 23:
+Answer: C
+Supporting Sentence:
+If the vehicle can do some or all of the driving, it may be possible to be productive, to socialise or simply to relax while automation systems have responsibility for safe control of the vehicle.
+Keywords:
+vehicle, driving, productive, automation systems
+Keywords Location:
+Paragraph B, line 6
+Explanation:
+Another goal is to allow people to use the time they would otherwise spend driving for other things, according to paragraph B. Being productive might be conceivable if the car could handle all or part of the driving. Whilst automation systems are in charge of the vehicle’s safe control, to interact with others or just to unwind. Therefore, C is the correct answer.
+
+Question 24:
+Answer: D
+Supporting Sentence:
+If the vehicle can do the driving, those who are challenged by existing mobility models. Such as older or disabled travellers may be able to enjoy significantly greater travel autonomy.
+Keywords:
+vehicle, driving, mobility, travellers, autonomy
+Keywords Location:
+Paragraph B, 8th line
+Explanation:
+The ability to use the time that people would otherwise spend driving for other purposes is another objective, as stated in paragraph B. Those whose movement is restricted by current mobility models may benefit if the car can drive itself. Travelers who are elderly or disabled might benefit from having a lot more liberty when they are on the road.
+
+Question 25:
+Answer: A
+Supporting Sentence:
+There are a number of hurdles to overcome in delivering automated vehicles to our roads.
+Keywords:
+hurdles, overcome, automated vehicle
+Keywords Location:
+Paragraph F, line 1
+Explanation:
+The question instructs us to select the sentences that reflect challenges. There are several obstacles to overcome before autonomous vehicles can be used on our roads, as stated in the first line of paragraph F. Therefore, option A is the appropriate answer.
+
+Question 26:
+Answer: E
+Supporting Sentence:
+and the societal changes that may be required for communities to trust and accept automated vehicles as being a valuable part of the mobility landscape.
+Keywords:
+societal changes, communities, automated vehicles, mobility
+Keywords Location:
+Paragraph F, last line
+Explanation:
+The question asks us to choose the sentences that accurately describe difficulties. In the final sentence of paragraph F, it is noted that possible societal reforms may be vital before communities can trust and embrace automated vehicles. The answer is therefore E.

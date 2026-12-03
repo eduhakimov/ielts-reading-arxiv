@@ -1,0 +1,56 @@
+87 TEST BAKELITE - THE BIRTH OF MODEM PLASTICS
+
+Question 4:
+Answer: Novalak
+Supporting Sentence:
+The original patent outlined a three-stage process, in which phenol and formaldehyde (from wood or coal) were initially combined under vacuum inside a large egg- shaped kettle. The result was a resin known as Novalak
+Keyword:
+phenol, formaldehyde, combine under vacuum, resin
+Keyword Location:
+Section 4, 1st Line
+Explanation:
+“The original patent specified a three-stage process, in which phenol and formaldehyde (from wood or coal) were first combined under vacuum inside a big egg-shaped kettle,” the writer writes in Section 4. Novalak was born as a result of this process.”
+
+Question 5:
+Answer: fillers
+Supporting Sentence:
+Other substances were then introduced: including fillers, such as wood flour, asbestos or cotton, which increase strength and moisture resistance
+Keyword:
+e.g, cotton, asbestos
+Keyword Location:
+Section 4, 5th Line
+Explanation:
+“Other components were also introduced,” the author writes in Section 4, “including fillers, such as wood flour, asbestos, or cotton, which boost strength and moisture resistance.” e.g. (as an example) = as an example.
+
+Question 6:
+Answer: hexa
+Supporting Sentence:
+Catalysts (substances to speed up the reaction between two chemicals without joining to either) and hexa, a compound of ammonia and formaldehyde which supplied the additional formaldehyde necessary to form a thermosetting resin.
+Keyword:
+ammonia, formaldehyde
+Keyword Location:
+Section 4, 8th Line
+Explanation:
+“Catalysts (substances that speed up the reaction between two chemicals without connecting to either) and hexa, a compound of ammonia and formaldehyde that supplied the extra formaldehyde necessary to produce a thermosetting resin,” writes the writer in Section 4. Hexa is a compound of ammonia and formaldehyde, hence there are two arrows in the figure representing ammonia and formaldehyde.
+
+Question 7:
+Answer: raw
+Supporting Sentence:
+This resin was then left to cool and harden, and ground up a second time. The resulting granular powder was raw Bakelite, ready to be made into a vast range of manufactured objects.
+Keyword:
+cool, hardened, break up, grind, Bakelite, stage two resin
+Keyword Location:
+Section 4, 8th Line
+Explanation:
+“This resin was then let to cool and set, and crushed up a second time,” the author writes in Section 4. The granular powder that resulted was raw Bakelite, ready to be molded into a wide range of manufactured objects.”
+
+Question 8:
+Answer: pressure
+Supporting Sentence:
+In the last stage, the heated Bakelite was poured into a hollow mould of the required shape and subjected to extreme heat and pressure, thereby “setting‟ its forms for life.
+Keyword:
+pour, mould, intense heat
+Keyword Location:
+Section 4, 11th Line
+Explanation:
+”In the final stage, the heated Bakelite was poured into a hollow mould of the desired shape and exposed to tremendous heat and pressure, effectively “setting its forms for life,” according to Section E. We see that the writer uses the passive voice to describe the molding process in Section 4, yet the questions in the flow chart are written in the active voice.

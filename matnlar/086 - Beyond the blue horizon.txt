@@ -1,0 +1,56 @@
+6 TEST BEYOND THE BLUE HORIZON
+
+Question 27:
+Answer: B
+Supporting Sentence:
+An agricultural worker, digging in the grounds of a derelict plantation, scraped open a grave – the first of dozens in a burial ground some 3,000 years old.
+Keywords:
+agricultural worker, derelict plantation, burial ground, 3000 years
+Keyword Location:
+Para 1, Line 3-5
+Explanation:
+‘derelict plantation’ indicates abandoned plantation, so the answer is ‘B’
+
+Question 28:
+Answer: F
+Supporting Sentence:
+It is the oldest cemetery ever found in the Pacific islands, and it harbours the remains of an ancient people archaeologists call the Lapita.
+Keywords:
+cemetery, Pacific Islands, ancient people, Laptia
+Keyword Location:
+Para 1, Line 5-6
+Explanation:
+‘oldest cemetery ever found’ indicates ‘significant cemetery’, so the answer is ‘F’
+
+Question 29:
+Answer: I
+Supporting Sentence:
+They were also pioneers who carried with them everything they would need to build new lives – their livestock, taro seedlings and stone tools.
+Keywords:
+carried with them, stone tools
+Keyword Location:
+Para 2, Line 2-3
+Explanation:
+‘livestock, taro seedlings and stone tools’ indicates including stone tools, so the answer is ‘I’
+
+Question 30:
+Answer: G
+Supporting Sentence:
+Other items included a Lapita burial urn with modelled birds arranged on the rim as though peering down at the human remains sealed inside. ‘It’s an important discovery,’ says Matthew Spriggs
+Keywords:
+Lapita, burial urn, modelled birds, Matthew Spriggs
+Keyword Location:
+Para 3, Line 3-5
+Explanation:
+‘Laita burial urn’ indicates the answer is ‘G’
+
+Question 31:
+Answer: D
+Supporting Sentence:
+Other items included a Lapita burial urn with modelled birds arranged on the rim as though peering down at the human remains sealed inside. ‘It’s an important discovery,’ says Matthew Spriggs
+Keywords:
+Spriggs, Lapita, Descendents
+Keyword Location:
+Para 4, Line 4-6
+Explanation:
+‘remains’ indicates the word ‘bones’, so the answer is ‘D’

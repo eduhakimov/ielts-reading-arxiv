@@ -1,0 +1,44 @@
+58 TEST INSIGHT OR EVOLUTION?
+
+Question 32:
+Answer: No
+Supporting Sentence:
+These notions merely label rather than explain the evolution of human innovations. We need another approach, and there is a promising candidate.
+Keyword :
+label, explain, evolution, innovations
+Keyword Location:
+paragraph 8, last few lines
+Explanation:
+As per Paragraph 8, the concepts of insight, creativity, and genius are frequently cited, but they remain ambiguous and of dubious scientific utility. particularly when taking into account the varied and lasting contributions of individuals. Instead of explaining the development of human advances, these ideas only identify it. We require a different strategy, and one that shows promise is available.
+
+Question 33:
+Answer: Not Given
+Explanation:
+The relevant information regarding the statement is not given in the paragraph.
+
+Question 34:
+Answer: Yes
+Supporting Sentence:
+organisms tend to repeat successful behaviours and to refrain from performing unsuccessful ones
+Keyword :
+organism, behaviours, refrain, unsuccessful
+Keyword Location:
+paragraph 9, line 8-9
+Explanation:
+In 1898, psychologist Edward Thorndike introduced The Law of Effect, as per paragraph 9. On the Origin of Species, Charles Darwin’s seminal work on biological evolution, was published almost 40 years ago. Based on this basic concept, organisms prefer to repeat successful behaviours over unsuccessful ones.
+
+Question 35:
+Answer: No
+Supporting Sentence:
+the provenance of the raw material on which the Law of Effect operates is not as clearly known
+Keyword :
+raw material, provenance, operates
+Keyword Location:
+paragraph 10, line 2
+Explanation:
+As per paragraph 10, it is not entirely obvious where the Law of Effect’s base material originates. For instance, the genetic mutations that the Law of Natural Selection relies on. It may not always be random how new concepts and behaviours emerge. However, it is restricted by the past triumphs and mistakes of the present person (such as Bohr) or his forebears (such as Nicholson).
+
+Question 36:
+Answer: Not Given
+Explanation:
+The relevant information regarding the statement is not given in the passage.

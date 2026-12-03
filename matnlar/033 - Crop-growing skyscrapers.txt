@@ -1,0 +1,61 @@
+3 TEST CROP GROWING SKYSCRAPERS
+
+Question 8:
+Answer: Not Given
+Explanation:
+In the first paragraph, the author says, “applying the most conservative estimates to current demographic trends”. With this the author guesses the future population. However, there is no information about current / recent changes in population predicting methods. Therefore, we have to take the answer as NOT GIVEN.
+
+Question 9:
+Answer: True
+Supporting sentence:
+It took humans 10,000 years to learn how to grow most of the crops we now take for granted. Along the way, we despoiled most of the land we worked, often turning verdant, natural eco-zones into semi-arid deserts.
+Keywords:
+despoiled, verdant, semi-arid desert
+Keyword location:
+Paragraph 3, 1st line
+Explanation:
+The paragraph clearly mentioned that we humans take the growing of crops and plants for granted. We despoiled the lands and turned them into dessert. So it’s true that we humans are responsible for the destruction of food-producing land and hence, the statement is true.
+
+Question 10:
+Answer: False
+Supporting sentence:
+There would be no weather-related crop failures due to droughts, floods, or pests.
+Keywords:
+no weather-related, grown organically
+Keyword location:
+Paragraph 4, 2nd line
+Explanation:
+This statement is not true because crops that are grown in vertical farms don’t have to worry about seasonal crop failures as the crops will be grown indoors with the help of artificial light which is available all year long.
+
+Question 11:
+Answer: True
+Supporting sentence:
+However, more often than not now, due to a rapidly changing climate, that is not what happens. Massive floods, long droughts, hurricanes, and severe monsoons take their toll each year, destroying millions of tons of valuable crops.
+Keywords:
+rapidly changing climate, destroying, valuable crops
+Keyword location:
+Paragraph 3, 6th line
+Explanation:
+In the paragraph, it is mentioned that due to rapidly changing weather millions of crops are destroyed. So this statement is true.
+
+Question 12:
+Answer: False
+Supporting sentence:
+All the food could be grown organically, eliminating the need for herbicides, pesticides, and fertilizers.
+Keywords:
+eliminating, fertilizer
+Keyword location:
+Paragraph 4, 4th line
+Explanation:
+The paragraph mentioned that all food could be grown organically which will eliminate the need for pesticides and fertilizers. So, the statement is false.
+
+Question 13:
+Answer: True
+Supporting sentence:
+The system would greatly reduce the incidence of many infectious diseases that are acquired at the agricultural interface.
+Keywords:
+reduce, infectious diseases, agricultural
+Keyword location:
+Paragraph 4, 5th line
+Explanation:
+The statement is true because the passage also says that a vertical farming system would reduce many infectious diseases which means it is less likely to be affected by infectious diseases.

@@ -1,0 +1,78 @@
+1 TEST PALM OIL
+
+Question 14:
+Answer: F
+Supporting sentence:
+That immensely high yield – which is predominantly what makes it so profitable – is potentially also an ecological benefit.
+Keyword :
+immensely, high yield, profitable, ecological benefit
+Keyword location:
+paragraph F, lines 3-4
+Explanation:
+The third and fourth lines of paragraph F clarifies that even the deforestation argument is not as simple as it appears. That extraordinarily high yield, which is primarily what makes it so profitable, may also have ecological advantages. Thus, paragraph F is the right choice.
+
+Question 15:
+Answer: G
+Supporting sentence:
+The industry is now regulated by a group called the Roundtable on Sustainable Palm Oil (RSPO), consisting of palm growers, retailers, product manufacturers, and other interested parties.
+Keyword :
+industry, Roundtable on Sustainable Palm Oil (RSPO), palm growers, interested parties
+Keyword location:
+paragraph G, lines 1-3
+Explanation:
+Lines 1-3 of paragraph G says that the sector is now governed by the Roundtable on Sustainable Palm Oil (RSPO). Regarding the requirements, palm oil farmers must achieve in order for their product to be recognised as officially feasible. Thus, paragraph G is the place where the answer lies.
+
+Question 16:
+Answer: A
+Supporting sentence:
+Palm oil is an edible oil derived from the fruit of the African oil palm tree, and is currently the most consumed vegetable oil in the world.
+Keyword :
+Palm oil, African oil, palm tree, most consumed, world
+Keyword location:
+paragraph A, lines 1-2
+Explanation:
+The first two lines of paragraph A explains that currently the most widely used vegetable oil in the world is palm oil. Hence, paragaph A is the right answer for the above question.
+
+Question 17:
+Answer: H
+Supporting sentence:
+and is native to many tropical regions, where as a keystone species it performs a vital ecological role.
+Keyword :
+bird’s nest fern, Asplenium nidus, tropical regions, vital ecological role
+Keyword location:
+paragraph H, lines 3-5
+Explanation:
+Lines 3-5 of paragraph H states that Ellwood’s lab’s new findings point to a single plant that could make all the difference. The bird’s nest fern, Asplenium nidus, is a keystone species. It is native to many tropical locations and grows epiphytically on trees, meaning it is solely dependent on the tree for support and not for nutrients. Paragraph H therefore can be regarded as a right choice for this question.
+
+Question 18:
+Answer: B
+Supporting sentence:
+From a mere two million tonnes of palm oil being produced annually globally 50 years ago, there are now around 60 million tonnes produced every single year, a figure looking likely to double or even triple by the middle of the century.
+Keyword :
+60 million tonnes, figure, double or even triple, middle of the century
+Keyword location:
+paragraph B, lines 4-6
+Explanation:
+The fourth to sixth lines of paragraph B explains that between 1990 and 2012, the global land area dedicated to cultivating oil palm trees increased. It increased from 6 to 17 million hectares, accounting for approximately 10% of total farmland in the globe. This number is expected to double or possibly treble by the middle of the century. Thus, paragraph B is the right answer.
+
+Question 19:
+Answer: E
+Supporting sentence:
+One response to the boycott movement has been the argument for the vital role palm oil plays in lifting many millions of people in the developing world out of poverty.
+Keyword :
+response, boycott movement, vital role, developing world out of poverty
+Keyword location:
+paragraph E, lines 1-2
+Explanation:
+The first two lines of paragraph E says that one response to the boycott campaign has been to argue. It is to argue for the critical role palm oil plays in raising millions of people out of poverty in the developing nations. Thus, paragraph E is the right option for this question.
+
+Question 20:
+Answer: C
+Supporting sentence:
+Endangered species – most famously the Sumatran orangutan, but also rhinos, elephants, tigers, and numerous other fauna – have suffered from the unstoppable spread of oil palm plantations.
+Keyword :
+Endangered species, suffered, unstoppable spread, oil palm plantations
+Keyword location:
+paragraph C, lines 5-7
+Explanation:
+The fifth to seventh lines of paragraph C says that the relentless expansion of oil palm plantations has harmed endangered animals. Most notably the Sumatran orangutan but also rhinos, elephants, tigers, and several other species of fauna. So, paragraph C is the correct response for this question.

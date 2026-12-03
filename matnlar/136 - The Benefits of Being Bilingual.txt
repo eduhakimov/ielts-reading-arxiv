@@ -1,0 +1,56 @@
+36 TEST THE BENEFITS OF BEING BILINGUAL
+
+Question 27:
+Answer: eye movements
+Supporting Sentence:
+Some of the most compelling evidence for this phenomenon, called ‘language co-activation’, comes from studying eye movements. A Russian-English bilingual asked to ‘pick up a marker’ from a set of objects would look more at a stamp than someone who doesn’t know Russian, because the Russian word for ‘stamp’, marka, sounds like the English word he or she heard, ‘marker’.
+Keywords:
+compelling, evidence, language co-activation
+Keyword Location:
+Paragraph 2
+Explanation:
+The supporting sentence for this ‘linguistic co-activation’ phenomenon is given in paragraph 2. It results from research on eye movements. When asked to “pick up a marker” from a collection of items, a Russian-English bilingual would look more closely at a stamp than a non-Russian speaker would. As the English term they heard, “marker,” sounded similar to the Russian word for “stamp,” marka.
+
+Question 28:
+Answer: language co-activation
+Supporting Sentence:
+A Russian-English bilingual asked to ‘pick up a marker’ from a set of objects would look more at a stamp than someone who doesn’t know Russian, because the Russian word for ‘stamp’, marka, sounds like the English word he or she heard, ‘marker’. In cases like this, language co-activation occurs because what the listener hears could map onto words in either language.
+Keywords:
+Russian-English, bilingual, language co-activation
+Keyword Location:
+Paragraph 2
+Explanation:
+A multilingual person who was asked to “choose up a marker” from a collection of things in paragraph 2 reportedly paid more attention to a stamp. As opposed to a person who is not familiar with Russian. Due to the similarity between the Russian term for “stamp,” marka, and the English word they knew, “marker,”. Language co-activation takes place in situations like this because what the listener hears may map into words in either language.
+
+Question 29:
+Answer: stroop task
+Supporting Sentence:
+In the classic Stroop Task, people see a word and are asked to name the color of the word’s font.
+Keywords:
+word’s font, Stroop Task
+Keyword Location:
+Paragraph 3
+Explanation:
+As per paragraph 3, in the traditional Stroop Task, participants are asked to identify the colour of the word’s font after seeing it. Thus, the stroop task is an effort to name colours by looking at the font of words.
+
+Question 30:
+Answer: conflict management
+Supporting Sentence:
+As a result, the constant juggling of two languages creates a need to control how much a person accesses a language at any given time. For this reason, bilingual people often perform better on tasks that require conflict management.
+Keywords:
+juggling, languages, bilingual people
+Keyword Location:
+Paragraph 3
+Explanation:
+The ongoing juggling of two languages creates a need to limit how much a person accesses a language at any given time, as per paragraph 3. Due to this, bilingual individuals frequently excel at tasks that call for effective dispute resolution.
+
+Question 31:
+Answer: cognitive control
+Supporting Sentence:
+Bilinguals are also better at switching between two tasks; for example, when bilinguals have to switch from categorizing objects by color (red or green) to categorizing them by shape (circle or triangle), they do so more quickly than monolingual people, reflecting better cognitive control when having to make rapid changes of strategy.
+Keywords:
+bilinguals, switch, monolingual people, cognitive control
+Keyword Location:
+Paragraph 3
+Explanation:
+Bilinguals are also better at moving between two tasks, as stated in paragraph 3. For instance, when bilinguals must go from classifying objects based on colour (red or green) to classifying them based on shape (circle or triangle). As a result of having superior cognitive control while making sudden adjustments in strategy, they do it more swiftly than monolingual people.

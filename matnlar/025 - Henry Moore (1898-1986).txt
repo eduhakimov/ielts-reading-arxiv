@@ -1,0 +1,66 @@
+5 TEST HENRY MOORE (1898-1986)
+
+Question 1:
+Answer: True
+Supporting Sentence:
+After leaving school, Moore hoped to become a sculptor, but instead he complied with his father’s wish that he train as a schoolteacher.
+Keywords:
+leaving school, complied, his father’s wish,
+Keyword Location:
+Paragraph 1, lines 4-5,
+Explanation:
+The first paragraph clearly states that Moore wanted to become a sculptor after completing school, but he chose to do what his father wanted. From this, it is clear that the given statement is True.
+
+Question 2:
+Answer: False
+Supporting Sentence:
+In his first year, he spent most of his time drawing.
+Keywords:
+first year, most of his time, drawing
+Keyword Location:
+Paragraph 2, lines 1-2
+Explanation:
+The second paragraph states that Moore enrolled in the Leeds School of Art after the war and spent two years there studying. He spent the majority of his first year drawing as there was no sculptor teacher. Therefore the given statement is false
+
+Question 3:
+Answer: Not given\
+Explanation:
+By skimming the proper noun ‘Royal College of Art’, we can find information in paragraphs 2 and 3 that mention his period of study there. However, there is no information on the reputation of this school. Therefore, the answer is NOT GIVEN.
+
+Question 4:
+Answer: True
+Supporting Sentence:
+Moore visited many London museums, particularly the British Museum, which had a wide-ranging collection of ancient sculpture. During these visits, he discovered the power and beauty of ancient Egyptian and African sculpture
+Keywords:
+became aware, ancient sculpture, visiting London museums,
+Keyword Location:
+Paragraph 3, lines 1-4,
+Explanation:
+The fourth paragraph clearly states that Moore visited London museums many times and because of that he was able to acknowledge the power and beauty of the sculptures. Therefore the given statement is True.
+
+Question 5:
+Answer: Not given
+Explanation:
+The proper noun ‘Trocadero’ can be found through skimming in paragraph 4. It was in this museum that Moore “became fascinated” with a Mayan sculpture, but there is no information on whether the public also found it fascinating. Thus, we do not know if this Mayan sculpture attracted public interest or not.
+
+Question 6:
+Answer: False
+Supporting Sentence:
+Moore became fascinated with this stone sculpture, which he thought had a power and originality that no other stone sculpture possessed.
+Keywords:
+he thought, power and originality, no other stone sculpture, possessed
+Keyword Location:
+Paragraph 4, lines 4-5
+Explanation:
+The fourth paragraph clearly mentions that Moore was so fascinated with a Mayan sculpture that it had a unique power and originality that cannot be seen in other sculptures. Therefore the given statement is False.
+
+Question 7:
+Answer: True
+Supporting Sentence:
+The aim of the group was to convince the English public of the merits of the emerging international movement in modern art and architecture.
+Keywords:
+aim of the group, convince, merits, modern art and architecture
+Keyword Location:
+Paragraph 5, lines 3-4
+Explanation:
+From the fifth paragraph, it can clearly be inferred that Unit One’s artists aimed to increase public awareness of modern art and architecture. Therefore the given statement is true.

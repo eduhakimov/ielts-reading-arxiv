@@ -1,0 +1,56 @@
+9 TEST BUILDING THE SKYLINE: THE BIRTH AND GROWTH OF MANHATTAN’S SKYSCRAPERS
+
+Question 27:
+Answer: D
+Supporting sentence:
+In Building the Skyline, Jason Barr takes the reader through a detailed history of New York City.
+Keyword :
+Building the Skyline, Jason Barr, detailed history, New York City
+Keyword location:
+paragraph 1, line 1
+Explanation:
+Line 1 of paragraph 1 suggests that Jason Barr provides a comprehensive history of New York City in his book Building the Skyline. To explain why company clusters grew where they did and how early decisions made by workers and businesses shaped the skyline we see today some books. We see the book blends geology, history, economics, and a lot of data. Building the Skyline is splitted into two stages. The first, which focuses on history, covers New York’s settlement and development from 1609 to 1900. The second, which focuses on the 20th century, is a collection of chapters that remark on various facets of New York’s urban development. Hence, option D is the correct answer here.
+
+Question 28:
+Answer: B
+Supporting sentence:
+I would have liked Barr to expand upon his claim that existing tenements prevented skyscrapers in certain neighbourhoods because ‘likely no skyscraper developer was interested in performing the necessary “slum clearance”.
+Keyword :
+Barr, tenements, skyscrapers, slum clearance
+Keyword location:
+paragraph 4, lines 4-7
+Explanation:
+Lines 4-7 of paragraph 4 says that up until the Civil War (1861–1865), the reader is taken through chapters two and three. Chapter two focuses on early land development and the introduction of a grid system in 1811. Land use before the Civil War is the subject of chapter three. Both chapters serve as introductions to the book’s economic analyses and are educational and thoroughly researched. Narrator would have liked Barr had gone farther with his assertion that certain neighbourhoods were barred from having skyscrapers. It is because “presumably no skyscraper developer was interested in executing the requisite “slum clearance”. So, option B is the correct answer.
+
+Question 29:
+Answer: C
+Supporting sentence:
+While less technical than the research paper on which the chapter is based, it is probably more technical than would be preferred by a general audience.
+Keyword :
+chapter six, technical, research paper, general audience
+Keyword location:
+paragraph 8, lines 6-7
+Explanation:
+Lines 6-7 of paragraph 8 portrays that in Chapter 5, there is also a fascinating examination of the technological improvements. Those led to the construction of skyscrapers. For instance, the development of iron and steel skeletal frames eliminated the need for heavy, thick walls. It does so by increasing the amount of usable space in buildings and allowing for more windows and natural light. The information on building height during the 20th century is then presented in chapter six. This is the chapter where building construction is “predicted” using regression analysis. It is undoubtedly more technical than what a broad audience would want, although being less technical than the research paper on which the chapter is based. Therefore, option C is the right answer.
+
+Question 30:
+Answer: D
+Supporting sentence:
+He uses data to assess the viability of these two explanations and finds that supply and demand factors explain much of the development of the 1920s; though it enabled the boom, cheap credit was not, he argues, the primary cause.
+Keyword :
+1920s, boom, cheap credit,argues
+Keyword location:
+paragraph 11, lines 6-8
+Explanation:
+Lines 6-8 of paragraph 11 implies that the creation of Midtown and the 1920s construction boom are the main topics of chapters eight and nine, respectively. Long discussions of urban economic theory are found in Chapter 8, which can be off-putting to readers who are primarily interested in New York. They would, however, be suitable for undergraduates studying urban economics. Barr examines two of the main causes of the 1920s building boom in the following chapter. The first is enthusiasm, and the second is money. Using statistics, he evaluates the feasibility of these two hypotheses. He concludes that supply and demand factors account for a large portion of the development of the 1920s. Although cheap credit contributed to the boom, he contends that it was not the main driver. Thus, option D is the right response.
+
+Question 31:
+Answer: C
+Supporting sentence:
+He finds that changes in land values predict future building height, but the reverse is not true.
+Keyword :
+finds, changes, land values, predict future building height
+Keyword location:
+paragraph 12, lines 4-5
+Explanation:
+Lines 4-5 of paragraph 12 portrays that Barr addresses a different one of his empirical works in the book’s concluding chapter (chapter 10). It calculates Manhattan land values from the middle of the 19th century to the present. These estimates were created using some excellent data work. Barr evaluates “whether skyscrapers are a cause or an effect of high land values” at the chapter’s conclusion. He discovers that while the opposite is not true, changes in land values do predict future building heights. Barr analyses the effects of climate change on the city in the book’s epilogue and offers future policy recommendations for New York. Hence, option C is the correct assertion.

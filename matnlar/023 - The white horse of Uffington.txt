@@ -1,0 +1,77 @@
+3 TEST WHITE HORSE OF UFFINGTON
+
+Question 1:
+Answer: True
+Supporting Sentence:
+There are 56 hill figures scattered around England, with the vast majority on the chalk downlands of the country’s southern counties. The figures include giants, horses, crosses and regimental badges.
+Keywords:
+56 Hill Figures, mostly found in Chalk Downlands.
+Keyword Location:
+Paragraph 1
+Explanation:
+The statement of Paragraph 1 clearly states that the geoglyphs also called hill figures are in vast numbers. Most of the hill figures are located in the south of the country. The statement matches with the question. So, the correct answer is True as per the explanation provided.
+
+Question 2:
+Answer: Not Given
+Explanation:
+There is no such information given in the passage. There is some information about the shapes of the geoglyphs in the first paragraph’s third line (The figures include giants, horses…), but no such information is given whether more geoglyphs are in the shape of a horse or not. Hence, the answer is NOT GIVEN.
+
+Question 3:
+Answer: True
+Supporting Sentence:
+The White Horse has recently been re-dated and shown to be even older than its previously assigned ancient pre-Roman Iron Age date.
+Keywords:
+re-dating, far older, previously assumed.
+Keyword Location:
+Paragraph 2
+Explanation:
+The lines of paragraph 2 clearly states that while re-dating the white horse, revealed that it was far older than assumed. So, the people were mistaken about its age and then it was re-dated and correct revelations were made. So, the correct answer is True as per the explanation.
+
+Question 4:
+Answer: False
+Supporting Sentence:
+More controversial is the date of the enigmatic Long Man of Wilmington is Sussex. While many historians are convinced the figure is prehistoric, others believe that it was the work of an artistic monk from a nearby priory and was created between the 11 and 15 centuries.
+Keywords:
+Many historians, controversial
+Keyword Location:
+Paragraph 2
+Explanation:
+the question statement is contradictory to the lines stated in paragraph 2. The Question statement says that historians have an agreement. While paragraph 2 states that there are different viewpoints regarding the origins of Long Man of Wilmington. So, the cOrrect Answer is False as per the explanation given.
+
+Question 5:
+Answer: False
+Supporting Sentence:
+The method of cutting these huge figures was simply to remove the overlying grass to reveal the gleaming white chalk below. However, the grass would soon grow over the geoglyph again unless it was regularly cleaned or scoured by a fairly large team of people.
+Keywords:
+cut, removing the grass, white chalk beneath.
+Keyword Location:
+Paragraph 3
+Explanation:
+The question statement is contradictory to the statements of paragraph 3. The question states that geoglyphs were created by people placing and using white chalk on the hillside. While the actual procedure was cutting down the top layer of grass. This revealed the already present sparkling white chalk beneath. So, as per the explanation given the correct answer is False.
+
+Question 6:
+Answer: True
+Supporting Sentence:
+One reason that the vast majority of hill figures have disappeared is that when the traditions associated with the figures faded, people no longer bothered or remembered to clear away the grass to expose the chalk outline.
+Keywords:
+faded, vanished.
+Keyword Location:
+Paragraph 3
+Explanation:
+In paragraph 3, the writer puts light on the vanishing of hill figures. In the lines he states that customs around faded and people did not bothered or remove the upper layer of grass to reveal the underneath white chalk. This made the hill figures disappear and vanish. So, the correct answer is True, as per the explanation.
+
+Question 7:
+Answer: True
+Supporting Sentence:
+Furthermore, over hundreds of years the outlines would sometimes change due to people not always cutting in exactly the same place, thus creating a different shape to the original geoglyph.
+Keywords:
+changed, changing the shape.
+Keyword Location:
+Paragraph 3
+Explanation:
+In the lines of paragraph 3, it is clearly mentioned about the changing shape of the geoglyphs. The people did not bother to remove the grass layer and didn’t cut it at the exact position. This made the shapes of geoglyphs changeover timer. So, the correct answer is True as per the explanation provided.
+
+Question 8:
+Answer: Not Given
+Explanation:
+Although the writer talked about Uffington White Horse in 4 paragraph, nothing is said about its fame. Hence, the answer is NOT GIVEN

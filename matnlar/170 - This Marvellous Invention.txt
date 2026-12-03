@@ -1,0 +1,39 @@
+70 TEST ‘THIS MARVELLOUS INVENTION’
+
+Question 37:
+Answer: No
+Supporting Sentence:
+Without language, we could never have embarked on our ascent to unparalleled power over all other animals, and even over nature itself.
+Keyword:
+language, animals, unparalleled, power, nature
+Keyword Location:
+Para A, Last Line
+Explanation:
+The progress achieved by humanity, including their unparalleled dominion over animals and nature, would have been impossible without the aid of language.
+
+Question 38:
+Answer: Yes
+Supporting Sentence:
+This was how, in 1660, the renowned French grammarians of the Port-Royal abbey near Versailles distilled the essence of language.
+Keyword:
+grammarians, Port royal, French, language
+Keyword Location:
+Para B, Line 3.
+Explanation:
+French grammarians from Versailles in 1660 were able to capture the rich essence of language in a remarkable manner, thereby earning great recognition for their contribution to the language. Their achievements have remained unparalleled to this day.
+
+Question 39:
+Answer: Not given
+Explanation:
+No relevant information was found in the reading passage associated with the given question.
+
+Question 40:
+Answer: Yes
+Supporting Sentence:
+And if that sounds like someone-off freak, then consider Sumerian, the language spoken on the banks of the Euphrates some 5,000 years ago by the people who invented writing and thus enabled the documentation of history.
+Keyword:
+Sumerians, recording, sounds, language, documentation, history
+Keyword Location:
+Para F, Line 1.
+Explanation:
+The language of Sumerian was prevalent in the vicinity of the Euphrates riverbanks approximately 5,000 years ago. The Sumerians are believed to be the pioneers of documenting history through writing, thereby inventing the art of writing.
