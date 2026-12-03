@@ -175,6 +175,31 @@ details.box{min-width:0}details.box>summary{overflow-wrap:anywhere}
 @media(max-width:920px){.qbtn span,.qbtn kbd{display:none}.qbtn{width:36px;padding:0;justify-content:center;border-radius:50%}}
 @media(min-width:721px) and (max-width:820px){#tabs button{padding-left:9px;padding-right:9px;font-size:12.5px}}
 @media(max-width:720px){.site .tema{margin:0}}
+:root{--tr:#0f766e;--tr2:#7c3aed}:root[data-theme=dark]{--tr:#5eead4;--tr2:#c4b5fd}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--tr:#5eead4;--tr2:#c4b5fd}}
+.tsw{display:inline-flex;gap:2px;padding:3px;background:var(--bg2);border:1px solid var(--line);border-radius:999px;flex:none}.tsw .ib{width:30px;height:30px;border:0;background:transparent;color:var(--dim)}.tsw .ib svg{width:16px;height:16px}.tsw .ib.on{background:var(--card);color:var(--acct);box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.pop.near{transform:none;bottom:auto;animation:none;width:min(320px,calc(100% - 16px));z-index:30}.pop p{color:var(--tr);font-weight:600}.pop p .t,.pop p .w{font-weight:500;color:var(--ink)}
+.tnav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.tnav button{padding:8px 14px;font-size:13px}.tnav>div{display:flex;align-items:center;gap:2px;padding:3px;background:var(--bg2);border-radius:999px}.tnav>div button{border:0;background:var(--card)}.tnav>div button:disabled{opacity:.4;background:transparent}.tnav span{font-size:12.5px;font-weight:700;color:var(--dim);padding:0 10px;white-space:nowrap}
+.kw{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:6px;margin-top:10px}.vw{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:8px 10px;gap:1px 8px;align-content:center}.box>.vw,div>.vw+.vw{margin-top:6px}.kw>.vw{margin:0!important}
+.vw b{font-size:16px;color:var(--acct)}.vw .uz{grid-column:1;color:var(--tr);font-weight:600;font-size:14.5px;line-height:1.35}.vw .syn{grid-column:1/-1;color:var(--tr2);font-size:12.5px}.vw .row{grid-column:2;grid-row:1/span 2;align-self:center;gap:4px}.vw .row .ib{width:30px;height:30px}.vw .row .ib svg{width:15px;height:15px}
+.tip{margin-top:12px}.tiph{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.tiph h3{margin:0;flex:1 1 auto}.tiph span{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--acct)}
+.tip ol{list-style:none;padding:0;margin:10px 0;display:grid;gap:6px;counter-reset:q}.tip li{counter-increment:q;display:flex;gap:10px;align-items:center;padding:9px 12px;border-radius:12px;font-size:14.5px;--h:#2563eb;background:color-mix(in srgb,var(--h) 11%,transparent)}.tip li:nth-child(2){--h:#7c3aed}.tip li:nth-child(3){--h:#0d9488}.tip li::before{content:counter(q);flex:none;width:24px;height:24px;display:grid;place-content:center;border-radius:50%;background:var(--h);color:#fff;font-size:12px;font-weight:800}
+.tipg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px}.tipg>div{border-radius:12px;padding:10px 12px;border:1px solid var(--line)}.tipg b{font-size:13px}.tipg p{margin:6px 0 0;font-size:13.5px}.trap{background:var(--nobg)}.trap b{color:var(--no)}.sig b{color:var(--warn)}.sig div{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.sig span{font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:8px;background:color-mix(in srgb,var(--warn) 15%,transparent)}
+.ex{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:8px 0 0;padding:10px 12px;border-radius:12px;background:var(--okbg);font-size:13.5px}.ex dt{font-weight:800;color:var(--ok)}.ex dd{margin:0}
+.wbar{gap:8px}.wbar .wtime{display:flex;align-items:center;gap:8px}.wbar .grp{display:flex;gap:2px;padding:3px;background:var(--bg2);border-radius:999px}.wbar .grp button{border:0;background:var(--card);padding:6px 11px}.wbar button.x{width:34px;height:34px;padding:0;border-radius:50%}
+.wmain{gap:0;grid-template-columns:minmax(0,var(--a,55fr)) 14px minmax(0,var(--b,45fr))}.wmain.solo{grid-template-columns:minmax(0,780px)}
+.grip{cursor:col-resize;touch-action:none;display:grid;place-content:center;border-radius:8px}.grip::after{content:'';width:4px;height:44px;border-radius:9px;background:var(--line2)}.grip:hover::after,.grip.on::after,.grip:focus-visible::after{background:var(--acc)}
+@media(max-width:919px){.wmain{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,var(--a,46fr)) 16px minmax(0,var(--b,54fr))}.wmain.solo{grid-template-rows:minmax(0,1fr)}.grip{cursor:row-resize}.grip::after{width:52px;height:4px}.wbar .wtime{margin-right:auto}}
+.wq .wcard{flex:1 1 auto;overflow:auto;max-height:none;padding:0 12px 12px}.wcard>input[type=search]{width:100%;margin:10px 0 2px;padding:8px 12px}
+.rules{margin:10px 0;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--acc) 8%,transparent);border-left:3px solid var(--acc);font-size:13px;line-height:1.5}.rules p{margin:2px 0}.rules mark{font-weight:800;padding:0 6px;border-radius:6px;color:inherit;background:color-mix(in srgb,var(--warn) 22%,transparent)}.rules mark.tr{background:color-mix(in srgb,var(--ok) 22%,transparent)}.rules mark.f{background:color-mix(in srgb,var(--no) 22%,transparent)}.rules mark.ng{background:color-mix(in srgb,var(--tr2) 22%,transparent)}
+.ins{font-size:calc(var(--fs) - 1px);line-height:2.1}.ins p{margin:0}.blk{margin:6px 0}.blk.hd{font-weight:800;margin-top:14px}.blk.hd.big{font:800 calc(var(--fs) + 1px) var(--fd);line-height:1.4;text-align:center}.blk.li{position:relative;padding-left:16px}.blk.li::before{content:'';position:absolute;left:2px;top:.95em;width:6px;height:6px;border-radius:50%;background:var(--acc)}.blk.stp{font-weight:800;color:var(--acct);margin-top:10px}.blk.arrow{text-align:center;color:var(--acc);font-size:20px;line-height:1.2}
+.slot{display:inline-flex;align-items:center;gap:5px;vertical-align:baseline;margin:0 3px;padding:0 4px 0 3px;border:1.5px solid var(--line2);border-radius:10px;background:var(--card2);line-height:1.7;max-width:100%}.slot b{font:800 11px var(--fd);min-width:20px;height:20px;display:grid;place-content:center;border-radius:6px;background:var(--bg2)}.slot input{width:11ch;border:0!important;background:transparent!important;box-shadow:none!important;padding:0 2px!important;font-weight:700;outline:0}.slot input[maxlength="1"]{width:2.4ch;text-transform:uppercase;text-align:center}.slot em{font-style:normal;font-size:.85em;color:var(--tr);font-weight:700}
+.slot.act{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 22%,transparent)}.slot.act b{background:var(--acc);color:var(--on)}.slot.ok{border-color:var(--ok);background:var(--okbg)}.slot.no{border-color:var(--no);background:var(--nobg)}.slot.flag{border-style:dashed;border-color:var(--warn)}
+.num{display:inline-grid;place-content:center;min-width:24px;height:24px;margin-right:8px;padding:0 5px;border-radius:7px;background:color-mix(in srgb,var(--acc) 16%,transparent);color:var(--acct);font:800 11.5px var(--fd);vertical-align:2px}
+.wcard .q.mini{margin:4px 0;padding:6px 8px;line-height:1.4}.wcard .q.mini.blank{display:none}.wcard .q.mini.blank.act,.wcard .q.mini.blank.no,.wcard .q.mini.blank:has(.an){display:block}
+.wcard .q.mini>.row{align-items:center;flex-wrap:wrap}.wcard .q.mini.row>.row input{flex:1 1 140px;min-width:0}.wcard .q.mini .flagb{position:static;margin-left:auto;width:28px;height:28px}
+.bank{position:sticky;top:0;z-index:3;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:5px;padding:8px 0;background:var(--card)}.bank button{display:flex;gap:7px;align-items:center;text-align:left;padding:6px 9px;border-radius:10px;font-size:13px;line-height:1.25}.bank b{flex:none;width:20px;height:20px;display:grid;place-content:center;border-radius:6px;background:color-mix(in srgb,var(--tr2) 20%,transparent);color:var(--tr2);font-size:11px}.bank button.used{opacity:.45}
+@media(max-width:919px){.bank{position:static}}
+.wcard .diag{margin:8px 0}.wcard .qt .num{vertical-align:1px}
 </style></head><body><header class="site"><button type="button" class="logo" id="logo"><i>BH</i>Reading</button><nav id="tabs"></nav><div class="hdr"><button type="button" class="qbtn" id="qid" aria-label="Qidirish"></button><button type="button" class="ib" id="rang" aria-label="Rang tanlash"></button><button type="button" class="ib" id="tema" aria-label="Yorug' yoki qorong'i rejim"></button></div></header><main id="app"></main><div id="pop" class="pop" hidden></div><div id="tool" class="tool" hidden></div><div id="toast" hidden></div>
 <script id="data" type="application/json">__DATA__</script>
 <script id="dict" type="application/json">__LUGAT__</script>
@@ -229,8 +254,13 @@ const IC = {
 };
 const svg = k => '<svg class="' + k + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + IC[k] + '</svg>';
 function ico(k, name, onclick, cls) { const b = el('button', { type: 'button', class: 'ib ' + (cls || ''), 'aria-label': name, title: name, onclick }); b.innerHTML = svg(k); return b; }
-const temaIco = () => { $('tema').innerHTML = svg(isDark() ? 'sun' : 'moon'); };
-function flipTheme() { S.theme = isDark() ? 'light' : 'dark'; saytga('eduhakimov.theme', S.theme); save(); applyTheme(); temaIco(); }
+const temaIco = () => document.querySelectorAll('.tsw button').forEach(b => { const on = (b.dataset.t === 'dark') === isDark(); b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
+function setTheme(v) { S.theme = v; saytga('eduhakimov.theme', v); save(); applyTheme(); temaIco(); }
+function flipTheme() { setTheme(isDark() ? 'light' : 'dark'); }
+function themeSwitch() {
+  const w = el('div', { class: 'tsw', role: 'group', 'aria-label': 'Kun yoki tun rejimi' }, [['light', 'sun', 'Kunduzgi rejim'], ['dark', 'moon', 'Tungi rejim']].map(([v, k, n]) => { const b = ico(k, n, () => setTheme(v)); b.dataset.t = v; b.classList.toggle('on', (v === 'dark') === isDark()); return b; }));
+  return w;
+}
 function palette(anchor) {
   const old = $('rangp'); if (old) { old.remove(); return; }
   const r = anchor.getBoundingClientRect(), box = el('div', { id: 'rangp', class: 'rang-p', style: 'top:' + (r.bottom + 8) + 'px;right:' + Math.max(8, innerWidth - r.right) + 'px' }, el('b', null, 'Rang'));
@@ -256,8 +286,8 @@ function search() {
   wrap.append(el('div', null, el('div', { class: 'row', style: 'flex-wrap:nowrap' }, inp, ico('x', 'Yopish', () => wrap.remove())), res));
   document.body.append(wrap); inp.oninput(); inp.focus();
 }
-$('qid').innerHTML = svg('find') + '<span>Qidirish</span><kbd>/</kbd>'; $('rang').innerHTML = svg('pal'); temaIco(); mq.addEventListener('change', temaIco);
-$('qid').onclick = search; $('rang').onclick = e => palette(e.currentTarget); $('tema').onclick = flipTheme;
+$('qid').innerHTML = svg('find') + '<span>Qidirish</span><kbd>/</kbd>'; $('rang').innerHTML = svg('pal'); $('tema').replaceWith(themeSwitch()); mq.addEventListener('change', temaIco);
+$('qid').onclick = search; $('rang').onclick = e => palette(e.currentTarget); 
 addEventListener('keydown', e => { if (e.key === '/' && !guardOn && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) { e.preventDefault(); search(); } });
 $('logo').onclick = () => go('');
 
@@ -303,6 +333,24 @@ const TIPS = {
   mcq: ["Variantlarni o'qishdan oldin savolga o'zingiz javob izlang.", "Matndagi so'zni aynan takrorlagan variant ko'pincha chalg'ituvchi.", "Har variantni yo'q qilish uchun matndan sabab toping."],
   mix: ["Har savol guruhining ko'rsatmasini alohida o'qing.", "Oson va aniq joyi bor savollardan boshlang."]
 };
+const TIPX = {
+  word: { trap: ["So'z chegarasidan oshirib yozish javobni to'liq bekor qiladi.", "Birlik va ko'plik shakli matndagidek bo'lishi shart."], sig: ['a / an + ___ (ot)', 'was ___ (sifat yoki fe\u02bcl shakli)', 'in / on ___', 'made of ___'], ex: ['The jars were made of clay.', 'The containers were made of ___.', 'clay', "“jars” savolda “containers” bo'lib kelgan: parafraza."] },
+  tfng: { trap: ["Mavzu matnda bor bo'lsa ham, aynan shu da'vo aytilmagan bo'lsa: NOT GIVEN.", "“some” bilan “all”, “may” bilan “will” bir xil emas."], sig: ['all', 'only', 'never', 'always', 'most', 'first', 'more than'], ex: ['Some bats eat insects.', 'All bats eat insects.', 'FALSE', "Matn “ba'zi” deydi, da'vo “barcha” deydi: bu zid."] },
+  ynng: { trap: ["Boshqa odamning fikri muallif fikri emas.", "O'zingiz to'g'ri deb bilgan narsa matnda bo'lmasa: NOT GIVEN."], sig: ['I believe', 'arguably', 'clearly', 'should', 'unfortunately', 'it is doubtful'], ex: ['Clearly, cities should plant more trees.', 'The writer supports planting trees in cities.', 'YES', "“should” muallifning o'z pozitsiyasini ko'rsatadi."] },
+  head: { trap: ["Misol yoki bitta tafsilot asosiy fikr emas.", "Bir xil so'z uchragan sarlavha ko'pincha tuzoq."], sig: ['However', 'In contrast', 'As a result', 'The main problem', 'Today'], ex: ['Roads are full. Trains are late. Buses are crowded.', 'i. A new bus route  ii. Transport under pressure', 'ii', "Uchala gap ham bitta umumiy muammoni aytadi."] },
+  letter: { trap: ["Bir abzasga ikki savol tushishi mumkin.", "Kalit so'zni emas, ma'noni qidiring: sabab, taqqos, misol."], sig: ['because (sabab)', 'for instance (misol)', 'compared with (taqqos)', 'in 1950 (sana)', 'per cent (raqam)'], ex: ['B: Prices doubled because the harvest failed.', 'a reason for a rise in prices', 'B', "“because” sababni, “doubled” o'sishni bildiradi."] },
+  mcq: { trap: ["Matnda bor, lekin savolga javob bermaydigan variant.", "Yarmi to'g'ri variant: har bir so'zini tekshiring."], sig: ['mainly', 'EXCEPT', 'NOT', 'the word ... means', 'most likely'], ex: ['The owl swoops down and grabs its prey.', 'swoop means: a) sleep  b) fly down fast', 'b', "“down” va “grabs” tez pastga uchishni ko'rsatadi."] },
+  mix: { trap: ["Ko'rsatma o'zgarganini sezmay qolish."], sig: ['NB', 'ONLY', 'any order'], ex: ['', '', '', ''] }
+};
+function tipsBox(t) {
+  return [...new Set(t.q.map(q => q.ty))].filter(k => TIPS[k]).map(k => {
+    const x = TIPX[k], n = t.q.filter(q => q.ty === k).length, sec = ['tfng', 'ynng', 'mcq', 'head', 'letter'].includes(k) ? SPEED[1][3] + 25 : SPEED[1][4] + 20;
+    return el('div', { class: 'tip' }, el('div', { class: 'tiph' }, el('h3', null, TYPES[k]), el('span', null, n + ' savol'), el('span', null, 'taxminan ' + sec + ' s / savol')),
+      el('ol', null, TIPS[k].map(v => el('li', null, v))),
+      el('div', { class: 'tipg' }, el('div', { class: 'trap' }, el('b', null, 'Tuzoqlar'), x.trap.map(v => el('p', null, v))), el('div', { class: 'sig' }, el('b', null, "E'tibor beriladigan so'zlar"), el('div', null, x.sig.map(v => el('span', null, v))))),
+      x.ex[0] ? el('dl', { class: 'ex' }, [['Matn', x.ex[0]], ['Savol', x.ex[1]], ['Javob', x.ex[2]], ['Nega', x.ex[3]]].map(([a, b]) => [el('dt', null, a), el('dd', null, b)])) : '');
+  });
+}
 const STOPW = new Set('the and for with from that this was were are has have had not but its their they them which who what when where into than then also does did you your can will'.split(' '));
 const stems = s => norm(s).split(/[^a-z']+/).filter(x => x.length > 2 && !STOPW.has(x)).map(x => x.replace(/(ing|ed|es|s)$/, ''));
 function evidence(text, query) {
@@ -343,18 +391,28 @@ function starBtn(word) {
   paint(); return b;
 }
 const soundBtn = w => ico('sound', 'Eshitish', () => say(w));
-function showWord(word, help) {
+let popAt = null, popT = 0;
+function placePop() {
+  pop.classList.toggle('near', !!popAt);
+  if (!popAt) { pop.style.left = pop.style.top = ''; return; }
+  const w = pop.offsetWidth, h = pop.offsetHeight, x = Math.max(8, Math.min(innerWidth - w - 8, popAt.left + popAt.width / 2 - w / 2));
+  let y = popAt.bottom + 8; if (y + h > innerHeight - 8) y = popAt.top - h - 8;
+  pop.style.left = x + 'px'; pop.style.top = Math.max(8, Math.min(innerHeight - h - 8, y)) + 'px';
+}
+function showWord(word, help, anchor) {
   const r = find(word), w = r ? r.w : word;
+  if (!(anchor && pop.contains(anchor))) { const q = anchor && anchor.getBoundingClientRect(); popAt = q && q.width ? { left: q.left, top: q.top, bottom: q.bottom, width: q.width } : null; }
   pop.textContent = ''; pop.hidden = false; tool.hidden = true;
   pop.append(el('div', { class: 'ph' }, el('div', null, el('b', null, w), el('span', { class: 'ipa' }, r && r.ipa ? '/' + r.ipa + '/' : '')), soundBtn(w), r ? starBtn(w) : '', ico('x', 'Yopish', () => { pop.hidden = true; })));
   if (!r) pop.append(el('p', null, "Bu so'z lug'atda topilmadi."));
   else {
     if (help.tr) pop.append(el('p', null, r.uz || "Tarjimasi lug'atda yo'q."));
-    if (help.syn) pop.append(el('p', null, el('span', { class: 't' }, 'Sinonimlar: '), r.syn.length ? r.syn.map((x, i) => [i ? ', ' : '', el('span', { class: 'w', onclick: () => showWord(x, help) }, x)]) : 'topilmadi'));
+    if (help.syn) pop.append(el('p', null, el('span', { class: 't' }, 'Sinonimlar: '), r.syn.length ? r.syn.map((x, i) => [i ? ', ' : '', el('span', { class: 'w', onclick: e => showWord(x, help, e.currentTarget) }, x)]) : 'topilmadi'));
   }
+  placePop(); popT = Date.now();
   if (S.say !== 0) say(w);
 }
-const wordsIn = (s, help) => help && (help.tr || help.syn) ? s.split(/([A-Za-z][A-Za-z'’\-]*)/).map((p, i) => i % 2 && p.length > 2 ? el('span', { class: 'w', onclick: () => { if (getSelection().isCollapsed) showWord(p, help); } }, p) : p) : [s];
+const wordsIn = (s, help) => help && (help.tr || help.syn) ? s.split(/([A-Za-z][A-Za-z'’\-]*)/).map((p, i) => i % 2 && p.length > 2 ? el('span', { class: 'w', onclick: e => { if (getSelection().isCollapsed) showWord(p, help, e.currentTarget); } }, p) : p) : [s];
 function rich(text, help, marks) {
   const ranges = [];
   for (const [terms, cls] of marks || []) for (const term of terms) {
@@ -382,7 +440,7 @@ function reader(key, text, help) {
   function markTool(h) {
     const str = text.slice(h[0], h[1]).trim();
     showTool('mark', [[1, 2, 3].map(c => sw(c, () => { h[2] = c; save(); tool.hidden = true; draw(); }, h[2] === c)), btn(h[3] ? 'Izohni tahrirlash' : 'Izoh', () => noteOf(h)),
-      help && str.split(/\s+/).length <= 3 ? btn('Tarjima', () => showWord(str.split(/\s+/)[0], help)) : null, btn("O'chirish", () => drop(h)), btn('Yopish', () => { tool.hidden = true; })].flat());
+      help && str.split(/\s+/).length <= 3 ? btn('Tarjima', () => showWord(str.split(/\s+/)[0], help, tool)) : null, btn("O'chirish", () => drop(h)), btn('Yopish', () => { tool.hidden = true; })].flat());
   }
   function draw() {
     box.textContent = ''; list.textContent = '';
@@ -411,7 +469,7 @@ function reader(key, text, help) {
     const a = pre.toString().length, b = a + r.toString().length, str = text.slice(a, b).trim();
     if (!str) return;
     showTool('sel', [[1, 2, 3].map(c => sw(c, () => add(a, b, c))), btn('Izoh bilan', () => { const n = prompt('Izoh:'); if (n !== null) add(a, b, 1, n.trim()); }),
-      help && str.split(/\s+/).length <= 3 ? btn('Tarjima', () => showWord(str.split(/\s+/)[0], help)) : null].flat());
+      help && str.split(/\s+/).length <= 3 ? btn('Tarjima', () => showWord(str.split(/\s+/)[0], help, tool)) : null].flat());
   };
   draw();
   return el('div', null, box, list);
@@ -693,7 +751,8 @@ function budget(t, lvl) {
 }
 function intro(t) {
   const o = Object.assign({ mode: 'practice', tr: true, syn: true, time: 0, onw: 'retry' }, S.opt), k = D.indexOf(t), n = t.q.length;
-  head('', k > 0 && D[k - 1].b === t.b ? btn('Oldingi', () => go('t' + D[k - 1].id), 'sm') : null, k < D.length - 1 && D[k + 1].b === t.b ? btn('Keyingi', () => go('t' + D[k + 1].id), 'sm') : null);
+  const step = d => { const x = D[k + d], ok = x && x.b === t.b, b = btn(d < 0 ? '\u2039 Oldingi' : 'Keyingi \u203a', () => go('t' + x.id)); b.disabled = !ok; return b; };
+  app.append(el('div', { class: 'tnav' }, btn('\u2190 Orqaga', () => go(back)), el('div', null, step(-1), el('span', null, (t.no || t.id) + ' / ' + D.filter(x => x.b === t.b).length), step(1))));
   if (!n) { app.append(el('h2', null, label(t)), el('p', { class: 't' }, 'Bu testdan savollar avtomatik ajratilmadi. Quyida uning to\'liq matni.'), el('div', { class: 'box' }, reader('x' + t.id, t.x || '', FULL))); return; }
   const bk = BOOKS.find(b => b.id === t.b) || { name: '', parts: [] }, part = (bk.parts.find(p => p[0] === t.p) || [])[1];
   const BUD = [0, 1, 2].map(i => budget(t, i)), PRE = BUD.map((b, i) => [SPEED[i][0], b.min]);
@@ -725,7 +784,7 @@ function intro(t) {
     plan.textContent = 'Reja' + (b.est ? ' (matn hajmi taxminiy)' : '') + ': matnni o‘qish ' + ms(b.read) + ' · savollarni o‘qish ' + ms(b.ques) + ' · javob tanlash ' + ms(b.pick);
     sumEl.textContent = (o.time ? o.time + ' daqiqa' : 'Vaqtsiz') + ' · ' + ([o.tr && 'tarjima', o.syn && 'sinonim'].filter(Boolean).join(', ') || "so'z yordamisiz");
   }
-  const words = el('div'), hide = { v: false }, tk = L.tk[t.id] || [];
+  const words = el('div', { class: 'kw' }), hide = { v: false }, tk = L.tk[t.id] || [];
   const drawWords = () => { words.textContent = ''; tk.forEach(w => words.append(wordRow(w, o, hide.v))); };
   const start = () => {
     if (o.mode === 'exam' && !o.time) o.time = PRE[1][1];
@@ -748,7 +807,7 @@ function intro(t) {
     tk.length ? el('details', { class: 'box' }, el('summary', null, "Kalit so'zlar bilan tanishish (" + tk.length + ' ta)'),
       el('p', { class: 't' }, "Javob bo'ladigan so'zlar bu ro'yxatga kiritilmagan."),
       el('div', { class: 'row' }, btn("Tarjimani yashirish / ko'rsatish", () => { hide.v = !hide.v; drawWords(); }, 'sm'), btn('Hammasini saqlash', () => { tk.forEach(w => { S.words[w] = S.words[w] || { box: 0 }; }); save(); drawWords(); }, 'sm')), words) : '',
-    el('details', { class: 'box' }, el('summary', null, 'Bu turdagi savollarni qanday yechish'), [...new Set(t.q.map(q => q.ty))].filter(k => TIPS[k]).map(k => el('div', null, el('h3', { style: 'margin-top:12px' }, TYPES[k]), TIPS[k].map((x, i) => el('p', null, (i + 1) + '. ' + x))))),
+    el('details', { class: 'box' }, el('summary', null, 'Bu turdagi savollarni qanday yechish'), tipsBox(t)),
     t.px ? '' : el('details', { class: 'box' }, el('summary', null, 'Passage matni' + (S.px[t.id] ? ' (saqlangan)' : '')), passageBox(t, route)));
   draw(); drawWords();
 }
@@ -794,58 +853,111 @@ function run(t, s) {
   }
   const quit = () => { if (confirm("Shu testdagi javoblaringiz o'chirilib, tanlov oynasi ochilsinmi?")) { delete S.t[t.id]; save(); route(); } };
   const ask = () => { const empty = t.q.length - answered(s); if (!empty || confirm(empty + " ta savol bo'sh. Yakunlansinmi?")) finish(); };
-  const wordFind = () => el('input', { type: 'search', placeholder: "So'z qidirish: yozib Enter bosing", onkeydown: e => { if (e.key === 'Enter' && e.target.value.trim()) showWord(e.target.value, help); } });
+  const wordFind = () => el('input', { type: 'search', placeholder: "So'z qidirish: yozib Enter bosing", onkeydown: e => { if (e.key === 'Enter' && e.target.value.trim()) showWord(e.target.value, help, e.target); } });
+  /* savol varag'i matnini bo'laklarga ajratish: ko'rsatma, matn bloklari, so'zlar banki */
+  function parseIns(text) {
+    const lines = text.split('\n').map(x => x.trim()).filter(Boolean), blank = lines.some(l => /______/.test(l));
+    let k = blank ? -1 : lines.length - 1;
+    if (blank) lines.forEach((l, i) => { if (/answer sheet/i.test(l)) k = i; });
+    const rules = [], body = [], bank = [];
+    lines.slice(0, k + 1).forEach(l => { const pr = rules[rules.length - 1]; if (!pr || /^(TRUE|FALSE|YES|NO\b|NOT GIVEN|Write|Choose|Complete|NB|Which|In boxes|Do the|Reading|Label|Questions)/.test(l) || /[.?]$/.test(pr)) rules.push(l); else rules[rules.length - 1] += ' ' + l; });
+    lines.slice(k + 1).forEach(l => {
+      const m = l.match(/^([A-J])\.\s+(.*)/), pr = body[body.length - 1];
+      if (m) { bank.push([m[1], m[2]]); return; }
+      if (!pr || /^(\u2022|\u2193|Step\b|Outcome)/.test(l) || pr === '\u2193' || /:$/.test(pr) || !(/^[a-z(]/.test(l) || (!/[.:!?]$/.test(pr) && pr.length > 55 && l.length > 30))) body.push(l); else body[body.length - 1] += ' ' + l;
+    });
+    return { rules, body, bank };
+  }
+  const RULE = /(NO MORE THAN [A-Z]+ WORDS?(?: AND\/OR A NUMBER)?|ONE WORD ONLY|NOT GIVEN|TRUE|FALSE|\bYES\b|\bNO\b)/;
+  const rulesBox = list => el('div', { class: 'rules' }, list.map(l => el('p', null, l.split(RULE).map((x, i) => i % 2 ? el('mark', { class: /NOT GIVEN/.test(x) ? 'ng' : /^(FALSE|NO)$/.test(x) ? 'f' : /^(TRUE|YES)$/.test(x) ? 'tr' : 'lim' }, x) : x))));
   const sheet = () => el('div', null, t.img ? el('img', { class: 'diag', src: t.img, alt: 'Savol diagrammasi', title: 'Kattalashtirish', onclick: e => e.currentTarget.classList.toggle('big') }) : '', reader('i' + t.id, t.ins, help));
   function workspace() {
-    const psg = t.px || S.px[t.id], need = !!t.ins && t.q.some(q => !q.qt), live = el('span', { class: 'live' }), pos = el('span');
-    const wp = el('section', { class: 'wp' }), wqs = el('div', { class: 'wqs' }), wcard = el('div', { class: 'wcard' }), wq = el('section', { class: 'wq' }), main = el('div', { class: 'wmain' + (psg ? '' : ' solo') }, psg ? wp : '', wq);
+    const psg = t.px || S.px[t.id], live = el('span', { class: 'live' }), pos = el('span');
+    const ins = t.ins ? parseIns(t.ins) : null, nos = ins ? (ins.body.join(' ').match(/\d{1,2}(?=\s*______)/g) || []) : [];
+    const inline = !!ins && !t.q.some(q => q.qt) && t.q.every(q => nos.includes(String(q.n))), mini = inline || (!!t.img && !t.q.some(q => q.qt));
+    if (t.ins) one = false;
+    const wp = el('section', { class: 'wp' }), wcard = el('div', { class: 'wcard' }), wq = el('section', { class: 'wq' });
+    const grip = el('div', { class: 'grip', role: 'separator', tabindex: 0, 'aria-label': "Matn va savollar o'lchami", title: "Sudrab o'lchamni o'zgartiring, ikki marta bosilsa tiklanadi" });
+    const main = el('div', { class: 'wmain' + (psg ? '' : ' solo') }, psg ? [wp, grip] : [], wq);
     const ws = el('div', { class: 'ws' });
     nav.className = 'wnav';
-    const RAT = [[58, 42], [70, 30], [46, 54]];
-    const ratio = () => { const r = RAT[S.ratio || 0]; main.style.setProperty('--a', r[0] + 'fr'); main.style.setProperty('--b', r[1] + 'fr'); };
+    const ratio = () => { const v = S.split || 55; main.style.setProperty('--a', v + 'fr'); main.style.setProperty('--b', (100 - v) + 'fr'); grip.setAttribute('aria-valuenow', v); };
+    const split = v => { S.split = Math.max(22, Math.min(78, Math.round(v))); ratio(); };
+    grip.onpointerdown = e => { e.preventDefault(); grip.setPointerCapture(e.pointerId); grip.classList.add('on'); };
+    grip.onpointermove = e => { if (!grip.classList.contains('on')) return; const r = main.getBoundingClientRect(); split(matchMedia('(max-width:919px)').matches ? (e.clientY - r.top) / r.height * 100 : (e.clientX - r.left) / r.width * 100); };
+    grip.onpointerup = grip.onpointercancel = () => { grip.classList.remove('on'); save(); };
+    grip.ondblclick = () => { split(55); save(); };
+    grip.onkeydown = e => { const d = { ArrowLeft: -3, ArrowUp: -3, ArrowRight: 3, ArrowDown: 3 }[e.key]; if (d) { e.preventDefault(); e.stopPropagation(); split((S.split || 55) + d); save(); } };
     const size = d => { S.fs = Math.max(14, Math.min(26, (S.fs || 17) + d)); save(); applyTheme(); };
     const bAll = btn('', () => { one = !one; S.all = one ? 0 : 1; save(); show(cur); }), bAuto = btn('', () => { S.noauto = S.noauto ? 0 : 1; save(); label2(); }, 'kb');
     const label2 = () => { bAll.textContent = one ? 'Hammasi' : 'Bittadan'; bAuto.textContent = 'Avto o\'tish: ' + (S.noauto ? "yo'q" : 'ha'); };
     const veil = el('div', { class: 'wpause', hidden: '' }, btn('Davom etish', () => { s.start += Date.now() - paused; paused = 0; veil.hidden = true; ws.classList.remove('paused'); save(); tick(true); }, 'main big'));
     const pause = () => { paused = Date.now(); veil.hidden = false; ws.classList.add('paused'); };
-    function show(i) {
+    function show(i, user) {
       cur = Math.max(0, Math.min(t.q.length - 1, i)); s.cur = cur; zone = 'ques'; save();
       cards.forEach((c, k) => { c.box.hidden = one && k !== cur; });
-      wq.classList.toggle('all', !one); label2(); refresh();
-      if (one) wcard.scrollTop = 0; else cards[cur].box.scrollIntoView({ block: 'nearest' });
+      wq.classList.toggle('all', !one); label2();
+      if (mini) { cards.forEach(c => c.paint()); const c = cards[cur]; if (user) { c.inp.focus({ preventScroll: true }); c.inp.scrollIntoView({ block: 'nearest' }); } }
+      else { refresh(); if (one) wcard.scrollTop = 0; else if (user || cur) cards[cur].box.scrollIntoView({ block: 'nearest' }); }
     }
-    jump = show;
+    jump = i => show(i, true);
+    const bank = [];
     after = () => {
       const c = score(t, s); pos.textContent = (cur + 1) + ' / ' + t.q.length + ' · javob berildi: ' + answered(s);
       live.textContent = ''; if (!exam) live.append(el('b', null, '✓ ' + c.ok), el('i', null, '✗ ' + (c.done - c.ok)));
+      bank.forEach(([k, b]) => b.classList.toggle('used', Object.values(s.ans).some(a => norm(a) === norm(k))));
       const on = nav.children[cur]; if (on) nav.scrollLeft = on.offsetLeft - nav.clientWidth / 2;
     };
     if (psg) wp.append(el('div', { class: 'box' }, t.im ? picture(t, 'in') : '', reader('p' + t.id, psg, help)));
-    if (help) wqs.append(wordFind());
-    if (t.ins) wqs.append(need ? el('div', { class: 'box' }, el('h3', null, "Savol varag'i"), sheet()) : el('details', { class: 'box' }, el('summary', null, "Ko'rsatma"), sheet()));
-    if (!psg) wqs.append(el('details', { class: 'box' }, el('summary', null, "Passage matnini qo'shish"), passageBox(t, route)));
-    t.q.forEach((q, i) => wcard.append(card(q, i)));
-    wq.classList.toggle('sheet', need);
-    wq.append(wqs, wcard, el('div', { class: 'wfoot' }, btn('← Oldingi', () => show(cur - 1)), pos, btn('Keyingi →', () => show(cur + 1), 'main')));
-    ws.append(el('div', { class: 'wbar' }, btn('✕', quit), el('h2', null, label(t)), clock, live, exam ? '' : btn('Pauza', pause), btn('Qaydlar', notes), ico('pal', 'Rang tanlash', e => palette(e.currentTarget)), btn('A−', () => size(-1)), btn('A+', () => size(1)),
-      psg ? btn('Kenglik', () => { S.ratio = ((S.ratio || 0) + 1) % 3; save(); ratio(); }) : '', bAll, bAuto, btn('Yakunlash', ask, 'main')), nav, main, veil);
+    if (help) wcard.append(wordFind());
+    if (!psg) wcard.append(el('details', { class: 'box' }, el('summary', null, "Passage matnini qo'shish"), passageBox(t, route)));
+    if (ins) wcard.append(rulesBox(ins.rules));
+    if (inline) {
+      if (ins.bank.length) wcard.append(el('div', { class: 'bank' }, ins.bank.map(([k, w]) => {
+        const b = el('button', { type: 'button', onclick: () => { const c = cards[cur]; c.inp.value = k; c.inp.oninput(); c.check(); const nx = cards.findIndex((x, n) => !s.ans[n]); if (nx >= 0) show(nx, true); } }, el('b', null, k), w);
+        bank.push([k, b]); return b;
+      })));
+      const sheetEl = el('div', { class: 'ins' });
+      ins.body.forEach((l, n) => {
+        const plain = !/______/.test(l), kind = l === '\u2193' ? 'arrow' : /^\u2022/.test(l) ? 'li' : /^Step\b/.test(l) ? 'stp' : plain && l.length < 70 && !/[.]$/.test(l) ? 'hd' + (n ? '' : ' big') : '';
+        const line = el('p'), blk = el('div', { class: 'blk ' + kind }, line);
+        l.replace(/^\u2022\s*/, '').split(/(\d{1,2})\s*______/).forEach((x, j) => {
+          const i = j % 2 ? t.q.findIndex(q => String(q.n) === x) : -1;
+          if (i < 0) { line.append(rich(x, help)); return; }
+          const box = card(t.q[i], i, 'slot', ins.bank);
+          line.append(cards[i].slot); blk.append(box);
+        });
+        sheetEl.append(blk);
+      });
+      wcard.append(sheetEl);
+    } else {
+      if (t.img) wcard.append(el('img', { class: 'diag', src: t.img, alt: 'Savol diagrammasi', title: 'Kattalashtirish', onclick: e => e.currentTarget.classList.toggle('big') }));
+      else if (ins && ins.body.length) wcard.append(el('div', { class: 'ins' }, ins.body.map(l => el('p', null, rich(l, help)))));
+      t.q.forEach((q, i) => wcard.append(card(q, i, mini ? 'row' : '')));
+    }
+    wq.append(wcard, el('div', { class: 'wfoot' }, btn('← Oldingi', () => show(cur - 1, true)), pos, btn('Keyingi →', () => show(cur + 1, true), 'main')));
+    const grp = (...x) => el('div', { class: 'grp' }, x);
+    ws.append(el('div', { class: 'wbar' }, btn('✕', quit, 'x'), el('h2', null, label(t)), el('div', { class: 'wtime' }, clock, live),
+      grp(exam ? [] : btn('Pauza', pause), btn('Qaydlar', notes)), grp(btn('A−', () => size(-1)), btn('A+', () => size(1))),
+      t.ins ? '' : grp(bAll, bAuto), themeSwitch(), ico('pal', 'Rang tanlash', e => palette(e.currentTarget)), btn('Yakunlash', ask, 'main')), nav, main, veil);
     app.className = 'wide'; document.body.classList.add('work'); app.append(ws);
     /* vaqt qayerga ketayotgani: kursor yoki barmoq qaysi qismda bo'lsa, o'sha hisoblanadi */
     zone = psg ? 'read' : 'ques';
-    ['pointerover', 'pointerdown', 'wheel', 'touchstart'].forEach(ev => { wp.addEventListener(ev, () => { zone = 'read'; }, { passive: true }); wq.addEventListener(ev, e => { zone = e.target.closest('.opts, .chips, .q input, .wfoot') ? 'pick' : 'ques'; }, { passive: true }); });
-    wq.addEventListener('focusin', e => { if (e.target.matches('.q input')) zone = 'pick'; });
+    ['pointerover', 'pointerdown', 'wheel', 'touchstart'].forEach(ev => { wp.addEventListener(ev, () => { zone = 'read'; }, { passive: true }); wq.addEventListener(ev, e => { zone = e.target.closest('.opts, .chips, .q input, .slot, .bank, .wfoot') ? 'pick' : 'ques'; }, { passive: true }); });
+    wq.addEventListener('focusin', e => { if (e.target.matches('.q input, .slot input')) zone = 'pick'; });
     keyH = e => {
       if (paused || e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
-      const k = e.key.toLowerCase(), n = /^[1-9]$/.test(k) ? +k - 1 : /^[a-j]$/.test(k) ? k.charCodeAt(0) - 97 : -1, b = n >= 0 ? cards[cur].picks()[n] : null;
+      const k = e.key.toLowerCase(), n = /^[1-9]$/.test(k) ? +k - 1 : /^[a-j]$/.test(k) ? k.charCodeAt(0) - 97 : -1, b = n < 0 ? null : bank.length ? (bank[n] || [])[1] : cards[cur].picks()[n];
       if (b) { zone = 'pick'; b.click(); }
-      else if (k === 'arrowright' || (k === 'enter' && e.target.tagName !== 'BUTTON')) show(cur + 1);
-      else if (k === 'arrowleft') show(cur - 1);
+      else if (k === 'arrowright' || (k === 'enter' && e.target.tagName !== 'BUTTON')) show(cur + 1, true);
+      else if (k === 'arrowleft') show(cur - 1, true);
     };
     ratio(); cards.forEach(c => c.paint()); show(cur);
     tick(true); timer = setInterval(tick, 1000);
   }
-  function card(q, i) {
-    const box = el('div', { class: 'q' }), out = el('div');
+  function card(q, i, mode, words) {
+    const box = el('div', { class: 'q' }), out = el('div'), mean = el('em');
+    let slot = null;
     const inp = el('input', { type: 'text', placeholder: 'Javobingiz', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', value: s.ans[i] || '' });
     const check = () => { if (exam || fin) return; if (inp.value.trim()) s.res[i] = correct(inp.value, q.a || ''); else delete s.res[i]; touch(); save(); paint(); if (i in s.res) box.classList.add(s.res[i] ? 'yay' : 'shake'); };
     const bCheck = btn('Tekshirish', check), bHelp = btn('', () => { s.help[i] = (s.help[i] || 0) + 1; save(); paint(); });
@@ -856,7 +968,9 @@ function run(t, s) {
     const isOpen = () => shown() && (s.open[i] !== undefined ? s.open[i] : (fin || s.opt.onw === 'reveal') && !s.res[i]);
     function paint() {
       const sh = shown(), wrong = sh && !s.res[i], open = isOpen();
-      box.className = 'q' + (sh ? (s.res[i] ? ' ok' : ' no') : '') + (s.flag[i] ? ' flag' : '');
+      const state = (sh ? (s.res[i] ? ' ok' : ' no') : '') + (s.flag[i] ? ' flag' : '');
+      box.className = 'q' + state + (mode ? ' mini ' + (mode === 'slot' ? 'blank' : mode) + (i === cur ? ' act' : '') : '');
+      if (slot) { slot.className = 'slot' + state + (i === cur ? ' act' : ''); const m = (words || []).find(x => norm(x[0]) === norm(inp.value)); mean.textContent = m ? m[1] : ''; }
       inp.disabled = fin; bCheck.hidden = exam || fin || !!q.o;
       if (pick) [...pick.children].forEach(b => { const me = norm(s.ans[i]) === b.dataset.k; b.className = me ? (sh ? (s.res[i] ? 'on ok' : 'on no') : 'on') : ''; b.disabled = fin; });
       if (opts) [...opts.children].forEach(b => { const k = b.dataset.k, me = norm(s.ans[i]) === k; b.className = (me ? 'on' : '') + (sh && k === norm(q.a) && (s.res[i] || fin || open) ? ' ok' : '') + (sh && me && !s.res[i] ? ' no' : ''); });
@@ -874,13 +988,19 @@ function run(t, s) {
     inp.oninput = () => { s.ans[i] = inp.value; delete s.res[i]; delete s.open[i]; save(); paint(); };
     inp.onkeydown = e => { if (e.key === 'Enter') { check(); const nx = cards[i + 1]; if (nx) { jump(i + 1); nx.inp.focus(); } } };
     const opts = q.o ? el('div', { class: 'opts' }, Object.keys(q.o).sort().map(k => el('button', { type: 'button', 'data-k': k, onclick: () => { if (fin) return; inp.value = k; inp.oninput(); check(); auto(i); } }, el('b', null, k.toUpperCase()), el('span', null, q.o[k])))) : null;
-    const pick = q.ch && !q.o ? el('div', { class: 'chips', style: 'padding:0 0 8px' }, q.ch.map(v => el('button', { type: 'button', 'data-k': norm(v), onclick: () => { if (fin) return; inp.value = v; inp.oninput(); check(); auto(i); } }, v))) : null;
+    const pick = q.ch && !q.o && !mode ? el('div', { class: 'chips', style: 'padding:0 0 8px' }, q.ch.map(v => el('button', { type: 'button', 'data-k': norm(v), onclick: () => { if (fin) return; inp.value = v; inp.oninput(); check(); auto(i); } }, v))) : null;
     if (opts || pick) inp.hidden = true;
-    const quick = q.ch || q.o ? null : q.ty === 'tfng' ? ['TRUE', 'FALSE', 'NOT GIVEN'] : q.ty === 'ynng' ? ['YES', 'NO', 'NOT GIVEN'] : null;
-    box.append(el('h3', null, 'Savol ' + q.n + ' · ' + TYPES[q.ty], q.h ? [' · ', q.h] : null),
+    const quick = q.ch || q.o || mode ? null : q.ty === 'tfng' ? ['TRUE', 'FALSE', 'NOT GIVEN'] : q.ty === 'ynng' ? ['YES', 'NO', 'NOT GIVEN'] : null;
+    if (mode) {
+      inp.placeholder = mode === 'slot' ? '' : 'Javobingiz';
+      inp.onchange = () => check();
+      inp.onfocus = () => { if (cur !== i) { cur = i; s.cur = i; save(); cards.forEach(c => c.paint()); } };
+      if (mode === 'slot') { if (words && words.length) inp.maxLength = 1; slot = el('span', { class: 'slot' }, el('b', null, q.n), inp, mean); box.append(el('div', { class: 'row' }, el('span', { class: 'num' }, q.n), bCheck, bHelp, bAn, bSelf, bFlag), out); }
+      else box.append(el('div', { class: 'row' }, el('span', { class: 'num' }, q.n), inp, bCheck, bHelp, bAn, bSelf, bFlag), out);
+    } else box.append(el('h3', null, 'Savol ' + q.n + ' · ' + TYPES[q.ty], q.h ? [' · ', q.h] : null),
       quick && !fin ? el('div', { class: 'row', style: 'margin-bottom:8px' }, quick.map(v => btn(v, () => { inp.value = v; inp.oninput(); check(); auto(i); }, 'sm'))) : '',
-      q.qt ? el('p', { class: 'qt' }, rich(q.qt, help)) : '', opts || '', pick || '', el('div', { class: 'row' }, inp, bCheck, bHelp, bAn, bSelf), bFlag, out);
-    cards.push({ box, inp, paint, check, picks: () => [...box.querySelectorAll('.opts button, .chips button')] });
+      q.qt ? el('p', { class: 'qt' }, el('span', { class: 'num' }, q.n), rich(q.qt, help)) : '', opts || '', pick || '', el('div', { class: 'row' }, inp, bCheck, bHelp, bAn, bSelf), bFlag, out);
+    cards[i] = { box, inp, slot, paint, check, picks: () => [...box.querySelectorAll('.opts button, .chips button')] };
     return box;
   }
   if (!fin) { workspace(); return; }
@@ -1014,7 +1134,7 @@ function settings() {
 
 function go(h) { location.hash = h; }
 function route() {
-  clearInterval(timer); keyH = null; document.body.classList.remove('work'); guard(null); pop.hidden = true; tool.hidden = true; app.textContent = ''; app.className = '';
+  temaIco(); clearInterval(timer); keyH = null; document.body.classList.remove('work'); guard(null); pop.hidden = true; tool.hidden = true; app.textContent = ''; app.className = '';
   const h = location.hash.slice(1), t = D.find(x => 't' + x.id === h), bk = BOOKS.find(b => 'b-' + b.id === h);
   const sub = /^b-dwu-(nf|fi)$/.exec(h), dwu = BOOKS.find(b => b.id === 'dwu');
   back = t ? 'b-' + t.b + (t.b === 'dwu' ? '-' + t.p : '') : sub ? 'b-dwu' : h === 'asl' ? 'b-ielts' : '';
@@ -1032,6 +1152,8 @@ function route() {
   scrollTo(0, 0);
 }
 addEventListener('keydown', e => { if (e.key === 'Escape') { pop.hidden = true; tool.hidden = true; ['find', 'rangp', 'note'].forEach(k => { if ($(k)) $(k).remove(); }); } });
+addEventListener('pointerdown', e => { if (!pop.hidden && popAt && !pop.contains(e.target) && !e.target.closest('.w')) pop.hidden = true; });
+addEventListener('scroll', e => { if (!pop.hidden && popAt && e.target !== pop && !pop.contains(e.target) && Date.now() - popT > 400) pop.hidden = true; }, true);
 addEventListener('keydown', e => { if (keyH && pop.hidden && (!$('shield') || $('shield').hidden)) keyH(e); });
 addEventListener('hashchange', route); route();
 </script></body></html>
