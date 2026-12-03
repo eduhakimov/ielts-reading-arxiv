@@ -222,6 +222,7 @@ details.box{min-width:0}details.box>summary{overflow-wrap:anywhere}
 .secs .rw .pic{width:62px;height:52px;aspect-ratio:auto!important}.secs .rw .pic svg{width:62px;height:52px}
 .secs .sbox>button{margin:14px 0 0;justify-self:start}
 @media(max-width:480px){.rang-p{left:10px!important;right:10px!important;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}.rang-p>button:not(.wide){width:100%;max-width:34px;height:auto;aspect-ratio:1}.rang-p .fpick button{font-size:13px}}
+@media(max-width:720px){#eh-uy{bottom:calc(66px + env(safe-area-inset-bottom,0px))!important}#eh-hisob{padding-bottom:84px!important}}
 </style><script data-goatcounter="https://eduhakimov.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="https://eduhakimov.github.io/eh-uy.js" defer></script>
 </head><body><header class="site"><button type="button" class="logo" id="logo"><i>BH</i>Reading</button><nav id="tabs"></nav><div class="hdr"><button type="button" class="qbtn" id="qid" aria-label="Qidirish"></button><button type="button" class="ib" id="rang" aria-label="Rang tanlash"></button><button type="button" class="ib" id="tema" aria-label="Yorug' yoki qorong'i rejim"></button></div></header><main id="app"></main><div id="pop" class="pop" hidden></div><div id="tool" class="tool" hidden></div><div id="toast" hidden></div>
@@ -741,7 +742,7 @@ function item(t) {
   return el('button', { class: 'item' + (s ? live ? ' live' : ' fin' : ''), onclick: () => go('t' + t.id) }, el('b', null, String(t.no || t.id)), el('span', null, t.t),
     el('i', null, (t.full ? "to'liq · " : '') + (!t.q.length ? 'matn' : !s ? t.q.length + ' savol' : live ? answered(s) + ' / ' + t.q.length : score(t, s).ok + ' / ' + t.q.length)), el('u', { style: 'width:' + p + '%' }));
 }
-const rnd = rows => { const r = rows.filter(t => t.q.length), f = r.filter(t => !att(t.id)), p = f.length ? f : r; if (p.length) go('t' + p[Math.floor(Math.random() * p.length)].id); };
+const rnd = rows => { const all = rows.filter(t => t.q.length), txt = all.filter(t => t.px || t.full || S.px[t.id]), r = txt.length ? txt : all, f = r.filter(t => !att(t.id)), p = f.length ? f : r; if (p.length) go('t' + p[Math.floor(Math.random() * p.length)].id); };
 const bookName = t => t.b === 'dwu' ? 'Daily Warm-Up · ' + (t.p === 'nf' ? 'Nonfiction' : 'Fiction') : 'IELTS Thematic';
 const bookCard = (no, name, sub, ts, hash, extra) => { const f = ts.filter(t => att(t.id) && att(t.id).run === 'done').length;
   return el('button', { class: 'book', onclick: () => go(hash) }, el('em', null, no), el('strong', null, name), el('small', null, sub), el('small', null, ts.length + ' test' + (extra || '') + ' · ' + f + ' yakunlangan'), el('u', { style: 'width:' + f / (ts.length || 1) * 100 + '%' })); };
@@ -750,7 +751,7 @@ function home() {
   let done = 0, ok = 0, fin = 0; const on = [];
   all.forEach(t => { const s = att(t.id); if (s) { const c = score(t, s); done += c.done; ok += c.ok; if (s.run === 'done') fin++; else on.push(t); } });
   on.sort((a, b) => att(b.id).start - att(a.id).start);
-  const stat = (v, n) => el('span', null, el('b', null, String(v)), n);
+  const stat = (v, n) => el('span', null, el('b', null, String(v)), ' ' + n);
   app.append(...[el('div', { class: 'lead' }, el('span', { class: 'eyebrow' }, 'Reading mashqxonasi'), el('h1', null, "O'qing, belgilang, tushuning"),
       el('div', { class: 'stats' }, stat(fin + ' / ' + all.length, 'yakunlangan'), stat(on.length, 'tugallanmagan'), stat(done ? Math.round(ok / done * 100) + '%' : '-', 'aniqlik'), stat(streak(), 'kun ketma-ket'), stat(Object.keys(S.words).length, "so'z")),
       el('div', { class: 'row', style: 'margin-top:6px' }, btn('Tasodifiy test', () => rnd(all), 'main'), btn('Qidirish', search))),
@@ -957,6 +958,7 @@ function run(t, s) {
     nav.textContent = '';
     t.q.forEach((q, i) => nav.append(btn(q.n, () => { if (fin) setView('q'); jump(i); },
       [i in s.res && (!exam || fin) ? (s.res[i] ? 'ok' : 'no') : s.ans[i] ? 'fill' : '', s.flag[i] ? 'f' : '', !fin && i === cur ? 'cur' : ''].join(' '))));
+    nav.querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-label', t.q[k].n + '-savol'));
     const c = score(t, s);
     prog.style.width = answered(s) / t.q.length * 100 + '%';
     if (after) after();
