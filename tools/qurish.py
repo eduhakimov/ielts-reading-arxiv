@@ -19,6 +19,12 @@ for t in data:
 dwu = os.path.join(R, "data", "dwu.json")
 if os.path.exists(dwu):
     data = json.load(io.open(dwu, encoding="utf-8")) + data
+rasm = os.path.join(R, "data", "dwu_rasm.json")
+if os.path.exists(rasm):                      # rasmi bor matnlarga o'lcham belgisi (yo'llar resurs-rasm.js da)
+    rm = json.load(io.open(rasm, encoding="utf-8"))
+    for t in data:
+        if str(t["id"]) in rm:
+            t["im"] = [rm[str(t["id"])]["w"], rm[str(t["id"])]["h"]]
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 html = io.open(os.path.join(R, "tools", "shablon.html"), encoding="utf-8").read().replace("__DATA__", blob)
 lugat = io.open(os.path.join(R, "data", "lugat.json"), encoding="utf-8").read().replace("<", "\u003c")

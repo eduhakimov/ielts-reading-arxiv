@@ -25,3 +25,9 @@ matnlar/ papkasida har bir test PDF'ining matn nusxasi bor (tools/ajrat.py yarat
 
 Kitoblar: 1) Daily Warm-Up (tools/kitob_dwu.py, Nonfiction va Fiction qismlari), 2) IELTS Thematic (tools/ajrat.py, savol turi bo'yicha qismlar).
 Qayta yig'ish tartibi: kitob_dwu.py, ajrat.py, lugat.py, qurish.py.
+
+## Rasmlar va dizayn
+
+- `python -I tools/rasm_dwu.py` kitob PDF ichidagi vektor rasmlarni `data/dwu_rasm.json` va `resurs-rasm.js` ga chiqaradi (resurs.html yonida turishi kerak, kerak bo'lganda yuklanadi). Keyin `tools/qurish.py`.
+- Dizayn asosiy sayt (eduhakimov.github.io) tokenlari bilan: Manrope/Unbounded, to'q sariq urg'u, yuqori menyu (telefonda pastki panel).
+- Imtihon rejimida nusxalash, qo'yish, o'ng tugma yopiq; oynadan chiqilsa matn to'siladi. Brauzer ekran tasvirini to'liq taqiqlay olmaydi.
