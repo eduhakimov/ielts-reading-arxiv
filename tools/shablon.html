@@ -52,7 +52,7 @@ body.intest .site{display:none}
 .go{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.go small{color:var(--dim);font-size:13.5px}
 .srow{display:grid;grid-template-columns:150px 1fr;gap:6px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.srow>b{font-size:13.5px}.srow .seg{margin:0}.srow:first-of-type{border-top:0}
 .pic{color:var(--im);max-width:100%}.pic svg{display:block;width:100%;height:auto}
-.pic.in{float:right;margin:0;padding:2px 0 8px 16px}.wrapped .reader{text-align:justify;hyphens:auto}
+.pic.in{float:right;margin:0;padding:2px 0 8px 16px}.wp .reader,.pa .reader,.wrapped .reader{text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;margin-top:12px}
 .gi{border-radius:var(--r2);padding:12px;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:600;border-color:var(--line)}
 .gi .pic{height:120px;width:100%;aspect-ratio:auto!important;display:grid;place-items:center}.gi .pic svg{max-height:120px;width:auto;max-width:100%}
@@ -94,7 +94,7 @@ mark.h1,mark.h2,mark.h3{cursor:pointer}mark.n{border-bottom:2px dashed var(--acc
 @media(min-width:920px){.split.two{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}.split.two .pa,.split.two .pq{display:block}.split.two .pa{position:sticky;top:76px;max-height:calc(100vh - 96px);overflow:auto;border-radius:var(--r)}.split.two .pa>.box{margin:0}.split.two .segq{display:none}}
 .pop{width:min(520px,calc(100% - 20px));max-height:60vh;overflow:auto;border-radius:var(--r);padding:16px 18px;z-index:9}
 .pop b{font-size:22px;letter-spacing:-.01em}.pop .ipa{color:var(--dim)}.pop p{font-size:17px}
-.tool{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center;border-radius:999px;padding:6px 10px;z-index:10;max-width:calc(100% - 16px)}.tool button{padding:7px 12px;font-size:13.5px}
+.tool{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center;border-radius:999px;padding:6px 10px;z-index:10;max-width:calc(100% - 16px)}.tool button{padding:7px 12px;font-size:13.5px}.tool.near{left:0;top:0;bottom:auto;transform:none;animation:none;flex-wrap:nowrap;max-width:none}
 .sw{width:32px;height:32px;padding:0!important;border-radius:50%;border:2px solid var(--card)!important;box-shadow:0 0 0 1px var(--line)}.sw.h1{background:#facc15}.sw.h2{background:#4ade80}.sw.h3{background:#f472b6}.sw.on{box-shadow:0 0 0 3px var(--acc)}
 .opt{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1.5px solid var(--line);border-radius:var(--r2);margin:8px 0;cursor:pointer;transition:border-color .15s,background .15s}
 .opt:has(input:checked){border-color:var(--acc);background:color-mix(in srgb,var(--acc) 9%,transparent)}
@@ -458,7 +458,15 @@ function rich(text, help, marks) {
 
 /* ---------- o'qish oynasi: belgilash, izoh, so'z tarjimasi ---------- */
 const HEAD = /^(?:Questions?|Q)\s*[:№#]?\s*\d{1,2}\b.{0,60}$/i, LABEL = /^(?:(?:Correct\s+)?Answers?|Supporting\s+(?:sentences?|statements?)|Key\s*words?(?:\s+locations?)?|Explanations?)\s*(?:\([^)]*\))?\s*:?/i;
-function showTool(kind, nodes) { tool.dataset.k = kind; tool.textContent = ''; tool.append(...nodes.filter(Boolean)); tool.hidden = false; pop.hidden = true; }
+/* belgilash paneli: belgilash tugagan joy (kursor) yonida chiqadi, sahifa surilsa birga yuradi */
+function placeTool() {
+  if (tool.hidden || !tool._at) return; const r = tool._at(); if (!r) return;
+  const w = tool.offsetWidth, h = tool.offsetHeight, x = Math.max(8, Math.min(innerWidth - w - 8, r.right - w / 2));
+  let y = r.bottom + 10; if (y + h > innerHeight - 8) y = r.top - h - 10;
+  tool.style.left = x + 'px'; tool.style.top = Math.max(8, y) + 'px';
+}
+function showTool(kind, nodes, at) { tool.dataset.k = kind; tool.textContent = ''; tool.append(...nodes.filter(Boolean)); tool._at = at; tool.classList.toggle('near', !!at); tool.hidden = false; pop.hidden = true; placeTool(); }
+addEventListener('scroll', () => placeTool(), true); addEventListener('resize', () => placeTool());
 function reader(key, text, help) {
   const box = el('div', { class: 'reader' }), list = el('div');
   const H = () => S.hl[key] || (S.hl[key] = []);
@@ -466,10 +474,10 @@ function reader(key, text, help) {
   const drop = h => { S.hl[key] = H().filter(x => x !== h); save(); tool.hidden = true; draw(); };
   const noteOf = h => { const n = prompt('Izoh:', h[3] || ''); if (n !== null) { h[3] = n.trim(); save(); tool.hidden = true; draw(); } };
   const sw = (c, fn, on) => el('button', { type: 'button', class: 'sw h' + c + (on ? ' on' : ''), title: ['Sariq', 'Yashil', 'Pushti'][c - 1], onclick: fn });
-  function markTool(h) {
+  function markTool(h, me) {
     const str = text.slice(h[0], h[1]).trim();
     showTool('mark', [[1, 2, 3].map(c => sw(c, () => { h[2] = c; save(); tool.hidden = true; draw(); }, h[2] === c)), btn(h[3] ? 'Izohni tahrirlash' : 'Izoh', () => noteOf(h)),
-      help && str.split(/\s+/).length <= 3 ? btn('Tarjima', () => showWord(str.split(/\s+/)[0], help, tool)) : null, btn("O'chirish", () => drop(h)), btn('Yopish', () => { tool.hidden = true; })].flat());
+      help && str.split(/\s+/).length <= 3 ? btn('Tarjima', () => showWord(str.split(/\s+/)[0], help, tool)) : null, btn("O'chirish", () => drop(h)), btn('Yopish', () => { tool.hidden = true; })].flat(), me && (() => me.isConnected ? me.getBoundingClientRect() : null));
   }
   function draw() {
     box.textContent = ''; list.textContent = '';
@@ -483,7 +491,7 @@ function reader(key, text, help) {
         if (h[1] <= a0 || h[0] >= b0) continue;
         const a = Math.max(h[0], a0), b = Math.min(h[1], b0);
         if (a > pos) ln.append(...wordsIn(text.slice(pos, a), help));
-        ln.append(el('mark', { class: 'h' + h[2] + (h[3] ? ' n' : ''), title: h[3] || null, onclick: () => { if (getSelection().isCollapsed) markTool(h); } }, text.slice(a, b)));
+        ln.append(el('mark', { class: 'h' + h[2] + (h[3] ? ' n' : ''), title: h[3] || null, onclick: e => { if (getSelection().isCollapsed) markTool(h, e.currentTarget); } }, text.slice(a, b)));
         pos = b;
       }
       if (pos < b0) ln.append(...wordsIn(text.slice(pos, b0), help));
@@ -498,7 +506,11 @@ function reader(key, text, help) {
     const a = pre.toString().length, b = a + r.toString().length, str = text.slice(a, b).trim();
     if (!str) return;
     showTool('sel', [[1, 2, 3].map(c => sw(c, () => add(a, b, c))), btn('Izoh bilan', () => { const n = prompt('Izoh:'); if (n !== null) add(a, b, 1, n.trim()); }),
-      help && str.split(/\s+/).length <= 3 ? btn('Tarjima', () => showWord(str.split(/\s+/)[0], help, tool)) : null].flat());
+      help && str.split(/\s+/).length <= 3 ? btn('Tarjima', () => showWord(str.split(/\s+/)[0], help, tool)) : null].flat(), () => {
+      const g = getSelection(); if (!g.rangeCount || g.isCollapsed) return r.getBoundingClientRect();
+      const f = document.createRange(); try { f.setStart(g.focusNode, g.focusOffset); } catch (x) { return r.getBoundingClientRect(); }
+      const rc = f.getClientRects()[0]; return rc && rc.height ? rc : g.getRangeAt(0).getBoundingClientRect();
+    });
   };
   draw();
   return el('div', null, box, list);

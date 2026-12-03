@@ -8,7 +8,7 @@ import pymupdf
 sys.stdout.reconfigure(encoding="utf-8")
 R = r"D:\Bahtiyor\ielts-reading-arxiv" if "__file__" not in globals() else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-BOSH = re.compile(r"(?im)^[ \t]*(?:Questions?|Q)[ \t]*[:№#]?[ \t]*(\d{1,2})(?!\d)(?:[ \t]*(?:-|–|—|and|&|,|to)[ \t]*(?:Questions?[ \t]*)?(\d{1,2}))?[ \t]*[:.)]?[ \t]*([^\n]{0,90}?)[ \t]*(?=\n?\s*(?:Correct[ \t]+)?Answers?\b)")
+BOSH = re.compile(r"(?im)^[ \t]*(?:Questions?|Q)[ \t]*[:№#\-]?[ \t]*(\d{1,2})(?!\d)(?:[ \t]*(?:-|–|—|and|&|,|to)[ \t]*(?:Questions?[ \t]*)?(\d{1,2}))?[ \t]*[:.)]?[ \t]*([^\n]{0,90}?)[ \t]*(?=\n?\s*(?:Correct[ \t]+)?Answers?\b)")
 BELGI = [
     ("a", r"(?:Correct[ \t]+)?Answers?[ \t]*(?:\([^)\n]*\))?[ \t]*:"),
     ("s", r"Supporting[ \t]+(?:sentences?|statements?)[ \t]*:?"),
