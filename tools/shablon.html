@@ -1215,7 +1215,8 @@ function myWords() {
     el('div', { class: 'box' }, wmode === 'err' ? err.map(x => wordRow(x.w, FULL, false, x.role + ' · ' + x.id + '-test')) : saved.map(w => wordRow(w, FULL, false))));
 }
 function settings() {
-  head('Sozlamalar');
+  head(sozBack ? 'Sozlamalar' : 'Sozlamalar');
+  if (sozBack) app.firstChild.firstChild.textContent = /^t/.test(sozBack) ? '← Testga qaytish' : '← Orqaga';
   const [a, b] = colors(), re = () => { save(); applyTheme(); route(); };
   const setCol = (i, v) => { const c = colors().slice(); c[i] = v; S.col = c; save(); applyTheme(); };
   const seg = (list, cur, set) => el('div', { class: 'seg' }, list.map(([v, n]) => btn(n, () => { set(v); re(); }, cur === v ? 'on' : '')));
@@ -1232,7 +1233,7 @@ function settings() {
     el('div', { class: 'box' }, el('h3', null, "Ko'rinish"),
       row('Burchaklar', seg([[0, 'Yumaloq'], [1, "O'rtacha"], [2, "To'g'ri"]], S.rad || 0, v => { S.rad = v; })),
       row('Orqa fon', seg([['', "Yog'du"], ['nuqta', 'Nuqta'], ['toza', 'Toza']], S.fon || '', v => { S.fon = v; })),
-      row("Matn o'lchami", seg([[15, 'Kichik'], [17, "O'rta"], [19, 'Katta'], [22, 'Juda katta']], S.fs || 17, v => { S.fs = v; })),
+      row("Matn o'lchami", seg([[15, 'Kichik'], [17, "O'rta"], [19, 'Katta'], [22, 'Juda katta']].concat([15, 17, 19, 22].includes(S.fs || 17) ? [] : [[S.fs, S.fs + ' px']]), S.fs || 17, v => { S.fs = v; })),
       row('Talaffuz', seg([[1, "So'z ochilganda o'qiydi"], [0, 'Faqat tugma bosilganda']], S.say === 0 ? 0 : 1, v => { S.say = v; })),
       row('Matn shrifti', seg([[0, 'Kitobiy'], [1, 'Oddiy']], S.sans ? 1 : 0, v => { S.sans = v; })),
       el('p', { class: 'reader', style: 'margin:10px 0 0' }, 'Reading is a conversation between the text and your attention.')),
@@ -1243,11 +1244,13 @@ function settings() {
 }
 
 function go(h) { location.hash = h; }
+let lastH = '', sozBack = '';
 function route() {
   temaIco(); clearInterval(timer); keyH = null; document.body.classList.remove('work'); guard(null); pop.hidden = true; tool.hidden = true; app.textContent = ''; app.className = '';
   const h = location.hash.slice(1), t = D.find(x => 't' + x.id === h), bk = BOOKS.find(b => 'b-' + b.id === h);
   const sub = /^b-dwu-(nf|fi)$/.exec(h), dwu = BOOKS.find(b => b.id === 'dwu');
-  back = t ? 'b-' + t.b + (t.b === 'dwu' ? '-' + t.p : '') : sub ? 'b-dwu' : h === 'asl' ? 'b-ielts' : '';
+  if (h === 'soz' && lastH !== 'soz') sozBack = lastH; lastH = h;
+  back = h === 'soz' ? sozBack : t ? 'b-' + t.b + (t.b === 'dwu' ? '-' + t.p : '') : sub ? 'b-dwu' : h === 'asl' ? 'b-ielts' : '';
   const f = $('find'); if (f) f.remove(); const rp = $('rangp'); if (rp) rp.remove();
   drawTabs(h, !!(t && att(t.id) && att(t.id).run === 'on'));
   if (t) att(t.id) ? run(t, att(t.id)) : intro(t);
