@@ -149,7 +149,7 @@ body.work{overflow:hidden}body.work main{max-width:none;padding:0;margin:0}body.
 .hdr{display:flex;gap:8px;align-items:center;margin-left:auto}.site #tabs{margin-left:auto}
 .ib{width:36px;height:36px;padding:0;display:inline-grid;place-items:center;flex:none;border-radius:50%;line-height:1}.ib svg{width:18px;height:18px}.ib.on svg.star{fill:currentColor}
 .qbtn{display:inline-flex;gap:8px;align-items:center;padding:7px 12px;height:36px}.qbtn svg{width:16px;height:16px}.qbtn kbd{font:600 11px var(--fb);border:1px solid var(--line2);border-radius:6px;padding:0 6px;color:var(--dim)}
-.rang-p{position:fixed;z-index:50;display:grid;grid-template-columns:repeat(4,30px);gap:10px;padding:14px;border-radius:16px;border:1px solid var(--line2);background:var(--card);box-shadow:var(--sh)}.rang-p b{grid-column:1/-1;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}.rang-p button{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent;box-shadow:0 0 0 1px var(--line2);background:var(--c)}.rang-p button.on{border-color:var(--ink)}.rang-p .btn,.rang-p button.wide{grid-column:1/-1;width:auto;height:auto;border-radius:var(--rb);padding:7px 10px;background:var(--card);font-size:12.5px;box-shadow:none;border:1px solid var(--line2)}
+.rang-p{position:fixed;z-index:50;display:grid;grid-template-columns:repeat(8,30px);max-width:calc(100vw - 16px);gap:10px;padding:14px;border-radius:16px;border:1px solid var(--line2);background:var(--card);box-shadow:var(--sh)}.rang-p b{grid-column:1/-1;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}.rang-p button{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent;box-shadow:0 0 0 1px var(--line2);background:var(--c)}.rang-p button.on{border-color:var(--ink)}.rang-p .btn,.rang-p button.wide{grid-column:1/-1;width:auto;height:auto;border-radius:var(--rb);padding:7px 10px;background:var(--card);font-size:12.5px;box-shadow:none;border:1px solid var(--line2)}
 #find{position:fixed;inset:0;z-index:45;background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(8px);display:flex;justify-content:center;align-items:flex-start;padding:7vh 12px}#find>div{width:min(680px,100%);max-height:84vh;display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line2);border-radius:var(--r);padding:14px;box-shadow:var(--sh)}#find input{width:100%}#find .res2{overflow:auto;display:grid;gap:6px}#find .res2 button{text-align:left;border-radius:var(--r2);padding:9px 12px;font-weight:600;border-color:var(--line)}#find .res2 small{display:block;color:var(--dim);font-weight:500}
 .pop{width:min(400px,calc(100% - 20px));padding:12px 14px;border-radius:var(--r)}.pop p{margin:6px 0 0;font-size:15.5px}
 .ph{display:flex;gap:8px;align-items:center}.ph>div{flex:1;min-width:0}.ph b{font-size:19px;margin-right:6px}.ph .ib{width:32px;height:32px}.ph .ib svg{width:16px;height:16px}
@@ -179,11 +179,11 @@ details.box{min-width:0}details.box>summary{overflow-wrap:anywhere}
 @media(min-width:721px) and (max-width:820px){#tabs button{padding-left:9px;padding-right:9px;font-size:12.5px}}
 @media(max-width:720px){.site .tema{margin:0}}
 :root{--tr:#0f766e;--tr2:#7c3aed}:root[data-theme=dark]{--tr:#5eead4;--tr2:#c4b5fd}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--tr:#5eead4;--tr2:#c4b5fd}}
-.tsw{display:inline-flex;gap:2px;padding:3px;background:var(--bg2);border:1px solid var(--line);border-radius:999px;flex:none}.tsw .ib{width:30px;height:30px;border:0;background:transparent;color:var(--dim)}.tsw .ib svg{width:16px;height:16px}.tsw .ib.on{background:var(--card);color:var(--acct);box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.tsw{display:inline-flex;gap:2px;padding:3px;background:var(--bg2);border:1px solid var(--line);border-radius:999px;flex:none}.tsw .ib{width:30px;height:30px;border:0;background:transparent;color:var(--dim)}.tsw .ib svg{width:16px;height:16px}.tsw .ib.on{background:color-mix(in srgb,var(--acc) 16%,var(--card));color:var(--acct);box-shadow:0 0 0 1px color-mix(in srgb,var(--acc) 45%,transparent),0 1px 4px rgba(0,0,0,.18)}.tsw .ib svg{display:block}
 @media(max-width:919px){.wbar{flex-wrap:wrap;overflow:visible;row-gap:5px}.asw span{display:none}.wbar>button.main{margin-left:auto}}
 .asw{align-items:center}.asw span{font-size:11.5px;font-weight:800;color:var(--dim);padding:0 4px 0 8px;text-transform:uppercase;letter-spacing:.06em}
 .hint.good{border-color:color-mix(in srgb,var(--ok) 35%,transparent);background:var(--okbg)}.hint.good small{color:var(--ok)}
-.fpick{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:6px;width:100%}.fpick button{display:flex;gap:8px;align-items:center;padding:7px 10px;border-radius:12px;font-weight:500;font-size:13.5px;text-align:left}.fpick b{font-size:17px}.rang-p .fpick{grid-column:1/-1;grid-template-columns:1fr 1fr;width:auto}.rang-p .fpick button{width:auto;height:auto;border:1px solid var(--line2);border-radius:10px}
+.fpick{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:6px;width:100%}.fpick button{display:flex;gap:8px;align-items:center;padding:7px 10px;border-radius:12px;font-weight:500;font-size:13.5px;text-align:left}.fpick b{font-size:17px;flex:none}.rang-p .fpick{grid-column:1/-1;grid-template-columns:1fr 1fr;width:auto;min-width:0}.rang-p .fpick button{min-width:0;background:none;padding:7px 8px;gap:6px}.rang-p .fpick b{font-size:15px}.rang-p .fpick button{width:auto;height:auto;border:1px solid var(--line2);border-radius:10px}
 .pop.near{transform:none;bottom:auto;animation:none;width:min(320px,calc(100% - 16px));z-index:30}.pop p{color:var(--tr);font-weight:600}.pop p .t,.pop p .w{font-weight:500;color:var(--ink)}
 .tnav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.tnav button{padding:8px 14px;font-size:13px}.tnav>div{display:flex;align-items:center;gap:2px;padding:3px;background:var(--bg2);border-radius:999px}.tnav>div button{border:0;background:var(--card)}.tnav>div button:disabled{opacity:.4;background:transparent}.tnav span{font-size:12.5px;font-weight:700;color:var(--dim);padding:0 10px;white-space:nowrap}
 .kw{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:6px;margin-top:10px}.vw{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:8px 10px;gap:1px 8px;align-content:center}.box>.vw,div>.vw+.vw{margin-top:6px}.kw>.vw{margin:0!important}
@@ -221,7 +221,10 @@ details.box{min-width:0}details.box>summary{overflow-wrap:anywhere}
 .secs .rw.live i{color:var(--acct)}.secs .rw.part i{color:var(--no)}.secs .rw.fin i{color:var(--ok)}
 .secs .rw .pic{width:62px;height:52px;aspect-ratio:auto!important}.secs .rw .pic svg{width:62px;height:52px}
 .secs .sbox>button{margin:14px 0 0;justify-self:start}
-</style></head><body><header class="site"><button type="button" class="logo" id="logo"><i>BH</i>Reading</button><nav id="tabs"></nav><div class="hdr"><button type="button" class="qbtn" id="qid" aria-label="Qidirish"></button><button type="button" class="ib" id="rang" aria-label="Rang tanlash"></button><button type="button" class="ib" id="tema" aria-label="Yorug' yoki qorong'i rejim"></button></div></header><main id="app"></main><div id="pop" class="pop" hidden></div><div id="tool" class="tool" hidden></div><div id="toast" hidden></div>
+@media(max-width:480px){.rang-p{left:10px!important;right:10px!important;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}.rang-p>button:not(.wide){width:100%;max-width:34px;height:auto;aspect-ratio:1}.rang-p .fpick button{font-size:13px}}
+</style><script data-goatcounter="https://eduhakimov.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="https://eduhakimov.github.io/eh-uy.js" defer></script>
+</head><body><header class="site"><button type="button" class="logo" id="logo"><i>BH</i>Reading</button><nav id="tabs"></nav><div class="hdr"><button type="button" class="qbtn" id="qid" aria-label="Qidirish"></button><button type="button" class="ib" id="rang" aria-label="Rang tanlash"></button><button type="button" class="ib" id="tema" aria-label="Yorug' yoki qorong'i rejim"></button></div></header><main id="app"></main><div id="pop" class="pop" hidden></div><div id="tool" class="tool" hidden></div><div id="toast" hidden></div>
 <script id="data" type="application/json">__DATA__</script>
 <script id="dict" type="application/json">__LUGAT__</script>
 <script id="zrasm" type="text/plain">__RASM__</script>
@@ -249,9 +252,9 @@ const PRESETS = { sayt: ['Olovrang', '#ff5b1f', '#ff8b3d', '#ff6a2b', '#ff9a4d']
 /* asosiy saytda tanlangan mavzu va rang bu yerda ham amal qiladi */
 const saytdan = k => { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } };
 const saytga = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
-if (S.theme == null && saytdan('eduhakimov.theme')) S.theme = saytdan('eduhakimov.theme');
+if (saytdan('eduhakimov.theme')) S.theme = saytdan('eduhakimov.theme');
 if (S.sans && S.rf == null) { S.rf = 'sans'; delete S.sans; }
-if (S.pre == null && PRESETS[saytdan('eduhakimov.rang')]) S.pre = saytdan('eduhakimov.rang');
+if (PRESETS[saytdan('eduhakimov.rang')]) S.pre = saytdan('eduhakimov.rang'); else if (saytdan('eduhakimov.rang') === 'olov') S.pre = 'sayt';
 const mq = matchMedia('(prefers-color-scheme:dark)');
 const isDark = () => S.theme === 'dark' || (!S.theme && mq.matches);
 const lum = h => { const n = parseInt(h.slice(1), 16); return (.299 * (n >> 16) + .587 * (n >> 8 & 255) + .114 * (n & 255)) / 255; };
@@ -298,7 +301,7 @@ function themeSwitch() {
 }
 /* keyingi savolga avto o'tish: kun va tun tugmasiga o'xshash ikki holatli kalit */
 function autoSwitch() {
-  const list = [[0, 'ff', "Avto o'tish yoqilgan: javobdan keyin keyingi savol"], [1, 'cur', "Qo'lda o'tish"]];
+  const list = [[0, 'ff', "Avto o'tish: javob tanlangach keyingi savolga o'tadi (mashqda to'g'ri javobdan keyin)"], [1, 'cur', "Qo'lda o'tish"]];
   const paint = () => w.querySelectorAll('button').forEach((b, k) => { const on = (S.noauto ? 1 : 0) === k; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
   const w = el('div', { class: 'tsw asw', role: 'group', 'aria-label': "Avto o'tish" }, el('span', null, 'Avto'), list.map(([v, k, n]) => ico(k, n, () => { S.noauto = v; save(); paint(); })));
   paint(); return w;
@@ -960,7 +963,7 @@ function run(t, s) {
     sum.textContent = fin ? c.ok + " to'g'ri / " + t.q.length : answered(s) + ' / ' + t.q.length + ' javob';
   }
   /* javob tanlangach keyingi savolga o'tish: imtihonda doim, mashqda faqat to'g'ri javobda */
-  function auto(i) { if (fin || !one || S.noauto || i + 1 >= t.q.length || (!exam && !s.res[i])) return; setTimeout(() => { if (cur === i && !s.open[i] && location.hash === '#t' + t.id) jump(i + 1); }, exam ? 260 : 750); }
+  function auto(i) { if (fin || S.noauto || i + 1 >= t.q.length || (!exam && !s.res[i])) return; cur = i; s.cur = i; setTimeout(() => { if (cur === i && !s.open[i] && location.hash === '#t' + t.id) jump(i + 1); }, exam ? 260 : 750); }
   function notes() {
     const old = $('note'); if (old) { old.remove(); return; }
     const ta = el('textarea', { placeholder: "Bu test bo'yicha qaydlaringiz", oninput: e => { S.note[t.id] = e.target.value; save(); } }, S.note[t.id] || '');
