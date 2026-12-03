@@ -4,7 +4,7 @@
     python -I tools/lugat.py
     python -I tools/qurish.py
 """
-import glob, io, json, os, re
+import base64, gzip, glob, io, json, os, re
 from urllib.parse import quote
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -43,5 +43,14 @@ blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", 
 html = io.open(os.path.join(R, "tools", "shablon.html"), encoding="utf-8").read().replace("__DATA__", blob)
 lugat = io.open(os.path.join(R, "data", "lugat.json"), encoding="utf-8").read().replace("<", "\u003c")
 html = html.replace("__LUGAT__", lugat)
+def siqilgan(name):                             # window.X={...} faylidagi JSON: gzip + base64
+    p = os.path.join(R, name)
+    j = io.open(p, encoding="utf-8").read() if os.path.exists(p) else "x={}"
+    j = j[j.index("=") + 1:].strip().rstrip(";")
+    json.loads(j)
+    return base64.b64encode(gzip.compress(j.encode("utf-8"), 9, mtime=0)).decode()
+
+
+html = html.replace("__RASM__", siqilgan("resurs-rasm.js")).replace("__KITOB__", siqilgan("resurs-kitob.js"))
 io.open(os.path.join(R, "resurs.html"), "w", encoding="utf-8", newline="\n").write(html)
 print("resurs.html:", len(html) // 1024, "KB,", len(data), "test,", sum(len(t["q"]) for t in data), "savol")
